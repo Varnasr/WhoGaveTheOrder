@@ -1,8 +1,8 @@
 {
   "run": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "targets": 9,
-    "findings": 11,
+    "findings": 6,
     "outcomes": {
       "nothing-published": 1,
       "changed-no-match": 1,
@@ -12,31 +12,6 @@
     }
   },
   "findings": [
-    {
-      "kind": "CHANGED_MATCH",
-      "target": "nhrc-press",
-      "label": "NHRC press releases",
-      "url": "https://nhrc.nic.in/media/press-release",
-      "terms": [
-        "Jantar Mantar",
-        "Hyderabad",
-        "Aligarh",
-        "Kolkata",
-        "Lucknow",
-        "Ballia",
-        "West Bengal",
-        "Madhya Pradesh",
-        "Darbhanga"
-      ],
-      "snippets": [
-        "f the reported sexual harassment of three journalists by Delhi Police personnel during a protest at Jantar Mantar, New Delhi on 3rd October 2026 --> Article ID 6378 --> Release Date 08-Oct-2026 Entry Date 2026-10-08 15:33:00 --> NHRC, India takes suo motu cognizance of the",
-        "0 --> NHRC, India’s intervention leads to establishment of a Gender-Neutral Cell at Central Prison, Hyderabad for persons with diverse gender identities and expressions --> Article ID 6404 --> Release Date 03-Nov-2026 Entry Date 2026-11-03 17:33:00 --> NHRC, India take",
-        "nce of the reported sexual abuse of two teachers at a private school by the owner&#039;s brother in Aligarh district, Uttar Pradesh --> Article ID 6414 --> Release Date 05-Nov-2026 Entry Date 2026-11-05 17:09:00 --> NHRC, India takes suo motu cognizance of the report",
-        "suo motu cognizance of the reported parading of three persons in a semi-nude condition by police in Kolkata, West Bengal --> Article ID 6400 --> Release Date 28-Oct-2026 Entry Date 2026-10-28 11:00:00 --> The NHRC, India issues an Advisory on the ‘Protection of Human"
-      ],
-      "method": "html",
-      "note": "The Commission has not announced the suo motu proceeding on its own page. If it does, or if it reports on the Delhi Police response, it appears here first."
-    },
     {
       "kind": "UNREACHABLE",
       "target": "eparlib",
@@ -49,20 +24,8 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Home Ministry Declines Information on Closure of Jantar Mantar Citing ‘National Security’ - TheWire.in",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd1g3NDV6cEV5ZXp6OHJQTk5Gay1IYUlsUlluc2VqeU92dmxSNmF3VGtwdVJzOUFPRE52eUl0TUhEWFpGb3NhZ3lIc1V0RGQwRG1fZmxZU3hmYTZmSXR3Tkl1Wk00Q0xzbWZxS2Q4VVA3M29MMlNGa0FpRnhmOVFQdkRzSVFUcVNzWlhLWkkwb0JBX005T2VLTWNnR2J3OUlGSE5wRFRQNk5oWmozbG5rVldKbFQzREZzblBta3VxUGFaVmRwU3FHaVJEONIBywFBVV95cUxQd1g3NDV6cEV5ZXp6OHJQTk5Gay1IYUlsUlluc2VqeU92dmxSNmF3VGtwdVJzOUFPRE52eUl0TUhEWFpGb3NhZ3lIc1V0RGQwRG1fZmxZU3hmYTZmSXR3Tkl1Wk00Q0xzbWZxS2Q4VVA3M29MMlNGa0FpRnhmOVFQdkRzSVFUcVNzWlhLWkkwb0JBX005T2VLTWNnR2J3OUlGSE5wRFRQNk5oWmozbG5rVldKbFQzREZzblBta3VxUGFaVmRwU3FHaVJEOA?oc=5",
-      "date": "Sat, 28 Nov 2026 07:52:08 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police de-notifies Jantar Mantar as protest site; activists slam decision - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNTZxODFrcnZEYk1rb1h0dkN0RjhpN2k2Mm9VVUVlemQ0bkUtT3lBaWxzZlV0OF9wdVV6TUZtMDNYUkw5ellmTmNSMzJQTk9HekJrSTB5U0JJM085QzFKQzV3azlHQjZOcFhwSjdidFB4ZDZXUEdkX1ItTGJMcWpJMl8za3dnc3RKUThzZTVvM1lUQ3NiWWljeU1jckk3bnlTTENzVFRyR0pqeGFGSnJDYzJCcGxHTXdsWUxvWGVqaklMYjdPSGVOazBPd1ZrbGNYNU54VkdvSlNhbGktLUh0b1g0UFp4M1lvUy1TYtIB8wFBVV95cUxOLUNBWGotWDluZWdxdzRRaENDUGRHVnUyWk01ZERsd2hCSUpBUEVSWHI1SDFMNjdZTFNXdG1Xb1FUOTNpd3hoa294b3BUaXlCMU9lUEh1ZDdOck8ycW54emlPUzd0a3hmTjJSNnllbTVhUjkxS0xKOW54SGpTbTRvQ2syQ0REVGoxMHRGTlF5a1FxbERFc25JV1RzVDBoN2g2Sm1zZnVBbl9wWFNiVmJ3SDg3amVfQUZWdl9uSG55VnpSTzB3OHE1R1p1eDFYVGVnWFNsU3AyYjNTbmhjRVJTN2tndmtyRnh1VzdpaXVUd0RZYlk?oc=5",
+      "title": "Delhi High Court to hear plea against closing Jantar Mantar for protests on October 13 - The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSDM0QXkwNzBodnYwTF9ucm9BNW1MOFJydmhzMms4SVJ6eXYtRnV3RVhQU0VJclF5YUJaWUJtcUU0bkZFMm1JWnNua21EQ1BsS05PdzFrSVFZOFJ1dWh4bHRTNk1palE0MEJwbXdueGNQT0FaVm9tU0NJdTk3X1BWQVZLLVhuOGRteXdPTElFVGctRlZzWXY2MGJnYS11bk12aVNBQ01xZVloanZZeFhBRjRyanNwVDI5SUVVLWFFVVhQVUVQYmZJa2hPTVR3cGPSAdYBQVVfeXFMT3J0bGYta2dBVjRUZ3FwMllVNTc5ZkhtZjVxZjQ5SFEwOWRUSmM0V25JSEZsakNhOXhzRDQ1MU9rNFAycDFPWVk3bXNHV202N2tiSmdsM1ZHYzd2ZE5aQS1aVHBQWUlqUG5HMzNDX1BicmRtcGY1SEsxekRTRzFzMFgtYlZnSVY3Uzc5X3ZpSXZUS3dhd2lQNV9RXzhsM0tEcUMzSG5NVTR1NTZNbXpzeGk3WlU0VzhhNnBPRzJuUW55ZXhkNGNtbkV5Tk0yMEQzZkdnNm5oZw?oc=5",
       "date": "Mon, 12 Oct 2026 07:00:00 GMT",
       "terms": [
         "Jantar Mantar"
@@ -73,8 +36,8 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police De-Notifies Jantar Mantar As Designated Protest Site, Three New Venues Announced - Live Law",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHQtc3prakZlR1pHS3dFNEFkT1NhRXB6bEdLZXRsT1FWN1l4NXNMNHVFZi1mOHgzMGFwZWc5NnBpR0pTUFlPendxOHNZZ3FacnRfV081SlV0cWtuc2lrTTNPS29fc1dfcV9OSGl0eVdoWDRzaktucXJKeXpzSGZyS3FYVHloMzdlVGlCSnN5YXhXVjNUb1ljbWxCeC1XNEhLM1VzSGs2Uy1UTmZf0gGyAUFVX3lxTE13Vkl0LW5RLUxodjRXUHR0emFYeUVJbkRlcl9FVUVhZGF1dGJTWWRMZ21kMHB3NDZweDdwejZ4RTZWbUhmUkVNZWZiNjRIWHkwdmRaekZieXNnTWQ3V2FXWXlUZWJ3eTd1WVlRa1dwN3gydUdiVU9HWWg5SDluckxCVmRDOW5MMmJHZzNHTnIxMkxPWTUtT0M0bExLbWcyak9BSVY4QTE0YlU5SlAwNVVyelE?oc=5",
+      "title": "‘Jantar Mantar no longer protest site’: Delhi Police; CJP responds - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaC1lWXhTM1daaXFQNHkzMFdBd05NNkdVTW5vSkdaVHlLMnhVdlZ0TVVPbl9obGlaTnBsc2U3RnE2TXZYLWk2d3MwSFRNUHFaUGNFc2RCRUlCZUlUTXRSUzJET2x4Rkpxb3NlalNEMmFEWDZZUUNWdWpBazJtVlFQUWZzTzlfRXVuVktsTkY2SFJDZW0yWkNoNE9lMk5XLWVfZ3JOTGVLNVZoNzFvZ0FDRDIzOWhMWTlSajRVZ0tGSnBrcXF6YXRzVHFObzBGd0JRWlpjbTllVDlkeFhyTzB1aXJrSU5mdnFaTDVkdUtTT3dXSmJVMXBpVGljTkRxeWxxSUxVaEhzb3k0dmVFYzItM9IBlwJBVV95cUxQaDZZV1ExNWE1SnZvZ1ZlRF9OUjNTNWFCdWRrbHVZdERGeXN6M0d0bzBwWjdqeVc4UktRWEFMc1BYaTlhYUQ3VG40ZURneTI5NElWLXkwTnZjeU0xcVFnQi1pWTgwcmkzaHFMVHdGS3pwT1dndnJyS2Qwb3U0b3FFMjUzX0l1SXpFZnl3UFh2VFYtUkRnRGUzWUEya3VuUC1QVWZLNDFBZnE0WmhsMGVWXzQtSTBvcFREOHR1MHlVYXR5dWtpdEZvT25rSTlwQ2RZZV9YZmVTRVVBR2o3WWFzMGNxdWRFVjZJeTJrREdmaEgteXV2WnhqMlNIX3BoWi00THU5bFpzT1VFMXQza1ZQY2xWd3lvbDQ?oc=5",
       "date": "Mon, 12 Oct 2026 07:00:00 GMT",
       "terms": [
         "Jantar Mantar"
@@ -83,47 +46,23 @@
     },
     {
       "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Two days before October 10 Jantar Mantar protest, Delhi Police Crime Branch registers fresh FIR to probe July 20 violence - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM2NIbzRjci1IMlJDQ3BwLThGSDNuTXMxV2xUb3NCRnVtYzZMclVHUTM3eGMyTVdVSE1DRFhvRVV1QTdQWDlqek9DSzZaZFRFTHBBWlI3eE1feGRlX1hXajZ5S2x1RF9oRVU0N0otQW45d3hqSkIwVkNrbGI0WlFTQ05CRnhKMHAzYkc3OFNfaEtDU1p2d3RHU0o0SndlVjZHUXBpUS1pYngzVUYwMlRPblIxVEYtcWF4ckNqUm5ET0JpaW53cklSTzZ3bjMwVUl1OFJzNzItSVhOdEYwemVwZ1dETGMxM0NYQXZISEJCalZhbUpYWmtpajloNEFKRlNEWVJBY3pYR1pER1FTSVM4MtIBlwJBVV95cUxNbGxSbm0zSHFCbnFCYVMtLUl4SjZRR2Y3cnN5MkNtVlA4NTNQb0YzNjhFRDdiVmpBSjJSZ2ZGRGl1WVhqYjNLdlYwVWhieENKeW0zczRDMzlPWi1NRWFCTU92X0V2ckhvNUVnUF9TYndSYjJ1ZTN0LWRiOFljSnB3TktsTDVlM25lMUZBQ2RVZ3JyUEJTQVVHYUpTZkhsZHlpRGFONm1LV21jUzIwLXprZ25RY3RDMnV4dEtTVlFXa2JQMGExWWI0NzNleENlMnhXLTFzc3FhblF1c0Q5Zmg0NThnUlV3QkVwSTNEUTJ0Z2lDS0ZtR1NKbnJCRFdCTUNzUm93WkVMeHdtRVUxTHNHYWNOSTBRREU?oc=5",
-      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "target": "news-cases",
+      "label": "News: the two proceedings by name",
+      "title": "CJP protest: Plea in SC alleges violation of order, seeks contempt action against authorities - ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkNpSTBCa0ZpQy1adkxCZVBXRjducTVSNEpkNkZiT3U1MUE0TTFoUmo2dGNfSGVfS2V1MlAyeHBNTXJTdVgwVURlaUNrWVBlRGVEU21KOE0yMTJ5OU1UU050VmVPUXJxVGlyZmtkcHUzeVpqSmpCT3BoSjREVEczX0hmaWlPYTRuOHBQRXV1TjBQc2hXSjByZ2twZEZDb0dUOFhQSzBELTBGb1owVTJnbE9vSGdaVVd5OFhXTkk1Z2F2d2Q20gHKAUFVX3lxTFBxaGVlMGp6d3ZXNnEyelRnem9aWkFwYkpOSnpuZjBMRkJWb3oxN0l2eE1Kc1dHMTIyX05ua3NjQ2dfbTkwWV9jbk9SX2NtVUVaZURwczNNYnV6STVzWlZHUlBQZVZMVjhKMDdzMGk1eHFPa3F5STdId00yTFlBLVA1bE50OG5ld1p2YU5RX05ZWWl4T3ZPcEU5RkhVTnExOUlmZm1lSWVybFVXTGZ2bjIwU2N4Mk9qTGxRLTZYX1U3QzNXVllOb09LN3c?oc=5",
+      "date": "Sat, 10 Oct 2026 07:00:00 GMT",
       "terms": [
-        "Jantar Mantar"
+        "CJP protest"
       ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Jantar Mantar violence: SC told ‘hardly any complaints received’ by enquiry panel, gives enquiry panel one month for report - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZjdKY0VjbGJyMmZXT1oyRHd6UXFPYWZKa2ZsVmZ5X3IwNUxDZG50YkNxVXBzcG83SWlEaFViUmtKaVpuWUxTVjV5TkRZeW51bW5yN0tBSG5UWmROWjRkOFMyMzFXemVmZHkwdjBpUHpYeVJuZXVFNm5HbkNlX2ZOWDdsT1h0S2VuTFltWWdwMTFqRUFidlRwUXdfQ25XM0VzNUw0bm5uT3lrTklxOXAwNUhLX3FtdlplYzQxanV5Z2hGc2FpbXZTTEtVQ1JGdjFYb0dfQXB3MWNycHhNOFBZdDNYV2MxeWF4dzlzVVlSYkFPZU0y?oc=5",
-      "date": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Jantar Mantar de-notified as designated protest site, three alternative venues named - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbThXamdkOGtvSkNSX1RlbVJmRlM4Nk5zamM2ZTVsa2NqQUY4YjBPYmhKWHYwWXFYdHZNMWJNSjJjYlpfVzZUQUY1Ni1TUE1ranNoLTVvR1BPTE1MdDJFeE1NZFU0V3RkLVNiU2gySldTRGlDNEZmX2NpSlEyVWR5MTlCMUdVMkZIdEMydXBPQnFQdnIxMHBFUzczeThrVUFoekhCV1FEV3R4SUJ0STdybXlYaE5rNTUyV0hpY0pQRHBWUHFlcFBxOXZwbHlNTmPSAdwBQVVfeXFMTTVNcHhKUVhHUC04Q28zd1pNd0s5X0JqeDlkNlAwMVdoMFkyQzc0ZF9mWUtwa0dGQk90UmdvUHdsY1pHM2hVbUtGUndFbmZCdVBpMFdmUzlMdTdQdWx5NV9GWnJKVjFqUXk1Uy1OVTlDWnAtWEp6dW5kaVVLQmo1ckxpVlY1M2xrVVhQRm1aRGQzOVQ5ZnU5TnpPS0E3enZtaTRCUHBKZGhvQlRRM3FsaEdrSnpwQVJ6UUtQNzRWSm4xenRyY3dvaDBTdXNjUjg1UGRIVzJrYVZpaVdtbg?oc=5",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+      "note": "Named-case reporting is the earliest signal that an order has been passed."
     },
     {
       "kind": "NEW_ITEM",
       "target": "news-frt",
       "label": "News: facial recognition and the surveillance question",
-      "title": "Delhi Police deploys 3,000 personnel, AI-based facial recognition for IITF at Bharat Mandapam - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaTYwZjZ1YUc4QlYwZUZVa0RmaEEzOEljUFJJQUhpVEloMDZnbE9NdjJxQVZYSklFSUs2THpSVVFXQkFYYU5YUFlncDY2YXVRcDRjWnR6eE9fOHhoSEtHTWZRV3YzSDVRd21xd3dRSmNBU0xDOGpmVjRpTDFDcG5ub2U0YmpzbXZUQmxCOEVLUkI5bFl3S3pYSDd6cnJKTzhjTkI4WEEwNXdkWXJhMDZzYzlkRGVvSzIxVzFneWh1bnVJa0FOb3lVTElUVEpkcU82YmwwMUNLMWppQlJzY28yV2hxX2pVSFgtcnlr?oc=5",
-      "date": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "title": "Big Brother Watch response to Home Secretary calling on police chiefs to use facial recognition at protests - Big Brother Watch",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmpnLXVXaHRlV2tmOV9fS3AwTXAxck1pdnVlMmdLc3oxQ1BPUXNSOFdweld0YTk1TGEyR3dtWmgyLXRhdXVkMUF1OWwxRXN1cUZ0bEVkOUxJN3hpeU9GaWhBclpuRi1WQmREMlBLSWkwd0E5WHg4cDRfaFJZb3R2VUtGdEpfMFo0QWRjcGQyUkgzZjQ?oc=5",
+      "date": "Fri, 11 Sep 2026 07:00:00 GMT",
       "terms": [
         "facial recognition"
       ],
@@ -131,34 +70,22 @@
     },
     {
       "kind": "NEW_ITEM",
-      "target": "news-frt",
-      "label": "News: facial recognition and the surveillance question",
-      "title": "Supreme Court to examine police use of facial recognition technology at protest sites - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOURyb3V5WDBROHVHS2Q4aHlWeFZHUHptb1VXOGJFc2tTVV9ueE5kY01xTW5YcC1yYWdqbU1NZlA1ZkpwUTR1d2xtOHA0Unh6Z1dTT3ludGd4THk3T3FYd0tBbHhXdVJWb3V2NTRFZnRfYzFuQVNRLXpTcFlHVVY4QnF5Q3NHVEE0NkFyeUxMa3JpOXZtWTB4eXZ0VkgwOEpqSjFXSmY3eFR5ZFhNVDh5TXJ1WENDeEpEcHZXdXlIWXpJNVByV2lZ0gHUAUFVX3lxTE5ZQzFiWU1BYy1KMVNOMEpsc2xBeXF1aW5QT3dvYkctdGRoN2w1eVNCV1N5WHNJVWQzVzBzNWV4LTJEOC1wMXVvTDBGMTh2cUp0RTZSYy13OGU3U1BnRXhlQjVEajJfN2RFX3FVd0doZ1J5bnhTcEZhaUVmN0c3V3EzbGJ1ODQzNUR6OExJbEhjNXdWbXo1YlREYmlUWGZBMXU5TVNfdUZ0NUsyU2dxRkZHYjQxQUVUZC1vMUlFRGVxUEJxWmo5TDFtMm5ZM0lCQ2phdnBm?oc=5",
-      "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "target": "news-bihar",
+      "label": "News: the Bihar incidents",
+      "title": "Bihar: Siwan SP removed amid row over use of AK-47 during the students’ protest - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnlCOEpsWDczRmFaMkRlVkhIVFpfU21BNksyRVZCOXp5Nm1rVXRiMzhocGVrcGhRU2dvTDJ3bjR2ODlyaGt1d0NIYTZ4QV9GTGJaNmhESGpVWXdIMFlCWkJ2a3pDMXlyVFBzT2NsVkhnTW5EWHg4SjNyQ2JFcEl2aE10VWhtNVBkN1BYTzMwNzZISHllQTZkbkc1X0FrN3RmVGRXeFNHQURFdDdnNWlpc0lTVWJMSlFFMGtScXQ2a1pFRzZQ?oc=5",
+      "date": "Tue, 18 Aug 2026 07:00:00 GMT",
       "terms": [
-        "facial recognition"
+        "Siwan",
+        "AK-47"
       ],
-      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-frt",
-      "label": "News: facial recognition and the surveillance question",
-      "title": "CPM leader AA Rahim moves SC against facial recognition surveillance at Jantar Mantar protests - Onmanorama",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUlhwY1RVNTlCeWxONXl6N1JhaFo3UWNhcXlHbDZOalMtLTJaaVJnUU5nX2M2TUZhblhFblFvME1pOFM0VTVzc0VSMWU2dzRXNV9QUjJoYkw5R3Rydm9MOEc3a1U1SzBPRmV5RlNpYXJ4aU12aF9YUW84cEZVV044T1g2M19KMlFoLWZPUzA1dHhMNWxOZXU5WVZONUxXNUN5NjFLeWNac0VWUGhoNzZlalZLVVI1WHlSMU8wN0F3bzJQczJidGNMdUNNajVCak50djhyOExR?oc=5",
-      "date": "Tue, 28 Jul 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar",
-        "facial recognition"
-      ],
-      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
+      "note": "Bihar is the deadline-critical jurisdiction: no court has ordered preservation there, so nothing is interrupting any retention schedule."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-11/cause-list/combined_cause_list_28.11.2026.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-11/cause-list/combined_cause_list_29.11.2026.pdf",
       "status": 404,
       "outcome": "nothing-published"
     },
@@ -187,7 +114,7 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 11,
+      "items": 0,
       "matched": 0
     },
     {
@@ -196,15 +123,15 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 6
+      "matched": 2
     },
     {
       "id": "news-cases",
       "url": "https://news.google.com/rss/search?q=%22Shailendra+Mani+Tripathi%22+OR+%22Shakeel+Abbas%22+OR+%22280%2F2026%22&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 48,
-      "matched": 0
+      "items": 49,
+      "matched": 1
     },
     {
       "id": "news-frt",
@@ -212,15 +139,15 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 3
+      "matched": 1
     },
     {
       "id": "news-bihar",
       "url": "https://news.google.com/rss/search?q=(Patna+OR+Katihar+OR+Munger)+(lathi+OR+police+action+OR+protest)+students&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 54,
-      "matched": 0
+      "items": 100,
+      "matched": 1
     }
   ]
 }
