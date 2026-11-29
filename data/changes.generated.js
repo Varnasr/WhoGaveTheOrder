@@ -5,6 +5,72 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "cf5d8ccb42",
+    "date": "2026-11-28T10:47:45Z",
+    "subject": "Sweep log and archived copies for 2026-11-28 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0302",
+        "kind": "Source",
+        "title": "The Quint, 20 February 2021",
+        "state": null,
+        "url": "https://www.thequint.com/amp/story/news/india/tamil-nadu-government-withdraws-2017-jallikattu-protest-cases",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261127110630/https://www.thequint.com/amp/story/news/india/tamil-nadu-government-withdraws-2017-jallikattu-protest-cases"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0318",
+        "kind": "Source",
+        "title": "Newslaundry, 4 August 2017",
+        "state": null,
+        "url": "https://newslaundry.com/amp/story/2017%2F08%2F04%2Fanti-national-sloganeering-video-at-ramjas-incident-doctored-says-delhi-police",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "https://web.archive.org/web/20261128104712/https://www.newslaundry.com/2017/08/04/anti-national-sloganeering-video-at-ramjas-incident-doctored-says-delhi-police"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0319",
+        "kind": "Source",
+        "title": "The Caravan",
+        "state": null,
+        "url": "https://caravanmagazine.in/vantage/ramjas-professors-concern-crime-branch",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260518084231/https://caravanmagazine.in/vantage/ramjas-professors-concern-crime-branch"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0320",
+        "kind": "Source",
+        "title": "Newslaundry, 11 April 2017",
+        "state": null,
+        "url": "https://www.newslaundry.com/2017/04/11/as-protests-at-panjab-university-heats-up-the-police-response-escalates",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20210410210555/https://www.newslaundry.com/2017/04/11/as-protests-at-panjab-university-heats-up-the-police-response-escalates"
+          }
+        ]
+      }
+    ],
+    "summary": "4 records edited"
+  },
+  {
     "commit": "3b718afa72",
     "date": "2026-11-27T11:11:24Z",
     "subject": "Sweep log and archived copies for 2026-11-27 [skip ci]",
