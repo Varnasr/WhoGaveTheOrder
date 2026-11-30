@@ -1,42 +1,31 @@
-Sweep 2026-11-29: 9 targets, 175 watch terms.
+Sweep 2026-11-30: 9 targets, 175 watch terms.
   nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
   matched            nhrc-press
   unreachable        eparlib
-  ok                 barandbench  0 item(s), 0 matched
-  ok                 news-delhi  100 item(s), 2 matched
-  ok                 news-cases  49 item(s), 1 matched
-  ok                 news-frt  100 item(s), 1 matched
-  ok                 news-bihar  100 item(s), 1 matched
+  ok                 barandbench  60 item(s), 2 matched
+  unreachable        news-delhi
+  ok                 news-cases  48 item(s), 0 matched
+  ok                 news-frt  100 item(s), 0 matched
+  ok                 news-bihar  100 item(s), 0 matched
 
-6 thing(s) to look at:
+4 thing(s) to look at:
 
 · [UNREACHABLE] Parliamentary library
   https://eparlib.sansad.in/
   fetch failed
 
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi High Court to hear plea against closing Jantar Mantar for protests on October 13 - The Hindu
-  https://news.google.com/rss/articles/CBMizwFBVV95cUxNSDM0QXkwNzBodnYwTF9ucm9BNW1MOFJydmhzMms4SVJ6eXYtRnV3RVhQU0VJclF5YUJaWUJtcUU0bkZFMm1JWnNua21EQ1BsS05PdzFrSVFZOFJ1dWh4bHRTNk1palE0MEJwbXdueGNQT0FaVm9tU0NJdTk3X1BWQVZLLVhuOGRteXdPTElFVGctRlZzWXY2MGJnYS11bk12aVNBQ01xZVloanZZeFhBRjRyanNwVDI5SUVVLWFFVVhQVUVQYmZJa2hPTVR3cGPSAdYBQVVfeXFMT3J0bGYta2dBVjRUZ3FwMllVNTc5ZkhtZjVxZjQ5SFEwOWRUSmM0V25JSEZsakNhOXhzRDQ1MU9rNFAycDFPWVk3bXNHV202N2tiSmdsM1ZHYzd2ZE5aQS1aVHBQWUlqUG5HMzNDX1BicmRtcGY1SEsxekRTRzFzMFgtYlZnSVY3Uzc5X3ZpSXZUS3dhd2lQNV9RXzhsM0tEcUMzSG5NVTR1NTZNbXpzeGk3WlU0VzhhNnBPRzJuUW55ZXhkNGNtbkV5Tk0yMEQzZkdnNm5oZw?oc=5
-  matched: Jantar Mantar
+· [NEW_ITEM] Bar & Bench
+  Bombay High Court recognises Mumbai traders’ rights over ‘Le Shark’ trademark, rejects UK company&apos;s claim
+  https://www.barandbench.com/news/bombay-high-court-recognises-mumbai-traders-rights-over-le-shark-trademark-rejects-uk-companys-claim
+  matched: Mumbai
 
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  ‘Jantar Mantar no longer protest site’: Delhi Police; CJP responds - The Indian Express
-  https://news.google.com/rss/articles/CBMikAJBVV95cUxNaC1lWXhTM1daaXFQNHkzMFdBd05NNkdVTW5vSkdaVHlLMnhVdlZ0TVVPbl9obGlaTnBsc2U3RnE2TXZYLWk2d3MwSFRNUHFaUGNFc2RCRUlCZUlUTXRSUzJET2x4Rkpxb3NlalNEMmFEWDZZUUNWdWpBazJtVlFQUWZzTzlfRXVuVktsTkY2SFJDZW0yWkNoNE9lMk5XLWVfZ3JOTGVLNVZoNzFvZ0FDRDIzOWhMWTlSajRVZ0tGSnBrcXF6YXRzVHFObzBGd0JRWlpjbTllVDlkeFhyTzB1aXJrSU5mdnFaTDVkdUtTT3dXSmJVMXBpVGljTkRxeWxxSUxVaEhzb3k0dmVFYzItM9IBlwJBVV95cUxQaDZZV1ExNWE1SnZvZ1ZlRF9OUjNTNWFCdWRrbHVZdERGeXN6M0d0bzBwWjdqeVc4UktRWEFMc1BYaTlhYUQ3VG40ZURneTI5NElWLXkwTnZjeU0xcVFnQi1pWTgwcmkzaHFMVHdGS3pwT1dndnJyS2Qwb3U0b3FFMjUzX0l1SXpFZnl3UFh2VFYtUkRnRGUzWUEya3VuUC1QVWZLNDFBZnE0WmhsMGVWXzQtSTBvcFREOHR1MHlVYXR5dWtpdEZvT25rSTlwQ2RZZV9YZmVTRVVBR2o3WWFzMGNxdWRFVjZJeTJrREdmaEgteXV2WnhqMlNIX3BoWi00THU5bFpzT1VFMXQza1ZQY2xWd3lvbDQ?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: the two proceedings by name
-  CJP protest: Plea in SC alleges violation of order, seeks contempt action against authorities - ThePrint
-  https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkNpSTBCa0ZpQy1adkxCZVBXRjducTVSNEpkNkZiT3U1MUE0TTFoUmo2dGNfSGVfS2V1MlAyeHBNTXJTdVgwVURlaUNrWVBlRGVEU21KOE0yMTJ5OU1UU050VmVPUXJxVGlyZmtkcHUzeVpqSmpCT3BoSjREVEczX0hmaWlPYTRuOHBQRXV1TjBQc2hXSjByZ2twZEZDb0dUOFhQSzBELTBGb1owVTJnbE9vSGdaVVd5OFhXTkk1Z2F2d2Q20gHKAUFVX3lxTFBxaGVlMGp6d3ZXNnEyelRnem9aWkFwYkpOSnpuZjBMRkJWb3oxN0l2eE1Kc1dHMTIyX05ua3NjQ2dfbTkwWV9jbk9SX2NtVUVaZURwczNNYnV6STVzWlZHUlBQZVZMVjhKMDdzMGk1eHFPa3F5STdId00yTFlBLVA1bE50OG5ld1p2YU5RX05ZWWl4T3ZPcEU5RkhVTnExOUlmZm1lSWVybFVXTGZ2bjIwU2N4Mk9qTGxRLTZYX1U3QzNXVllOb09LN3c?oc=5
-  matched: CJP protest
-
-· [NEW_ITEM] News: facial recognition and the surveillance question
-  Big Brother Watch response to Home Secretary calling on police chiefs to use facial recognition at protests - Big Brother Watch
-  https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmpnLXVXaHRlV2tmOV9fS3AwTXAxck1pdnVlMmdLc3oxQ1BPUXNSOFdweld0YTk1TGEyR3dtWmgyLXRhdXVkMUF1OWwxRXN1cUZ0bEVkOUxJN3hpeU9GaWhBclpuRi1WQmREMlBLSWkwd0E5WHg4cDRfaFJZb3R2VUtGdEpfMFo0QWRjcGQyUkgzZjQ?oc=5
+· [NEW_ITEM] Bar & Bench
+  Delhi High Court bars Bajaj Finance from using AI-facial recognition cameras to profile visitors without consent
+  https://www.barandbench.com/news/delhi-high-court-bars-bajaj-finance-from-using-ai-facial-recognition-cameras-to-profile-visitors-without-consent
   matched: facial recognition
 
-· [NEW_ITEM] News: the Bihar incidents
-  Bihar: Siwan SP removed amid row over use of AK-47 during the students’ protest - Deccan Herald
-  https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnlCOEpsWDczRmFaMkRlVkhIVFpfU21BNksyRVZCOXp5Nm1rVXRiMzhocGVrcGhRU2dvTDJ3bjR2ODlyaGt1d0NIYTZ4QV9GTGJaNmhESGpVWXdIMFlCWkJ2a3pDMXlyVFBzT2NsVkhnTW5EWHg4SjNyQ2JFcEl2aE10VWhtNVBkN1BYTzMwNzZISHllQTZkbkc1X0FrN3RmVGRXeFNHQURFdDdnNWlpc0lTVWJMSlFFMGtScXQ2a1pFRzZQ?oc=5
-  matched: Siwan, AK-47
+· [UNREACHABLE] News: Jantar Mantar and the police action
+  https://news.google.com/rss/search?q=%22Jantar+Mantar%22+(police+OR+court+OR+NHRC+OR+affidavit)&hl=en-IN&gl=IN&ceid=IN:en
+  HTTP 429
 

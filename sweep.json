@@ -1,14 +1,14 @@
 {
   "run": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "targets": 9,
-    "findings": 6,
+    "findings": 4,
     "outcomes": {
       "nothing-published": 1,
       "changed-no-match": 1,
       "matched": 1,
-      "unreachable": 1,
-      "ok": 5
+      "unreachable": 2,
+      "ok": 4
     }
   },
   "findings": [
@@ -22,70 +22,41 @@
     },
     {
       "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi High Court to hear plea against closing Jantar Mantar for protests on October 13 - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSDM0QXkwNzBodnYwTF9ucm9BNW1MOFJydmhzMms4SVJ6eXYtRnV3RVhQU0VJclF5YUJaWUJtcUU0bkZFMm1JWnNua21EQ1BsS05PdzFrSVFZOFJ1dWh4bHRTNk1palE0MEJwbXdueGNQT0FaVm9tU0NJdTk3X1BWQVZLLVhuOGRteXdPTElFVGctRlZzWXY2MGJnYS11bk12aVNBQ01xZVloanZZeFhBRjRyanNwVDI5SUVVLWFFVVhQVUVQYmZJa2hPTVR3cGPSAdYBQVVfeXFMT3J0bGYta2dBVjRUZ3FwMllVNTc5ZkhtZjVxZjQ5SFEwOWRUSmM0V25JSEZsakNhOXhzRDQ1MU9rNFAycDFPWVk3bXNHV202N2tiSmdsM1ZHYzd2ZE5aQS1aVHBQWUlqUG5HMzNDX1BicmRtcGY1SEsxekRTRzFzMFgtYlZnSVY3Uzc5X3ZpSXZUS3dhd2lQNV9RXzhsM0tEcUMzSG5NVTR1NTZNbXpzeGk3WlU0VzhhNnBPRzJuUW55ZXhkNGNtbkV5Tk0yMEQzZkdnNm5oZw?oc=5",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "target": "barandbench",
+      "label": "Bar & Bench",
+      "title": "Bombay High Court recognises Mumbai traders’ rights over ‘Le Shark’ trademark, rejects UK company&apos;s claim",
+      "url": "https://www.barandbench.com/news/bombay-high-court-recognises-mumbai-traders-rights-over-le-shark-trademark-rejects-uk-companys-claim",
+      "date": "Sat, 28 Nov 2026 18:14:03 +0530",
       "terms": [
-        "Jantar Mantar"
+        "Mumbai"
       ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+      "note": "Legal reporting carries hearings on the day they happen, usually before anything reaches a court website."
     },
     {
       "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "‘Jantar Mantar no longer protest site’: Delhi Police; CJP responds - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaC1lWXhTM1daaXFQNHkzMFdBd05NNkdVTW5vSkdaVHlLMnhVdlZ0TVVPbl9obGlaTnBsc2U3RnE2TXZYLWk2d3MwSFRNUHFaUGNFc2RCRUlCZUlUTXRSUzJET2x4Rkpxb3NlalNEMmFEWDZZUUNWdWpBazJtVlFQUWZzTzlfRXVuVktsTkY2SFJDZW0yWkNoNE9lMk5XLWVfZ3JOTGVLNVZoNzFvZ0FDRDIzOWhMWTlSajRVZ0tGSnBrcXF6YXRzVHFObzBGd0JRWlpjbTllVDlkeFhyTzB1aXJrSU5mdnFaTDVkdUtTT3dXSmJVMXBpVGljTkRxeWxxSUxVaEhzb3k0dmVFYzItM9IBlwJBVV95cUxQaDZZV1ExNWE1SnZvZ1ZlRF9OUjNTNWFCdWRrbHVZdERGeXN6M0d0bzBwWjdqeVc4UktRWEFMc1BYaTlhYUQ3VG40ZURneTI5NElWLXkwTnZjeU0xcVFnQi1pWTgwcmkzaHFMVHdGS3pwT1dndnJyS2Qwb3U0b3FFMjUzX0l1SXpFZnl3UFh2VFYtUkRnRGUzWUEya3VuUC1QVWZLNDFBZnE0WmhsMGVWXzQtSTBvcFREOHR1MHlVYXR5dWtpdEZvT25rSTlwQ2RZZV9YZmVTRVVBR2o3WWFzMGNxdWRFVjZJeTJrREdmaEgteXV2WnhqMlNIX3BoWi00THU5bFpzT1VFMXQza1ZQY2xWd3lvbDQ?oc=5",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-cases",
-      "label": "News: the two proceedings by name",
-      "title": "CJP protest: Plea in SC alleges violation of order, seeks contempt action against authorities - ThePrint",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkNpSTBCa0ZpQy1adkxCZVBXRjducTVSNEpkNkZiT3U1MUE0TTFoUmo2dGNfSGVfS2V1MlAyeHBNTXJTdVgwVURlaUNrWVBlRGVEU21KOE0yMTJ5OU1UU050VmVPUXJxVGlyZmtkcHUzeVpqSmpCT3BoSjREVEczX0hmaWlPYTRuOHBQRXV1TjBQc2hXSjByZ2twZEZDb0dUOFhQSzBELTBGb1owVTJnbE9vSGdaVVd5OFhXTkk1Z2F2d2Q20gHKAUFVX3lxTFBxaGVlMGp6d3ZXNnEyelRnem9aWkFwYkpOSnpuZjBMRkJWb3oxN0l2eE1Kc1dHMTIyX05ua3NjQ2dfbTkwWV9jbk9SX2NtVUVaZURwczNNYnV6STVzWlZHUlBQZVZMVjhKMDdzMGk1eHFPa3F5STdId00yTFlBLVA1bE50OG5ld1p2YU5RX05ZWWl4T3ZPcEU5RkhVTnExOUlmZm1lSWVybFVXTGZ2bjIwU2N4Mk9qTGxRLTZYX1U3QzNXVllOb09LN3c?oc=5",
-      "date": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "CJP protest"
-      ],
-      "note": "Named-case reporting is the earliest signal that an order has been passed."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-frt",
-      "label": "News: facial recognition and the surveillance question",
-      "title": "Big Brother Watch response to Home Secretary calling on police chiefs to use facial recognition at protests - Big Brother Watch",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmpnLXVXaHRlV2tmOV9fS3AwTXAxck1pdnVlMmdLc3oxQ1BPUXNSOFdweld0YTk1TGEyR3dtWmgyLXRhdXVkMUF1OWwxRXN1cUZ0bEVkOUxJN3hpeU9GaWhBclpuRi1WQmREMlBLSWkwd0E5WHg4cDRfaFJZb3R2VUtGdEpfMFo0QWRjcGQyUkgzZjQ?oc=5",
-      "date": "Fri, 11 Sep 2026 07:00:00 GMT",
+      "target": "barandbench",
+      "label": "Bar & Bench",
+      "title": "Delhi High Court bars Bajaj Finance from using AI-facial recognition cameras to profile visitors without consent",
+      "url": "https://www.barandbench.com/news/delhi-high-court-bars-bajaj-finance-from-using-ai-facial-recognition-cameras-to-profile-visitors-without-consent",
+      "date": "Sat, 28 Nov 2026 09:29:08 +0530",
       "terms": [
         "facial recognition"
       ],
-      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
+      "note": "Legal reporting carries hearings on the day they happen, usually before anything reaches a court website."
     },
     {
-      "kind": "NEW_ITEM",
-      "target": "news-bihar",
-      "label": "News: the Bihar incidents",
-      "title": "Bihar: Siwan SP removed amid row over use of AK-47 during the students’ protest - Deccan Herald",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnlCOEpsWDczRmFaMkRlVkhIVFpfU21BNksyRVZCOXp5Nm1rVXRiMzhocGVrcGhRU2dvTDJ3bjR2ODlyaGt1d0NIYTZ4QV9GTGJaNmhESGpVWXdIMFlCWkJ2a3pDMXlyVFBzT2NsVkhnTW5EWHg4SjNyQ2JFcEl2aE10VWhtNVBkN1BYTzMwNzZISHllQTZkbkc1X0FrN3RmVGRXeFNHQURFdDdnNWlpc0lTVWJMSlFFMGtScXQ2a1pFRzZQ?oc=5",
-      "date": "Tue, 18 Aug 2026 07:00:00 GMT",
-      "terms": [
-        "Siwan",
-        "AK-47"
-      ],
-      "note": "Bihar is the deadline-critical jurisdiction: no court has ordered preservation there, so nothing is interrupting any retention schedule."
+      "kind": "UNREACHABLE",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "url": "https://news.google.com/rss/search?q=%22Jantar+Mantar%22+(police+OR+court+OR+NHRC+OR+affidavit)&hl=en-IN&gl=IN&ceid=IN:en",
+      "detail": "HTTP 429",
+      "note": "Recorded rather than retried silently. If this persists the route needs replacing."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-11/cause-list/combined_cause_list_29.11.2026.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-11/cause-list/combined_cause_list_30.11.2026.pdf",
       "status": 404,
       "outcome": "nothing-published"
     },
@@ -114,24 +85,22 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 0,
-      "matched": 0
+      "items": 60,
+      "matched": 2
     },
     {
       "id": "news-delhi",
       "url": "https://news.google.com/rss/search?q=%22Jantar+Mantar%22+(police+OR+court+OR+NHRC+OR+affidavit)&hl=en-IN&gl=IN&ceid=IN:en",
-      "status": 200,
-      "outcome": "ok",
-      "items": 100,
-      "matched": 2
+      "status": 429,
+      "outcome": "unreachable"
     },
     {
       "id": "news-cases",
       "url": "https://news.google.com/rss/search?q=%22Shailendra+Mani+Tripathi%22+OR+%22Shakeel+Abbas%22+OR+%22280%2F2026%22&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 49,
-      "matched": 1
+      "items": 48,
+      "matched": 0
     },
     {
       "id": "news-frt",
@@ -139,7 +108,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 1
+      "matched": 0
     },
     {
       "id": "news-bihar",
@@ -147,7 +116,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 1
+      "matched": 0
     }
   ]
 }
