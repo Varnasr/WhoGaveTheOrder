@@ -5,6 +5,86 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "ed5911689c",
+    "date": "2026-11-29T10:47:40Z",
+    "subject": "Sweep log and archived copies for 2026-11-29 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0305",
+        "kind": "Source",
+        "title": "The Quint",
+        "state": null,
+        "url": "https://thequint.com/amp/story/news/india/ramjas-kejriwal-asks-modi-to-hold-delhi-police-accountable",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "https://web.archive.org/web/20261129104505/https://www.thequint.com/amp/story/news/india/ramjas-kejriwal-asks-modi-to-hold-delhi-police-accountable"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0308",
+        "kind": "Source",
+        "title": "Swarajya (opinion-leaning account, critical of AISA)",
+        "state": null,
+        "url": "https://swarajyamag.com/amp/story/politics%2Fwhat-really-happened-at-ramjas",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "https://web.archive.org/web/20261129104534/https://swarajyamag.com/amp/story/politics/what-really-happened-at-ramjas"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0321",
+        "kind": "Source",
+        "title": "Zee News, 12 April 2017",
+        "state": null,
+        "url": "https://zeenews.india.com/punjab/drop-sedition-charge-against-students-panjab-university-tells-police-1995459.html",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20170424053901/http://zeenews.india.com/punjab/drop-sedition-charge-against-students-panjab-university-tells-police-1995459.html"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0322",
+        "kind": "Source",
+        "title": "Democracy Now headlines, 12 April 2017",
+        "state": null,
+        "url": "https://democracynow.org/2017/4/12/headlines/india_50_arrested_in_protest_against_university_fee_hike",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260306185316/https://www.democracynow.org/2017/4/12/headlines/india_50_arrested_in_protest_against_university_fee_hike"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0323",
+        "kind": "Source",
+        "title": "Kafila, 12 April 2017 (first-person opinion piece by a participant)",
+        "state": null,
+        "url": "https://kafila.online/2017/04/12/reclaiming-punjab-university-student-protests-erupt-in-chandigarh",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260916091439/https://kafila.online/2017/04/12/reclaiming-punjab-university-student-protests-erupt-in-chandigarh/"
+          }
+        ]
+      }
+    ],
+    "summary": "5 records edited"
+  },
+  {
     "commit": "cf5d8ccb42",
     "date": "2026-11-28T10:47:45Z",
     "subject": "Sweep log and archived copies for 2026-11-28 [skip ci]",
