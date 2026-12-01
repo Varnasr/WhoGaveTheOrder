@@ -1,31 +1,57 @@
-Sweep 2026-11-30: 9 targets, 175 watch terms.
+Sweep 2026-12-01: 9 targets, 175 watch terms.
   nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
   matched            nhrc-press
   unreachable        eparlib
-  ok                 barandbench  60 item(s), 2 matched
-  unreachable        news-delhi
+  ok                 barandbench  5 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 6 matched
   ok                 news-cases  48 item(s), 0 matched
-  ok                 news-frt  100 item(s), 0 matched
+  ok                 news-frt  100 item(s), 2 matched
   ok                 news-bihar  100 item(s), 0 matched
 
-4 thing(s) to look at:
+9 thing(s) to look at:
 
 · [UNREACHABLE] Parliamentary library
   https://eparlib.sansad.in/
   fetch failed
 
-· [NEW_ITEM] Bar & Bench
-  Bombay High Court recognises Mumbai traders’ rights over ‘Le Shark’ trademark, rejects UK company&apos;s claim
-  https://www.barandbench.com/news/bombay-high-court-recognises-mumbai-traders-rights-over-le-shark-trademark-rejects-uk-companys-claim
-  matched: Mumbai
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Video | Delhi Protest: 2 Police Personnel Injured In Scuffle Near Jantar Mantar - NDTV
+  https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWjV3czJ6dW43bmN3clQzQm9zd25mNjZFcEtnTEItRUdWODY2TlFMTEtadlQzRk5kc2J6OVJwYUtaODNuQVh6b1ZndlR3X3JpZmNNZkoySVFFajBpTkZCRmxjel90QjYwVDhPYmxfYmV0YVpTM0FMWG1ic09tMTRVOVo2c2NtblRCWmhiMXhCNXNQU0R6ZFhsVWJjYjdORExZdUFwc1h4dUU?oc=5
+  matched: Jantar Mantar
 
-· [NEW_ITEM] Bar & Bench
-  Delhi High Court bars Bajaj Finance from using AI-facial recognition cameras to profile visitors without consent
-  https://www.barandbench.com/news/delhi-high-court-bars-bajaj-finance-from-using-ai-facial-recognition-cameras-to-profile-visitors-without-consent
-  matched: facial recognition
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Prepare for storm: Senior Delhi cop's post ahead of CJP protest - India Today
+  https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGJpUk83cDJ1T1FGSFV6dk5kSE5TLW5HQjVJXzlXNHZQV1hCSmVWZGlTdURwNTl3UVpNZWdyd1FpMlZJTkxmWlFKSUt0Um9ZWUdONXQzTjg0clV3RjNvWFl6Q0VMeG16dW4td2pnWGxBUU9xVGtTMi1nV0Jta25odUpzLWl4NEpUSElTU0UtVTFtZ2xVVWQ5Ui1HYm9oaHo4Uk1HdEFHWFpEUE1DTWE0dEU0NDZ0RWhOSlNEWi1IZFN6REnSAcgBQVVfeXFMT05TMGpSRE9JSlpzYkNJNER0YjdRU1prNGpuZmpVLVdlRWtSTkx5S1ZKQzhDSGxEQk44TmsyRTN1QXhudXJRTURtVXJWWTVBLVBjS3NIeFVVaDR3QW0wcll5cGJnQ3hYSjVmV1h6V0NYWHBockpwWk9EbHFHaGp6YkNxTzBuaTEwNVRIWjEtQ1hMNFZ0VnNzQlhlQzg0ZEpxM01zR0tva05Yd25xcjhXNkZ5dGdiRjUwM1FMNG5nYTdMN2wxV1hIMUU?oc=5
+  matched: CJP protest
 
-· [UNREACHABLE] News: Jantar Mantar and the police action
-  https://news.google.com/rss/search?q=%22Jantar+Mantar%22+(police+OR+court+OR+NHRC+OR+affidavit)&hl=en-IN&gl=IN&ceid=IN:en
-  HTTP 429
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Many dodge police, hide in washrooms to reach Jantar Mantar - The New Indian Express
+  https://news.google.com/rss/articles/CBMivgFBVV95cUxOckk4VTluNDk3WkVyU3M5am5KRlBCZTc3UnBwRXVfWjIxc24yS095WnhUcGh3cUpORjE5R18wMmpTNFhGSGRaWTM5YkhBeE55RlpPQzB3MDdiTUU1UkYxLXBGWVJYeHdET25IcGpfR20wbThCQmVnQzE1S1dHSnBoTWNXVWM4NWpSTFprZ0Q3djdsNUZaNUlsYkFob3FwTlRwYmYyT1dNdkN3dzZ3c0tqOWtSQmNGeUxCdWJ5TTVn0gHLAUFVX3lxTE1OQVM3UGctOXpHYnd4eFRKZ2thVDZkZHdtamNvQW5pWHJnYWdMOGx1LXpLa1JuZnloTlRZNDVGek5yVUpQRGl0bjZlUWdQY0tMZXNWZlB2YmppR1JMR2o1S3gxcFlONGw4dEJOcWNHRlhrb09FLXdyNkV2c0VoTWVvMElrWkdUci1xWVQ0SGRJR0xLT2dITVhyNFJjYUJBZTd3ZkdFTnRyQVdUazlLN3BYN3oxTkd3X0pTOUlldW5qM2Q0aEJOc3pheTZr?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi Police Monitoring Threat Videos Ahead of Jantar Mantar Protest - India News Network
+  https://news.google.com/rss/articles/CBMirwFBVV95cUxNM1BEUzR3eFRyMWhld0dUdnBRbE4tTkl1dmRMRlZ3cy1VcGZTVzFMQjVnN0RpYkFKaWV4c0lsQjZMR2hPUzdpYTBjNnZXS3dQWEFhbWpMTFNuT2pHY2daUzRaQXVrY0k2MS02WEttM0g1bHZoTnZtMGc3SlZxYXk3THRCMTdrYU1WTmxPVEd3RTNZWXZ4YnM0V0k4M1NGNHJsRUEzQ1pUS0tsd2xMRmVN?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Cockroaches, protests and traffic: Jantar Mantar loses its status as Delhi’s protest hub - Bureaucrats India
+  https://news.google.com/rss/articles/CBMizgFBVV95cUxOa0ZnUC1QQXNQbThwQnEtYUF0LWJsZkdrLTlaWWZicTJMUmdDSTFSWkpPNnNROFZLaGtrenZNT0RXMGtaanR2ME5JOUNtbXU0Tkg3ZzBfeE50cGtwWllmeGxlbHlES1RBdjcxNlBBM3RBal9CYnlrRVZTNWVEU3FzVFFJMkFUNmV1WFNxOGstUlplYTRUeUg0MWs2QnhWejRfNm4wbmM3SjJURjNtT2VoZnJEOFZpTXFBaU1OQWRvV0xUalpOUVVGb0RVbEs2dw?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi Police register over 20 FIRs in CJP Jantar Mantar stir case - Telangana Today
+  https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1otZUJubE1EenpoSWZVVU1GcE5teFF4X25jOEloVEFXbGZwQ0dGREJIcmt6RHN5M2JONUdqY09TQldOUkpsUjlkd2JpS1RvcThfazRudGt1aEhOUDdXRDdvSzg0bl9OVWNudGtYaDRoYk9lMFNaQnVPTk9IcXAxajI3cFU1eHhVUS1Md2RlOTRXUjUzTU4w?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  Body cams, facial recognition, drones: How Delhi Police is geared up for CJP's Jantar Mantar 2.0 - India TV News
+  https://news.google.com/rss/articles/CBMimgJBVV95cUxNSW1TSVpUZ3BNdzduaklGZVRVcHhDdzFSNFh6REJQeVB3LVBwQWEwYTc1Nzg1TzhGS3UzWmlBWmRGc013ajk0WWV2RFBsRERibmNIaWdqdXRsOUx3eFhxeWJJQkY3eGFhN05UbGUweXlzeUh4RXR4UG1FdlQ4WlVYYk1Va3llS3MzSUNLa0VjcW5ZaUdwUkZZZjNJeVNEcFk2TFBabGR2R1VWN3g5cVdYelV1Tmc2SGZIUW1PbWUzNm1oZS1SQmZweXJjN2Y4SGZmMnEySDlyVjA1ZWVaSU9GOHg5N1lxeXJTTXhlRktRYW9tSUYtYUlKWFBuMmd2SzU2aWxqUFZHNHdienVsLTNpdlF5d3A3RVd0QlHSAZ8CQVVfeXFMT1dVWkRaNzBDbmtpdlZHdE14Q3hsNm5IcFE5MDhBRXo4bDNKVUlNOXhmVmFTeXY4V1Y4RWt1aHFmX1RraE5XUExEV25XcjdqTHJuQkc4azNIZHpVbThfVVNES01ZZThHb3hvTmgwM0FRUUtydjZyeXhId0dNdjlYMkZFaWduZUNPNWwxNHlxSlF4X21US3NRRDk2c1JqVGVpN3I1OEwxcUdQQnMyck9DUVFRaVpYVk9QQVdhcjhUTE5xZDdvRlhMMElRakFRRTQ4OEtlek9ZVTFpVGxPSHlzZXNkcHFlRVI1S3dqVk9NSTNkUDVJT1c2NDlwc2VxSXQ3VDM3LV9pVUxfTVlCb0pvZ0gxSmRHc3RnY0VvdE9sNE0?oc=5
+  matched: Jantar Mantar, facial recognition
+
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  SC agrees to hear plea against Delhi Police's use of 'facial recognition' at Jantar Mantar protest - Udayavani
+  https://news.google.com/rss/articles/CBMizAFBVV95cUxOai1peTNWd3NoYVBZSjJOS3RSb3hTcFg3eHZTNnFLdURQUzdqQWFyTlk3LUV0aGp3M3hvczFfRFdfOTd2djZQZG5NaExwcmRpMEVibGZvcmd3YXJmVEdvUm1KZ2loRUdFbmluekMxQzN4dXRUN3hCMnpjakV5akRGT193c0IyN0xaendxQm5IWDByQnZfYWttN0s5ZnhvYTJzdmo2WHFzRXhzbHVFSWs3NkZNblk3QzB3c0hmNWR5OWNyTmpXNktlZHU1Ymw?oc=5
+  matched: Jantar Mantar, facial recognition
 

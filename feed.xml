@@ -3,10 +3,19 @@
   <title>WhoGaveTheOrder.in: changes to the record</title>
   <subtitle>Every record that has been added, moved between states, or edited.</subtitle>
   <id>tag:whogavetheorder.in,2026:feed</id>
-  <updated>2026-11-29T10:47:40Z</updated>
+  <updated>2026-11-30T12:05:46Z</updated>
   <link href="https://www.whogavetheorder.in/"/>
   <link rel="self" href="https://www.whogavetheorder.in/feed.xml"/>
   <rights>Reuse with attribution</rights>
+  <entry>
+    <title>7 records edited</title>
+    <id>tag:whogavetheorder.in,2026:change/fb76f7709e</id>
+    <updated>2026-11-30T12:05:46Z</updated>
+    <link href="https://www.whogavetheorder.in/changes.html#fb76f7709e"/>
+    <content type="html">
+      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0313: Oman Observer&lt;/li&gt;&lt;li&gt;Edited Source SRC-0317: Bar &amp;amp; Bench, 1 March 2017&lt;/li&gt;&lt;li&gt;Edited Source SRC-0325: The Tribune, 27 April 2017 (updated 28 April 2017)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0326: The Tribune (Tribune Web Desk, credited to PTI), 30 January 2020, updated 31 January 2020&lt;/li&gt;&lt;li&gt;Edited Source SRC-0327: Gulf News, 30 January 2020&lt;/li&gt;&lt;li&gt;Edited Source SRC-0328: Scroll.in (Scroll Staff), 30 January 2020&lt;/li&gt;&lt;li&gt;Edited Source SRC-0329: Careers360, 30 January 2020&lt;/li&gt;&lt;/ul&gt;
+    </content>
+  </entry>
   <entry>
     <title>5 records edited</title>
     <id>tag:whogavetheorder.in,2026:change/ed5911689c</id>
@@ -446,15 +455,6 @@
     <link href="https://www.whogavetheorder.in/changes.html#e7992445b2"/>
     <content type="html">
       &lt;ul&gt;&lt;li&gt;Edited Source SRC-0164: Round Table India (republishing the Independent Fact Finding Team press statement, 26 March 2016)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0165: People&apos;s Union for Democratic Rights (press statement, 23 March 2016)&lt;/li&gt;&lt;/ul&gt;
-    </content>
-  </entry>
-  <entry>
-    <title>4 records edited</title>
-    <id>tag:whogavetheorder.in,2026:change/f993898dfc</id>
-    <updated>2026-10-18T07:24:22Z</updated>
-    <link href="https://www.whogavetheorder.in/changes.html#f993898dfc"/>
-    <content type="html">
-      &lt;ul&gt;&lt;li&gt;Edited Source SRC-1085: National Human Rights Commission, press release, New Delhi, 19 February 2016&lt;/li&gt;&lt;li&gt;Edited Source SRC-0160: Newslaundry (26 March 2016)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0162: Sabrang India (29 March 2016)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0163: The News Minute (23 March 2016)&lt;/li&gt;&lt;/ul&gt;
     </content>
   </entry>
 </feed>
