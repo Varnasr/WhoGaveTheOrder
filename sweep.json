@@ -1,8 +1,8 @@
 {
   "run": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "targets": 9,
-    "findings": 9,
+    "findings": 8,
     "outcomes": {
       "nothing-published": 1,
       "changed-no-match": 1,
@@ -24,9 +24,9 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Video | Delhi Protest: 2 Police Personnel Injured In Scuffle Near Jantar Mantar - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWjV3czJ6dW43bmN3clQzQm9zd25mNjZFcEtnTEItRUdWODY2TlFMTEtadlQzRk5kc2J6OVJwYUtaODNuQVh6b1ZndlR3X3JpZmNNZkoySVFFajBpTkZCRmxjel90QjYwVDhPYmxfYmV0YVpTM0FMWG1ic09tMTRVOVo2c2NtblRCWmhiMXhCNXNQU0R6ZFhsVWJjYjdORExZdUFwc1h4dUU?oc=5",
-      "date": "Sat, 10 Oct 2026 07:00:00 GMT",
+      "title": "Police excess on Jantar Mantar protest: Only 2 protesters come forward, panel to SC - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWG1HbW5TbTZxN3VlMEVmRDUtVmFJVEV3MGowTDR0SDBqQW9peTFoSGc4c3N5dlZpRWtqOC16S1hQLV9xUExlZGZKVGNjT2ZuUHUwSk1GR05JN01ucnpxT1pRT1hyRGU1dlNKYXVfNFpWeEZreWcxMV9SVmhjYTNTVkwtV0JQWWsyUWoydnBGQ243N1JRZzFqZnNrUlJzdzRYN002RDBoVHdVSll4dUhGN2VvbHhCemJ6NVptTGIxU3p2RHk3Q1VNaVlZOUhjbTjSAdwBQVVfeXFMT3VSZGNxX2FWQlZPTGhRYjk3ZU5qUU1ZTzJWQ3VJRkswSDk3Y3ZLclphZ0Fvd3FMeXF4OWtyMDdhTTlZS1h3QW4zQ21XQXRsT1V2SmdURTFsbmV6bURiVmdLNjlOVmRXVnN5MzJkeWtmOE9rTjhtdjgzc3RHQ3hJQTNjaUdkejlNX3otYmxCLVJnYS1aWUpVcTNvdTBhcFdfMmpnclpRYm5WNmJoUzhnZmJKLVVZTF9DNjh2ekM1b2xpV2xWcEZVelhPN2diRUNlc09NNnprTnBHR1BmZQ?oc=5",
+      "date": "Wed, 02 Dec 2026 17:06:04 GMT",
       "terms": [
         "Jantar Mantar"
       ],
@@ -36,21 +36,9 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Prepare for storm: Senior Delhi cop's post ahead of CJP protest - India Today",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGJpUk83cDJ1T1FGSFV6dk5kSE5TLW5HQjVJXzlXNHZQV1hCSmVWZGlTdURwNTl3UVpNZWdyd1FpMlZJTkxmWlFKSUt0Um9ZWUdONXQzTjg0clV3RjNvWFl6Q0VMeG16dW4td2pnWGxBUU9xVGtTMi1nV0Jta25odUpzLWl4NEpUSElTU0UtVTFtZ2xVVWQ5Ui1HYm9oaHo4Uk1HdEFHWFpEUE1DTWE0dEU0NDZ0RWhOSlNEWi1IZFN6REnSAcgBQVVfeXFMT05TMGpSRE9JSlpzYkNJNER0YjdRU1prNGpuZmpVLVdlRWtSTkx5S1ZKQzhDSGxEQk44TmsyRTN1QXhudXJRTURtVXJWWTVBLVBjS3NIeFVVaDR3QW0wcll5cGJnQ3hYSjVmV1h6V0NYWHBockpwWk9EbHFHaGp6YkNxTzBuaTEwNVRIWjEtQ1hMNFZ0VnNzQlhlQzg0ZEpxM01zR0tva05Yd25xcjhXNkZ5dGdiRjUwM1FMNG5nYTdMN2wxV1hIMUU?oc=5",
-      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "CJP protest"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Many dodge police, hide in washrooms to reach Jantar Mantar - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckk4VTluNDk3WkVyU3M5am5KRlBCZTc3UnBwRXVfWjIxc24yS095WnhUcGh3cUpORjE5R18wMmpTNFhGSGRaWTM5YkhBeE55RlpPQzB3MDdiTUU1UkYxLXBGWVJYeHdET25IcGpfR20wbThCQmVnQzE1S1dHSnBoTWNXVWM4NWpSTFprZ0Q3djdsNUZaNUlsYkFob3FwTlRwYmYyT1dNdkN3dzZ3c0tqOWtSQmNGeUxCdWJ5TTVn0gHLAUFVX3lxTE1OQVM3UGctOXpHYnd4eFRKZ2thVDZkZHdtamNvQW5pWHJnYWdMOGx1LXpLa1JuZnloTlRZNDVGek5yVUpQRGl0bjZlUWdQY0tMZXNWZlB2YmppR1JMR2o1S3gxcFlONGw4dEJOcWNHRlhrb09FLXdyNkV2c0VoTWVvMElrWkdUci1xWVQ0SGRJR0xLT2dITVhyNFJjYUJBZTd3ZkdFTnRyQVdUazlLN3BYN3oxTkd3X0pTOUlldW5qM2Q0aEJOc3pheTZr?oc=5",
-      "date": "Sun, 11 Oct 2026 07:00:00 GMT",
+      "title": "Jantar Mantar protests: Only two complaints filed with Supreme Court inquiry panel - Telegraph India",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOTdYRUlHQVplbGZaY1VhbVNQVjVPbjVkZGg5ejJLWWd4T3RhZXZDWnZlQVhzNVpBU1JCYjA2ZVRjeGoyZkpTdVhXUEVCbW9kVTU0cjlnbVF5NnVsUWZyeTAyVi0wQ1I3eDF1TEllalpFLW81M0ZlUGdYMGlNUndGMmItekE2dDFETVVKZUxWUk5WdUM4RWFtWUgzZlVwSjdPa1Z3N3IxbTA3bVBDM1M1SUlMMmN0bkRrSTAwMkdYYjVoQXJ5TkZ2bllTWnBuZ9IB0wFBVV95cUxNa21xbUMtZXJmcGxoNDhweURtTmwtUzAwOHBrT2NKeHhUNENMZm16bFhhR3RuNzZyZmhnTmJCUWMwc1hVMGdNNmdXYk0xeU1EeDlEaFpRZGhzUXlHVDFLN04wcGRHQ2xwU3M4cnNhY3kwMEZURWV0eFB4OTVEc3BKa29IM1ZDcy1oZ1lmRmpVNFZydGZjMnZSTTBCZk5QN2g1UEt5ZnF4NE9XRGpQenFvcjRWSnpIdnNHR1ZVRDhKRDN1c195cVNqdExUWlhyVUg2WTdn?oc=5",
+      "date": "Wed, 02 Dec 2026 23:15:15 GMT",
       "terms": [
         "Jantar Mantar"
       ],
@@ -60,9 +48,9 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police Monitoring Threat Videos Ahead of Jantar Mantar Protest - India News Network",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM1BEUzR3eFRyMWhld0dUdnBRbE4tTkl1dmRMRlZ3cy1VcGZTVzFMQjVnN0RpYkFKaWV4c0lsQjZMR2hPUzdpYTBjNnZXS3dQWEFhbWpMTFNuT2pHY2daUzRaQXVrY0k2MS02WEttM0g1bHZoTnZtMGc3SlZxYXk3THRCMTdrYU1WTmxPVEd3RTNZWXZ4YnM0V0k4M1NGNHJsRUEzQ1pUS0tsd2xMRmVN?oc=5",
-      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "title": "Jantar Mantar stir: Only 2 complaints before panel probing police excesses; just one protester recorded statement: Supreme Court told - Deccan Herald",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObHQzT0M5SWs0Uk9HcnQtRjB3XzlXc3hqUEhEQ1NuN0VQRWduM29McklMc0U3LTBvZXRkTU44TXA5cktyVDJQUGxsQ0JlTWV4U08zM2VWUjRuVjFWQ3Rvam1JUElaMFpLc0dWeHZTeGxELUtDOHZSenVWLVVmQjJ6VVh5bnhMS1paOXVpSFlBbEFkQlFhQmZDVkFRTHY0YW13NWIwYVF2bE9uUXMtN3Vmc2Z3amJoeXF4RUpWdGlFNzU0UHNacFRFTFhHSUFtV2pIMEdaYVB5VVhHMVFsaVZ5LU92anl5c1dxZkpHWVlaeGZCczdmM1lF?oc=5",
+      "date": "Wed, 02 Dec 2026 15:22:01 GMT",
       "terms": [
         "Jantar Mantar"
       ],
@@ -72,9 +60,9 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Cockroaches, protests and traffic: Jantar Mantar loses its status as Delhi’s protest hub - Bureaucrats India",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa0ZnUC1QQXNQbThwQnEtYUF0LWJsZkdrLTlaWWZicTJMUmdDSTFSWkpPNnNROFZLaGtrenZNT0RXMGtaanR2ME5JOUNtbXU0Tkg3ZzBfeE50cGtwWllmeGxlbHlES1RBdjcxNlBBM3RBal9CYnlrRVZTNWVEU3FzVFFJMkFUNmV1WFNxOGstUlplYTRUeUg0MWs2QnhWejRfNm4wbmM3SjJURjNtT2VoZnJEOFZpTXFBaU1OQWRvV0xUalpOUVVGb0RVbEs2dw?oc=5",
-      "date": "Tue, 13 Oct 2026 05:47:09 GMT",
+      "title": "'Only two protesters have filed complaints so far': Probe panel tells Supreme Court on Jantar Mantar viol - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZEQ3Q2VkYk8xSTZtUnJZa0N1SHlzdXpUd2hMMUdWVzg5a3c3cS1mb0F4UlFzNGZSRW1JVE5sR1ZNYnBHU2xRN1JTVUl0ZzRMVEJjS2lpQloyeEU0WkctczhhNnZVSUE3LXo3MzF6VGFWWWUwdzRNS1hSMkNKbTlpTC1RYUoydUlwU182Q1MxQzF6TmR5bF9qSzNISzJwcTVSR2xzV1BzN05fc3RUZ0U2WHUzWU9oX3J3VWFlNzRMZmM2Vmh3NDJmb3pyRkMyM1dXSHAxRFNYdVJoWlY4blNhdzdiOHNveUNHTjctanBlMVh0YVhWeEh6VDZoMkg2ZlVKTUhVQdIBigJBVV95cUxNZjZLcm8tWGNQYW5zRXlQLS1VWGh5aU54ZHU2Z0Y1X0QweUdhT2kyOHdfVjRINkZETkI5RWZQN3ZFNmFhOTVJb0Zyb3pKU3JYaU5CZWxTUU9Hd3JGa1dsTG56czdyUi1WV3o5M2RJUVNZSy1ERk5EUjAtQmZlYmVobWRfcW5xNTFnRFZLQnowTFJ6YTdfVmVMd2Z3UmNWcTRLbjhpMWlyV1ZRaEdUbGR3cS0zM3I5NjFuTDVITks2N3J2R04wMC1DcWt3c0lTSk9UaUdsOHJxc21PYktaQTdpSkwwTklyQ0EyeFlEbmZ2OHQ1czZ0SjVNYzBGOW9tdDRhTlBKYW4wa2FnZw?oc=5",
+      "date": "Wed, 02 Dec 2026 12:54:00 GMT",
       "terms": [
         "Jantar Mantar"
       ],
@@ -84,9 +72,9 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police register over 20 FIRs in CJP Jantar Mantar stir case - Telangana Today",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1otZUJubE1EenpoSWZVVU1GcE5teFF4X25jOEloVEFXbGZwQ0dGREJIcmt6RHN5M2JONUdqY09TQldOUkpsUjlkd2JpS1RvcThfazRudGt1aEhOUDdXRDdvSzg0bl9OVWNudGtYaDRoYk9lMFNaQnVPTk9IcXAxajI3cFU1eHhVUS1Md2RlOTRXUjUzTU4w?oc=5",
-      "date": "Sun, 11 Oct 2026 07:00:00 GMT",
+      "title": "Animal advocates gather at Delhi’s Jantar Mantar urging the Supreme Court to protect India’s street dogs - Humane World for Animals",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVUhrTk1JMjVyOG5YZFdaNngyeG9nV1B3UXBjOUNsc2ZSWHc0VlVtWjVUM0JyTXJHaVgwcDM3VmhtWDJ0VXlJQU8zZ29EQ0dPTUh0MUZONkxYZW96U3NTdldlTjdUT0RQQlhQd3BvblRQeXQtZmlIeHFCWEt4M1V5MENneENsM3ZhSXNTVFRB?oc=5",
+      "date": "Thu, 02 Apr 2026 12:07:13 GMT",
       "terms": [
         "Jantar Mantar"
       ],
@@ -94,35 +82,33 @@
     },
     {
       "kind": "NEW_ITEM",
-      "target": "news-frt",
-      "label": "News: facial recognition and the surveillance question",
-      "title": "Body cams, facial recognition, drones: How Delhi Police is geared up for CJP's Jantar Mantar 2.0 - India TV News",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSW1TSVpUZ3BNdzduaklGZVRVcHhDdzFSNFh6REJQeVB3LVBwQWEwYTc1Nzg1TzhGS3UzWmlBWmRGc013ajk0WWV2RFBsRERibmNIaWdqdXRsOUx3eFhxeWJJQkY3eGFhN05UbGUweXlzeUh4RXR4UG1FdlQ4WlVYYk1Va3llS3MzSUNLa0VjcW5ZaUdwUkZZZjNJeVNEcFk2TFBabGR2R1VWN3g5cVdYelV1Tmc2SGZIUW1PbWUzNm1oZS1SQmZweXJjN2Y4SGZmMnEySDlyVjA1ZWVaSU9GOHg5N1lxeXJTTXhlRktRYW9tSUYtYUlKWFBuMmd2SzU2aWxqUFZHNHdienVsLTNpdlF5d3A3RVd0QlHSAZ8CQVVfeXFMT1dVWkRaNzBDbmtpdlZHdE14Q3hsNm5IcFE5MDhBRXo4bDNKVUlNOXhmVmFTeXY4V1Y4RWt1aHFmX1RraE5XUExEV25XcjdqTHJuQkc4azNIZHpVbThfVVNES01ZZThHb3hvTmgwM0FRUUtydjZyeXhId0dNdjlYMkZFaWduZUNPNWwxNHlxSlF4X21US3NRRDk2c1JqVGVpN3I1OEwxcUdQQnMyck9DUVFRaVpYVk9QQVdhcjhUTE5xZDdvRlhMMElRakFRRTQ4OEtlek9ZVTFpVGxPSHlzZXNkcHFlRVI1S3dqVk9NSTNkUDVJT1c2NDlwc2VxSXQ3VDM3LV9pVUxfTVlCb0pvZ0gxSmRHc3RnY0VvdE9sNE0?oc=5",
-      "date": "Sat, 10 Oct 2026 07:00:00 GMT",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Jantar Mantar Violence Probe Gets Tepid Response; Only Two Complaints Filed So Far - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjJGWnkwdThhUU40Q2xqanVwN2VRZHE5VFJoMWVEN2NmYTM0TWRHOEhJemdIcFhSRy1qNEJ5MTI5NVlDQ1kwam9rZFhqdTl3TWxsb0lSWXMzQnEwVHlEMUhseUNDWUJxcVpKSGRnTkpBeUttSENLcGFPY0V5X2ZXMnZodWZ4VFZ0N2Rta3ZMSWdQcXVsbS1nUHIwMzVNbUNTQVJVX0RaSEp4U0tpV0ItZV9CSFhxSXpVSi1wZ2dyeFV1WU5KLVluRFZMdUzSAdIBQVVfeXFMTXFyeHdHVTR2TENnTWFSeXBEUGVjLVI0UGp4c015c2tIaWRfWTJjRDlROU5vQmpfMUVwZ0x2ZEt0UXJWNVNHTG5vVGxLTjR5Q3d0c1U5MFduTHpEazZxbXhBNkgzRVltUFFOa3o1b3JnamYwNU41Z2tua1VRb3RDa1VZV2VKZ0doeGRKMFo1ZXI2TUE5OW11UXpxSVZxbFgwQnVzN1FhWUk5XzIyLVVYdThPa1JFWURjcWhXUjRpcW8xMUlVRlJqcnJFSVBvZi14c1hn?oc=5",
+      "date": "Wed, 02 Dec 2026 13:24:40 GMT",
       "terms": [
-        "Jantar Mantar",
-        "facial recognition"
+        "Jantar Mantar"
       ],
-      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
     },
     {
       "kind": "NEW_ITEM",
-      "target": "news-frt",
-      "label": "News: facial recognition and the surveillance question",
-      "title": "SC agrees to hear plea against Delhi Police's use of 'facial recognition' at Jantar Mantar protest - Udayavani",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOai1peTNWd3NoYVBZSjJOS3RSb3hTcFg3eHZTNnFLdURQUzdqQWFyTlk3LUV0aGp3M3hvczFfRFdfOTd2djZQZG5NaExwcmRpMEVibGZvcmd3YXJmVEdvUm1KZ2loRUdFbmluekMxQzN4dXRUN3hCMnpjakV5akRGT193c0IyN0xaendxQm5IWDByQnZfYWttN0s5ZnhvYTJzdmo2WHFzRXhzbHVFSWs3NkZNblk3QzB3c0hmNWR5OWNyTmpXNktlZHU1Ymw?oc=5",
-      "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Only 2 complaints alleging violence during Jantar Mantar protests received by inquiry panel: SC told | India News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU0VPd1NiUm5Cb0pkNzBiX1duLTQzSDFLM3FhWWhBWnNZUXZ3VXhwbDRxS1A2X2JVVVZsYjNxV1N2ZFRDR3hwR0puTHpSeFE4MGtfdFdObHphNG50emJjRkMxSUhKZV9JS2paQm9QMnhObUFnV2RnT0RRX3VHVUhXcF93RWUyN0NRWlV0WDFZZENWVWVJQUlGSGpLVHFyM2hiUElrTEl5ZlRwWVlZN1AxcTJXRW0xQng2UmdfTDRQbWd4bW4tY3dUMVpWaVI1X09DZ3c3bDdzeFQ3UzRfZmlTSDZvM25lOV9ZZVlBaVRGUjNpdGta0gH6AUFVX3lxTE5sQ3pkdXRJbU41clZBaXNZLUFnVm5sbWtCbktGR2hwcFdvcUNVa2hucElvMjdWSTNlckNHendjd2I4dUswY0pCN0NfN0hKeEo1ZlVGQ0NZQUQ2MlBWQ1hfUHlBSFpwUnR4bXVfWlY1WFZWcExDRzBnLUR5MnJ6TWRscjN4V1pzSHprNl9MYVVlMnBCakpoNFN6NFRYaEpWdU9sMmFrTzB4dDNPZ0t6N3B4eDZqOXNnUzE5ZmIzaGRMUEpaUkREMV9QbFRyakljT0hGRkxxMW1NV0swOXJEeF9mQ19Pdmk5Mm5LTDhVWEcwTW4yRVZXT19nTEE?oc=5",
+      "date": "Wed, 02 Dec 2026 11:29:27 GMT",
       "terms": [
-        "Jantar Mantar",
-        "facial recognition"
+        "Jantar Mantar"
       ],
-      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_01.12.2026.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_03.12.2026.pdf",
       "status": 404,
       "outcome": "nothing-published"
     },
@@ -151,7 +137,7 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 5,
+      "items": 0,
       "matched": 0
     },
     {
@@ -159,15 +145,15 @@
       "url": "https://news.google.com/rss/search?q=%22Jantar+Mantar%22+(police+OR+court+OR+NHRC+OR+affidavit)&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 100,
-      "matched": 6
+      "items": 67,
+      "matched": 7
     },
     {
       "id": "news-cases",
       "url": "https://news.google.com/rss/search?q=%22Shailendra+Mani+Tripathi%22+OR+%22Shakeel+Abbas%22+OR+%22280%2F2026%22&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 48,
+      "items": 10,
       "matched": 0
     },
     {
@@ -175,15 +161,15 @@
       "url": "https://news.google.com/rss/search?q=(%22facial+recognition%22+OR+%22Crime+Kundli%22)+(%22Delhi+Police%22+OR+protest)&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 100,
-      "matched": 2
+      "items": 48,
+      "matched": 0
     },
     {
       "id": "news-bihar",
       "url": "https://news.google.com/rss/search?q=(Patna+OR+Katihar+OR+Munger)+(lathi+OR+police+action+OR+protest)+students&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 100,
+      "items": 52,
       "matched": 0
     }
   ]
