@@ -1,52 +1,17 @@
-Sweep 2026-12-03: 9 targets, 175 watch terms.
+Sweep 2026-12-04: 9 targets, 175 watch terms.
   nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
   matched            nhrc-press
   unreachable        eparlib
   ok                 barandbench  0 item(s), 0 matched
-  ok                 news-delhi  67 item(s), 7 matched
-  ok                 news-cases  10 item(s), 0 matched
+  ok                 news-delhi  57 item(s), 0 matched
+  ok                 news-cases  9 item(s), 0 matched
   ok                 news-frt  48 item(s), 0 matched
-  ok                 news-bihar  52 item(s), 0 matched
+  ok                 news-bihar  100 item(s), 0 matched
 
-8 thing(s) to look at:
+1 thing(s) to look at:
 
 · [UNREACHABLE] Parliamentary library
   https://eparlib.sansad.in/
   fetch failed
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Police excess on Jantar Mantar protest: Only 2 protesters come forward, panel to SC - The New Indian Express
-  https://news.google.com/rss/articles/CBMizwFBVV95cUxNWG1HbW5TbTZxN3VlMEVmRDUtVmFJVEV3MGowTDR0SDBqQW9peTFoSGc4c3N5dlZpRWtqOC16S1hQLV9xUExlZGZKVGNjT2ZuUHUwSk1GR05JN01ucnpxT1pRT1hyRGU1dlNKYXVfNFpWeEZreWcxMV9SVmhjYTNTVkwtV0JQWWsyUWoydnBGQ243N1JRZzFqZnNrUlJzdzRYN002RDBoVHdVSll4dUhGN2VvbHhCemJ6NVptTGIxU3p2RHk3Q1VNaVlZOUhjbTjSAdwBQVVfeXFMT3VSZGNxX2FWQlZPTGhRYjk3ZU5qUU1ZTzJWQ3VJRkswSDk3Y3ZLclphZ0Fvd3FMeXF4OWtyMDdhTTlZS1h3QW4zQ21XQXRsT1V2SmdURTFsbmV6bURiVmdLNjlOVmRXVnN5MzJkeWtmOE9rTjhtdjgzc3RHQ3hJQTNjaUdkejlNX3otYmxCLVJnYS1aWUpVcTNvdTBhcFdfMmpnclpRYm5WNmJoUzhnZmJKLVVZTF9DNjh2ekM1b2xpV2xWcEZVelhPN2diRUNlc09NNnprTnBHR1BmZQ?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Jantar Mantar protests: Only two complaints filed with Supreme Court inquiry panel - Telegraph India
-  https://news.google.com/rss/articles/CBMizgFBVV95cUxPOTdYRUlHQVplbGZaY1VhbVNQVjVPbjVkZGg5ejJLWWd4T3RhZXZDWnZlQVhzNVpBU1JCYjA2ZVRjeGoyZkpTdVhXUEVCbW9kVTU0cjlnbVF5NnVsUWZyeTAyVi0wQ1I3eDF1TEllalpFLW81M0ZlUGdYMGlNUndGMmItekE2dDFETVVKZUxWUk5WdUM4RWFtWUgzZlVwSjdPa1Z3N3IxbTA3bVBDM1M1SUlMMmN0bkRrSTAwMkdYYjVoQXJ5TkZ2bllTWnBuZ9IB0wFBVV95cUxNa21xbUMtZXJmcGxoNDhweURtTmwtUzAwOHBrT2NKeHhUNENMZm16bFhhR3RuNzZyZmhnTmJCUWMwc1hVMGdNNmdXYk0xeU1EeDlEaFpRZGhzUXlHVDFLN04wcGRHQ2xwU3M4cnNhY3kwMEZURWV0eFB4OTVEc3BKa29IM1ZDcy1oZ1lmRmpVNFZydGZjMnZSTTBCZk5QN2g1UEt5ZnF4NE9XRGpQenFvcjRWSnpIdnNHR1ZVRDhKRDN1c195cVNqdExUWlhyVUg2WTdn?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Jantar Mantar stir: Only 2 complaints before panel probing police excesses; just one protester recorded statement: Supreme Court told - Deccan Herald
-  https://news.google.com/rss/articles/CBMi9wFBVV95cUxObHQzT0M5SWs0Uk9HcnQtRjB3XzlXc3hqUEhEQ1NuN0VQRWduM29McklMc0U3LTBvZXRkTU44TXA5cktyVDJQUGxsQ0JlTWV4U08zM2VWUjRuVjFWQ3Rvam1JUElaMFpLc0dWeHZTeGxELUtDOHZSenVWLVVmQjJ6VVh5bnhMS1paOXVpSFlBbEFkQlFhQmZDVkFRTHY0YW13NWIwYVF2bE9uUXMtN3Vmc2Z3amJoeXF4RUpWdGlFNzU0UHNacFRFTFhHSUFtV2pIMEdaYVB5VVhHMVFsaVZ5LU92anl5c1dxZkpHWVlaeGZCczdmM1lF?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  'Only two protesters have filed complaints so far': Probe panel tells Supreme Court on Jantar Mantar viol - The Times of India
-  https://news.google.com/rss/articles/CBMihAJBVV95cUxPZEQ3Q2VkYk8xSTZtUnJZa0N1SHlzdXpUd2hMMUdWVzg5a3c3cS1mb0F4UlFzNGZSRW1JVE5sR1ZNYnBHU2xRN1JTVUl0ZzRMVEJjS2lpQloyeEU0WkctczhhNnZVSUE3LXo3MzF6VGFWWWUwdzRNS1hSMkNKbTlpTC1RYUoydUlwU182Q1MxQzF6TmR5bF9qSzNISzJwcTVSR2xzV1BzN05fc3RUZ0U2WHUzWU9oX3J3VWFlNzRMZmM2Vmh3NDJmb3pyRkMyM1dXSHAxRFNYdVJoWlY4blNhdzdiOHNveUNHTjctanBlMVh0YVhWeEh6VDZoMkg2ZlVKTUhVQdIBigJBVV95cUxNZjZLcm8tWGNQYW5zRXlQLS1VWGh5aU54ZHU2Z0Y1X0QweUdhT2kyOHdfVjRINkZETkI5RWZQN3ZFNmFhOTVJb0Zyb3pKU3JYaU5CZWxTUU9Hd3JGa1dsTG56czdyUi1WV3o5M2RJUVNZSy1ERk5EUjAtQmZlYmVobWRfcW5xNTFnRFZLQnowTFJ6YTdfVmVMd2Z3UmNWcTRLbjhpMWlyV1ZRaEdUbGR3cS0zM3I5NjFuTDVITks2N3J2R04wMC1DcWt3c0lTSk9UaUdsOHJxc21PYktaQTdpSkwwTklyQ0EyeFlEbmZ2OHQ1czZ0SjVNYzBGOW9tdDRhTlBKYW4wa2FnZw?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Animal advocates gather at Delhi’s Jantar Mantar urging the Supreme Court to protect India’s street dogs - Humane World for Animals
-  https://news.google.com/rss/articles/CBMijgFBVV95cUxPVUhrTk1JMjVyOG5YZFdaNngyeG9nV1B3UXBjOUNsc2ZSWHc0VlVtWjVUM0JyTXJHaVgwcDM3VmhtWDJ0VXlJQU8zZ29EQ0dPTUh0MUZONkxYZW96U3NTdldlTjdUT0RQQlhQd3BvblRQeXQtZmlIeHFCWEt4M1V5MENneENsM3ZhSXNTVFRB?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Jantar Mantar Violence Probe Gets Tepid Response; Only Two Complaints Filed So Far - ETV Bharat
-  https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjJGWnkwdThhUU40Q2xqanVwN2VRZHE5VFJoMWVEN2NmYTM0TWRHOEhJemdIcFhSRy1qNEJ5MTI5NVlDQ1kwam9rZFhqdTl3TWxsb0lSWXMzQnEwVHlEMUhseUNDWUJxcVpKSGRnTkpBeUttSENLcGFPY0V5X2ZXMnZodWZ4VFZ0N2Rta3ZMSWdQcXVsbS1nUHIwMzVNbUNTQVJVX0RaSEp4U0tpV0ItZV9CSFhxSXpVSi1wZ2dyeFV1WU5KLVluRFZMdUzSAdIBQVVfeXFMTXFyeHdHVTR2TENnTWFSeXBEUGVjLVI0UGp4c015c2tIaWRfWTJjRDlROU5vQmpfMUVwZ0x2ZEt0UXJWNVNHTG5vVGxLTjR5Q3d0c1U5MFduTHpEazZxbXhBNkgzRVltUFFOa3o1b3JnamYwNU41Z2tua1VRb3RDa1VZV2VKZ0doeGRKMFo1ZXI2TUE5OW11UXpxSVZxbFgwQnVzN1FhWUk5XzIyLVVYdThPa1JFWURjcWhXUjRpcW8xMUlVRlJqcnJFSVBvZi14c1hn?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Only 2 complaints alleging violence during Jantar Mantar protests received by inquiry panel: SC told | India News - Hindustan Times
-  https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU0VPd1NiUm5Cb0pkNzBiX1duLTQzSDFLM3FhWWhBWnNZUXZ3VXhwbDRxS1A2X2JVVVZsYjNxV1N2ZFRDR3hwR0puTHpSeFE4MGtfdFdObHphNG50emJjRkMxSUhKZV9JS2paQm9QMnhObUFnV2RnT0RRX3VHVUhXcF93RWUyN0NRWlV0WDFZZENWVWVJQUlGSGpLVHFyM2hiUElrTEl5ZlRwWVlZN1AxcTJXRW0xQng2UmdfTDRQbWd4bW4tY3dUMVpWaVI1X09DZ3c3bDdzeFQ3UzRfZmlTSDZvM25lOV9ZZVlBaVRGUjNpdGta0gH6AUFVX3lxTE5sQ3pkdXRJbU41clZBaXNZLUFnVm5sbWtCbktGR2hwcFdvcUNVa2hucElvMjdWSTNlckNHendjd2I4dUswY0pCN0NfN0hKeEo1ZlVGQ0NZQUQ2MlBWQ1hfUHlBSFpwUnR4bXVfWlY1WFZWcExDRzBnLUR5MnJ6TWRscjN4V1pzSHprNl9MYVVlMnBCakpoNFN6NFRYaEpWdU9sMmFrTzB4dDNPZ0t6N3B4eDZqOXNnUzE5ZmIzaGRMUEpaUkREMV9QbFRyakljT0hGRkxxMW1NV0swOXJEeF9mQ19Pdmk5Mm5LTDhVWEcwTW4yRVZXT19nTEE?oc=5
-  matched: Jantar Mantar
 
