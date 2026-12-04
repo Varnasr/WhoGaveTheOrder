@@ -5,6 +5,86 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "b559fe78ae",
+    "date": "2026-12-03T00:50:25Z",
+    "subject": "Sweep log and archived copies for 2026-12-03 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0337",
+        "kind": "Source",
+        "title": "ETV Bharat, 25 January 2022 (agency inputs)",
+        "state": null,
+        "url": "https://www.etvbharat.com/english/bharat/students-protest-against-railway-exams-in-patna-block-railway-tracks/na20220125201327012",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "https://web.archive.org/web/20261203004826/https://www.etvbharat.com/english/bharat/students-protest-against-railway-exams-in-patna-block-railway-tracks/na20220125201327012"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0340",
+        "kind": "Source",
+        "title": "The Quint, 28 January 2022 (cites The Indian Express and ANI)",
+        "state": null,
+        "url": "https://www.thequint.com/amp/story/news/india/railway-exam-protest-students-arrested-coaching-centre-owners-named-in-fir",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20220128061329/https://www.thequint.com/amp/story/news/india/railway-exam-protest-students-arrested-coaching-centre-owners-named-in-fir"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0342",
+        "kind": "Source",
+        "title": "India TV, 28 January 2022 (PTI)",
+        "state": null,
+        "url": "https://www.indiatvnews.com/news/india/rrb-ntpc-protests-aspirants-pelting-stones-vandalism-rajendra-nagar-terminal-bihar-bandh-live-railway-recruitment-board-rrb-ntpc-stage-1-exam-results-2022-01-28-756694",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20220526053043/https://www.indiatvnews.com/news/india/rrb-ntpc-protests-aspirants-pelting-stones-vandalism-rajendra-nagar-terminal-bihar-bandh-live-railway-recruitment-board-rrb-ntpc-stage-1-exam-results-2022-0…"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0343",
+        "kind": "Source",
+        "title": "The Quint, 27 January 2022 (cites The New Indian Express)",
+        "state": null,
+        "url": "https://www.thequint.com/amp/story/news/india/railways-exam-protest-bihar-fir-khan-sir-others-students-inciting-violence",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20221010105437/https://www.thequint.com/amp/story/news/india/railways-exam-protest-bihar-fir-khan-sir-others-students-inciting-violence"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0344",
+        "kind": "Source",
+        "title": "The Quint, 27 January 2022",
+        "state": null,
+        "url": "https://www.thequint.com/news/india/railway-ministry-buckles-under-protests-by-job-aspirants-suspends-ntpc-exam",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20240422095605/https://www.thequint.com/news/india/railway-ministry-buckles-under-protests-by-job-aspirants-suspends-ntpc-exam"
+          }
+        ]
+      }
+    ],
+    "summary": "5 records edited"
+  },
+  {
     "commit": "8dfeccac84",
     "date": "2026-12-01T19:39:36Z",
     "subject": "Sweep log and archived copies for 2026-12-01 [skip ci]",
@@ -32264,351 +32344,5 @@ WGO.changes = [
       }
     ],
     "summary": "12 records added · 23 records edited"
-  },
-  {
-    "commit": "78afd3bbd4",
-    "date": "2026-08-19T09:33:52Z",
-    "subject": "Archive the sources, and check that corroboration is real",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "PROC-SC-005",
-        "kind": "Evidence",
-        "title": "Delhi Police filed an affidavit in the Supreme Court proceedings, reported on 18 August 2026, stating that no excessive force was used at Jantar Mantar on 20 Ju",
-        "state": "CORROBORATED",
-        "url": "evidence.html?id=PROC-SC-005",
-        "fields": [
-          {
-            "field": "sourceIds",
-            "from": "SRC-0023, SRC-0024, SRC-0012",
-            "to": "SRC-0023, SRC-0024"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0002",
-        "kind": "Source",
-        "title": "Free Press Journal",
-        "state": null,
-        "url": "https://www.freepressjournal.in/education/nhrc-takes-cognisance-of-delhi-police-action-during-jantar-mantar-student-protest-seeks-report-within-two-weeks",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260729032125/https://www.freepressjournal.in/education/nhrc-takes-cognisance-of-delhi-police-action-during-jantar-mantar-student-protest-seeks-report-within-two-weeks"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0003",
-        "kind": "Source",
-        "title": "Deccan Herald",
-        "state": null,
-        "url": "https://www.deccanherald.com/india/delhi/fresh-chaos-erupts-at-jantar-mantar-as-protestors-police-clash-4083673",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260723015002/https://www.deccanherald.com/india/delhi/fresh-chaos-erupts-at-jantar-mantar-as-protestors-police-clash-4083673"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0004",
-        "kind": "Source",
-        "title": "The Quint",
-        "state": null,
-        "url": "https://www.thequint.com/news/breaking-news/bihar-student-protests-lathi-charge-patna-police-response",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260816153039/https://www.thequint.com/news/breaking-news/bihar-student-protests-lathi-charge-patna-police-response"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0005",
-        "kind": "Source",
-        "title": "India TV",
-        "state": null,
-        "url": "https://www.indiatvnews.com/bihar/news-bihar-students-protest-turns-violent-in-katihar-patna-munger-police-lathicharge-protesters-hurl-stones-latest-updates-2026-07-23-1049145",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260730111921/https://www.indiatvnews.com/bihar/news-bihar-students-protest-turns-violent-in-katihar-patna-munger-police-lathicharge-protesters-hurl-stones-latest-updates-2026-07-23-1049145"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0006",
-        "kind": "Source",
-        "title": "The Week",
-        "state": null,
-        "url": "https://www.theweek.in/news/india/2026/07/25/bihar-bandh-police-lathi-charge-student-protesters-in-patna-17-detained-as-demonstrators-break-barricades-pelt-stones.html",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260728020125/https://www.theweek.in/news/india/2026/07/25/bihar-bandh-police-lathi-charge-student-protesters-in-patna-17-detained-as-demonstrators-break-barricades-pelt-stones.html"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0008",
-        "kind": "Source",
-        "title": "The Week",
-        "state": null,
-        "url": "https://www.theweek.in/news/india/2026/07/22/why-delhi-hc-asked-police-to-keep-video-evidence-of-cjp-protest-not-isolated-incidents.html",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260723152046/https://www.theweek.in/news/india/2026/07/22/why-delhi-hc-asked-police-to-keep-video-evidence-of-cjp-protest-not-isolated-incidents.html"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0009",
-        "kind": "Source",
-        "title": "LiveLaw",
-        "state": null,
-        "url": "https://www.livelaw.in/high-court/delhi-high-court/jantar-mantar-protest-delhi-police-force-response-cctv-preservation-ordered-cjp-march-neet-leak-542382",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260729054440/https://www.livelaw.in/high-court/delhi-high-court/jantar-mantar-protest-delhi-police-force-response-cctv-preservation-ordered-cjp-march-neet-leak-542382"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0010",
-        "kind": "Source",
-        "title": "SCC Online blog",
-        "state": null,
-        "url": "https://www.scconline.com/blog/post/2026/07/29/neet-paper-leak-protest-proceedings-sc-interim-directions-police-violence/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260806090409/https://www.scconline.com/blog/post/2026/07/29/neet-paper-leak-protest-proceedings-sc-interim-directions-police-violence/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0011",
-        "kind": "Source",
-        "title": "LiveLaw",
-        "state": null,
-        "url": "https://www.livelaw.in/top-stories/supreme-court-student-protests-delhi-police-affidavit-facial-recognition-software-only-captures-serious-offense-criminals-546263",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260818115301/https://www.livelaw.in/top-stories/supreme-court-student-protests-delhi-police-affidavit-facial-recognition-software-only-captures-serious-offense-criminals-546263"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0017",
-        "kind": "Source",
-        "title": "Deccan Chronicle",
-        "state": null,
-        "url": "https://www.deccanchronicle.com/nation/current-affairs/nhrc-takes-suo-motu-cognisance-of-police-action-during-cjp-protest-1974561",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260729035104/https://www.deccanchronicle.com/nation/current-affairs/nhrc-takes-suo-motu-cognisance-of-police-action-during-cjp-protest-1974561"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0018",
-        "kind": "Source",
-        "title": "ANI via IndiasNews",
-        "state": null,
-        "url": "https://www.indiasnews.net/news/279202613/complaint-filed-with-nhrc-seeking-independent-inquiry-into-police-action-at-jantar-mantar",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260723070940/https://www.indiasnews.net/news/279202613/complaint-filed-with-nhrc-seeking-independent-inquiry-into-police-action-at-jantar-mantar"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0027",
-        "kind": "Source",
-        "title": "India Code",
-        "state": null,
-        "url": "https://www.indiacode.nic.in/bitstream/123456789/20340/1/bnss,_2023.pdf",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260121073438/https://www.indiacode.nic.in/bitstream/123456789/20340/1/bnss%2C_2023.pdf"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0028",
-        "kind": "Source",
-        "title": "Bureau of Police Research and Development",
-        "state": null,
-        "url": "https://bprd.nic.in/uploads/pdf/Comparison%20summary%20BNSS%20to%20CrPC.pdf",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260215214604/https://bprd.nic.in/uploads/pdf/Comparison%20summary%20BNSS%20to%20CrPC.pdf"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0029",
-        "kind": "Source",
-        "title": "Uttar Pradesh Police",
-        "state": null,
-        "url": "https://uppolice.gov.in/site/writereaddata/siteContent/Three%20New%20Major%20Acts/202407031502194192BNSS2023-20-45.pdf",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20250524091156/https://uppolice.gov.in/site/writereaddata/siteContent/Three%20New%20Major%20Acts/202407031502194192BNSS2023-20-45.pdf"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0031",
-        "kind": "Source",
-        "title": "Justice Definitions Project",
-        "state": null,
-        "url": "https://www.lawandjusticewiki.org/wiki/Extra-judicial_killings",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260518085831/https://www.lawandjusticewiki.org/wiki/Extra-judicial_killings"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0032",
-        "kind": "Source",
-        "title": "ApniLaw",
-        "state": null,
-        "url": "https://www.apnilaw.com/bare-act/bnss/section-196-bharatiya-nagarik-suraksha-sanhitabnss-inquiry-by-magistrate-into-cause-of-death/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20250906102438/https://www.apnilaw.com/bare-act/bnss/section-196-bharatiya-nagarik-suraksha-sanhitabnss-inquiry-by-magistrate-into-cause-of-death/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0033",
-        "kind": "Source",
-        "title": "India Code",
-        "state": null,
-        "url": "https://www.indiacode.nic.in/bitstream/123456789/13669/1/delhi_police_act.pdf",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20240809212750/https://www.indiacode.nic.in/bitstream/123456789/13669/1/delhi_police_act.pdf"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0034",
-        "kind": "Source",
-        "title": "indianemployees.com",
-        "state": null,
-        "url": "https://www.indianemployees.com/acts-rules/details/delhi-police-act-1978",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20220329071954/https://www.indianemployees.com/acts-rules/details/delhi-police-act-1978"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0035",
-        "kind": "Source",
-        "title": "India Code",
-        "state": null,
-        "url": "https://www.indiacode.nic.in/bitstream/123456789/20371/1/ashtra_police.pdf",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20251230215513/https://www.indiacode.nic.in/bitstream/123456789/20371/1/ashtra_police.pdf"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0037",
-        "kind": "Source",
-        "title": "India Code",
-        "state": null,
-        "url": "https://www.indiacode.nic.in/bitstream/123456789/11209/1/1094_bihar_bihar_police_act_2007.pdf",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260612162516/https://www.indiacode.nic.in/bitstream/123456789/11209/1/1094_bihar_bihar_police_act_2007.pdf"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0040",
-        "kind": "Source",
-        "title": "Ministry of Home Affairs",
-        "state": null,
-        "url": "https://www.mha.gov.in/sites/default/files/2025-04/NHRCselectedlettersandguidelinesondeathsincustody_09042019_0[1]_4.pdf",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260520201057/https://www.mha.gov.in/sites/default/files/2025-04/NHRCselectedlettersandguidelinesondeathsincustody_09042019_0%5B1%5D_4.pdf"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0041",
-        "kind": "Source",
-        "title": "NHRC",
-        "state": null,
-        "url": "https://nhrc.nic.in/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20251011104825/https://nhrc.nic.in/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0042",
-        "kind": "Source",
-        "title": "NHRC",
-        "state": null,
-        "url": "https://nhrc.nic.in/investigation-division",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260725004141/https://nhrc.nic.in/investigation-division"
-          }
-        ]
-      }
-    ],
-    "summary": "24 records edited"
   }
 ];

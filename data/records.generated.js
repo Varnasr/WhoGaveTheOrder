@@ -3497,8 +3497,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.thequint.com/news/india/explained-the-railways-exam-controversy-its-fallout-the-official-response",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20220630011434/https://www.thequint.com/news/india/explained-the-railways-exam-controversy-its-fallout-the-official-response",
+    "archivedOn": "2026-12-04",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3530,8 +3530,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.indiatvnews.com/news/india/rrb-ntpc-protest-updates-rrb-ntpc-job-aspirants-clash-prayagraj-lathi-charge-on-students-railways-exam-delayed-railway-recruitment-board-2022-01-27-756498",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20250413184601/https://www.indiatvnews.com/news/india/rrb-ntpc-protest-updates-rrb-ntpc-job-aspirants-clash-prayagraj-lathi-charge-on-students-railways-exam-delayed-railway-recruitment-board-2022-01-27-756498",
+    "archivedOn": "2026-12-04",
     "sha256": null,
     "originatesFrom": "Statements of the Prayagraj SSP at Police Lines, Prayagraj, 26 January 2022, as reported"
   },
@@ -3541,8 +3541,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.newslaundry.com/2022/02/10/politicians-want-us-divided-in-prayagraj-a-wait-for-jobs-amid-poll-promises",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260517234946/https://www.newslaundry.com/2022/02/10/politicians-want-us-divided-in-prayagraj-a-wait-for-jobs-amid-poll-promises",
+    "archivedOn": "2026-12-04",
     "sha256": null,
     "originatesFrom": null
   },
