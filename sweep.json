@@ -1,8 +1,8 @@
 {
   "run": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "targets": 9,
-    "findings": 1,
+    "findings": 13,
     "outcomes": {
       "nothing-published": 1,
       "changed-no-match": 1,
@@ -13,18 +13,178 @@
   },
   "findings": [
     {
+      "kind": "CHANGED_MATCH",
+      "target": "nhrc-press",
+      "label": "NHRC press releases",
+      "url": "https://nhrc.nic.in/media/press-release",
+      "terms": [
+        "Jantar Mantar",
+        "Hyderabad",
+        "Aligarh",
+        "Kolkata",
+        "Lucknow",
+        "Ballia",
+        "West Bengal",
+        "Madhya Pradesh",
+        "Darbhanga"
+      ],
+      "snippets": [
+        "f the reported sexual harassment of three journalists by Delhi Police personnel during a protest at Jantar Mantar, New Delhi on 3rd October 2026 --> Article ID 6378 --> Release Date 08-Oct-2026 Entry Date 2026-10-08 15:33:00 --> NHRC, India takes suo motu cognizance of the",
+        "0 --> NHRC, India’s intervention leads to establishment of a Gender-Neutral Cell at Central Prison, Hyderabad for persons with diverse gender identities and expressions --> Article ID 6404 --> Release Date 03-Nov-2026 Entry Date 2026-11-03 17:33:00 --> NHRC, India take",
+        "nce of the reported sexual abuse of two teachers at a private school by the owner&#039;s brother in Aligarh district, Uttar Pradesh --> Article ID 6414 --> Release Date 05-Nov-2026 Entry Date 2026-11-05 17:09:00 --> NHRC, India takes suo motu cognizance of the report",
+        "suo motu cognizance of the reported parading of three persons in a semi-nude condition by police in Kolkata, West Bengal --> Article ID 6400 --> Release Date 28-Oct-2026 Entry Date 2026-10-28 11:00:00 --> The NHRC, India issues an Advisory on the ‘Protection of Human"
+      ],
+      "method": "html",
+      "note": "The Commission has not announced the suo motu proceeding on its own page. If it does, or if it reports on the Delhi Police response, it appears here first."
+    },
+    {
       "kind": "UNREACHABLE",
       "target": "eparlib",
       "label": "Parliamentary library",
       "url": "https://eparlib.sansad.in/",
       "detail": "fetch failed",
       "note": "Recorded rather than retried silently. If this persists the route needs replacing."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "barandbench",
+      "label": "Bar & Bench",
+      "title": "Human egg trafficking: Supreme Court protects Hyderabad fertility specialist from arrest",
+      "url": "https://www.barandbench.com/news/litigation/human-egg-trafficking-supreme-court-protects-hyderabad-fertility-specialist-from-arrest",
+      "date": "Fri, 04 Dec 2026 14:58:29 +0530",
+      "terms": [
+        "Hyderabad"
+      ],
+      "note": "Legal reporting carries hearings on the day they happen, usually before anything reaches a court website."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "barandbench",
+      "label": "Bar & Bench",
+      "title": "Mumbai court transfers Jet Airways loan fraud case to magistrate after CBI finds no public servant&apos;s involvement",
+      "url": "https://www.barandbench.com/news/mumbai-court-transfers-jet-airways-loan-fraud-case-to-magistrate-after-cbi-finds-no-public-servants-involvement",
+      "date": "Fri, 04 Dec 2026 14:22:54 +0530",
+      "terms": [
+        "Mumbai"
+      ],
+      "note": "Legal reporting carries hearings on the day they happen, usually before anything reaches a court website."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "barandbench",
+      "label": "Bar & Bench",
+      "title": "Dharavi redevelopment: Supreme Court dismisses UAE firm&apos;s plea against award of tender to Adani",
+      "url": "https://www.barandbench.com/news/litigation/dharavi-redevelopment-supreme-court-dismisses-uae-firms-plea-against-award-of-tender-to-adani",
+      "date": "Fri, 04 Dec 2026 10:41:29 +0530",
+      "terms": [
+        "Dharavi"
+      ],
+      "note": "Legal reporting carries hearings on the day they happen, usually before anything reaches a court website."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "barandbench",
+      "label": "Bar & Bench",
+      "title": "State can&apos;t evade responsibility to provide accommodation to judicial officers: Madhya Pradesh High Court",
+      "url": "https://www.barandbench.com/news/litigation/state-cant-evade-responsibility-to-provide-accommodation-to-judicial-officers-madhya-pradesh-high-court",
+      "date": "Thu, 03 Dec 2026 10:04:15 +0530",
+      "terms": [
+        "Madhya Pradesh"
+      ],
+      "note": "Legal reporting carries hearings on the day they happen, usually before anything reaches a court website."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "barandbench",
+      "label": "Bar & Bench",
+      "title": "CJP Protests: Inquiry panel tells Supreme Court only 2 protestors have filed complaints while more cops have come forward",
+      "url": "https://www.barandbench.com/news/litigation/cjp-protests-inquiry-panel-tells-supreme-court-only-2-protestors-have-filed-complaints-while-more-cops-have-come-forward",
+      "date": "Wed, 02 Dec 2026 14:59:38 +0530",
+      "terms": [
+        "CJP protest"
+      ],
+      "note": "Legal reporting carries hearings on the day they happen, usually before anything reaches a court website."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Home Ministry Declines Information on Closure of Jantar Mantar Citing ‘National Security’ - TheWire.in",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUjFRTl9qUDdJSF9adHR3N0ZHaEVjUzJyelFQQTZ5VlROdXhadFFiTGp6SGE1UkxtUkE1SGFZRW5VYXFmenZUYnBmRHJURW9SVFg3Y25LYlBBWjMtVVQ0NzZJZ2ZBVFZXaUMyX1N5T2F6SEhXSTBKcmMwMkVHQjFMYXlIM3EyUFcta29CN2lmU0h5bzNmYU53c0VMTGhCRWRUek05dmlWaV9VX0lhcGMwdko0ZHhVcW5pRE1rVXowNXI0ZXNNZmfSAcsBQVVfeXFMUHdYNzQ1enBFeWV6ejhyUE5ORmstSGFJbFJZbnNlanlPdnZsUjZhd1RrcHVSczlBT0ROdnlJdE1IRFhaRm9zYWd5SHNVdERkMERtX2ZsWVN4ZmE2Zkl0d05JdVpNNENMc21mcUtkOFVQNzNvTDJTRmtBaUZ4ZjlRUHZEc0lRVHFTc1pYS1pJMG9CQV9NOU9lS01jZ0didzlJRkhOcERUUDZOaFpqM2xua1ZXSmxUM0RGc25QbWt1cVBhWlZkcFNxR2lSRDg?oc=5",
+      "date": "Sat, 28 Nov 2026 07:52:08 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Delhi Police's Facial Recognition Flagged 25 Jailed People at Jantar Mantar, This Dragnet Must End - Internet Freedom Foundation",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQkt6Zjl3cC01RnhPWHFrQ3BIQXNqcFJGUUJhVjhRQXZKU2Z1RU5WcEQyclJQZE1PUzRtVVBReTFlYU93alFSblozNndmR1dfT0xzZE9PZGtoRlc5YjZQWGN0elBoMFNIWVFkVHdFTmRkUUQzaE1LYXR3UHYxMkJQNS1SaTV1V1hLU2FzQXIzNE1LaWN0dG5oTkprb2NLQ2liZXRYZU5xYnpCUDMtNmhTcU1OR0FUQXhCei01aDZtWDZ6QQ?oc=5",
+      "date": "Fri, 04 Sep 2026 12:54:49 GMT",
+      "terms": [
+        "Jantar Mantar",
+        "facial recognition"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Jantar Mantar Protest Flashpoint, CJP Workers Detained, Delhi Police Action - India Today - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUUzQmp6YlRZRW9VUHh6NmVSblhMTjYtYjM1YzdzX0NaVkppNm1FQzZXdzFmZG95ajVBclJiOTRQT2tGc05WTlljMjRSOGZ3cFNxQ1UxM203eUFXX1J6VHZHVU4tdjFXN0pZZ0hXeDkzeGktbG9tWF84VE8ybHVaNEg0OU81cmJVeS1jSzlKb2ZoT25kUnh5VklPS0pwNWxndVk3cmVSaG5ZZ2EtVW95U1lnY0RTTC1lOHhzZl9kbWpLZzY4dVJrU3hkRGtOdFNy0gHWAUFVX3lxTFBOTW0wcE43MDdfWFpoWVJlMzN4aUNCd05RM3Q5S1BHS2k0Mk1za0RQRVFFeTc3TE9MYUdyMkU4ZHVkR2xBWmlIMUdHVFlDMzBfa3pwVllMOXFOdHB4dWNoNWpKUXQ2bTZGVnhVbkhsU05sZ0loM0h6WlRKTXFjd3pBdDl5V3N4Zm5RU2hvRzdyV1Y5cXlDVm1iODZSQWlNTmNSZFJDZnlJLThxUHJXdGN4VlEzUEJQb1pqZktqTWdpNFZGWVo3N1JlTEJPWW5rbEZpRFk0aGc?oc=5",
+      "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Delhi Police denies CJP permission to hold protest at Jantar Mantar tomorrow - The Indian Awaaz",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcF9Ccl84cmxLQmVJTkdUMDUyYllWNURDeU5EQXZvaFc2aDM2dS1fZ0ZjVi0wb1VQSDJqcFlnbnNXMGVNUGRkemgwdVRHNEltOGo1NlVOS1BNeEZENFBFTC1GNi1DSVdKU3FVaVNuNlBHMUJfZ0JmaFRFM01GanQtNkxJaFg5TlB2SlFZazBDalNVNGRQYnl5QlROUTYyWVJlckxLcUhwYw?oc=5",
+      "date": "Fri, 09 Oct 2026 12:37:16 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-frt",
+      "label": "News: facial recognition and the surveillance question",
+      "title": "Facial recognition units deployed at CJP protest site - The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3picUtMYlMwTjdDcW1wMnVzdkVKZk9tSlBOWHNiVVJwTVlaQkoyTHVmNGpUbXpYdGJIS3pFX1hwQ3hUekktVnh3UlRMMkdaQ3JuS0dzX1UwdGxXV2txRDV4eU1yVUoyQTNKVTV4SnBZMW5TLVprYzB5OEFTNm1XQnItMjB0aTlURTQ0ONIBmgFBVV95cUxORXlRbXZUWmdvWGdYX211MXBiQWM0TGhBOGFTb2VuV3RoM0pLMG1YM1NMRjlvTEZYVW4xUmVQQzZDcTlvMU9BcnNjUlFmbkJlVzVJa0pxbW5telF1S29lUWkxVlJDa3cxcjFVMkFycEh2ekV0YWlmQ0FycWtSY0FobWtjUDYxbzZHbklMdkZWWXJ6c2d2clY4WmF3?oc=5",
+      "date": "Sat, 25 Jul 2026 07:00:00 GMT",
+      "terms": [
+        "CJP protest",
+        "facial recognition"
+      ],
+      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-frt",
+      "label": "News: facial recognition and the surveillance question",
+      "title": "CPM leader AA Rahim moves SC against facial recognition surveillance at Jantar Mantar protests - Onmanorama",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUlhwY1RVNTlCeWxONXl6N1JhaFo3UWNhcXlHbDZOalMtLTJaaVJnUU5nX2M2TUZhblhFblFvME1pOFM0VTVzc0VSMWU2dzRXNV9QUjJoYkw5R3Rydm9MOEc3a1U1SzBPRmV5RlNpYXJ4aU12aF9YUW84cEZVV044T1g2M19KMlFoLWZPUzA1dHhMNWxOZXU5WVZONUxXNUN5NjFLeWNac0VWUGhoNzZlalZLVVI1WHlSMU8wN0F3bzJQczJidGNMdUNNajVCak50djhyOExR0gHbAUFVX3lxTFBhaGpfZG5xbmI3NTNLLW8zSUFTQTl0cHpEcXZubTRNelVBcl9tUTV4NXh5YzRPa1lZd1JjYUpRU2tPdnZ5bzNGTDlWMzFvNmQ5TjF1MWhpZW1NSGs3c0p4Z3BXc3EyekFiaWNuNl9nVzU3MzViQmhhY2pIbWRQVS1mSkRIV3B5YnQ2M3llRkVDdlo2dmstdTFvekxzZGJnT2ZQZ2lGTTZLbWVaRzU2WVBlMkxhaGxtZmNpaE9hblM1NVNwMkRrRGk2Slc5NGFJQU9yWU54Z3hPMTJKYw?oc=5",
+      "date": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "terms": [
+        "Jantar Mantar",
+        "facial recognition"
+      ],
+      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_04.12.2026.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_05.12.2026.pdf",
       "status": 404,
       "outcome": "nothing-published"
     },
@@ -53,23 +213,23 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 0,
-      "matched": 0
+      "items": 89,
+      "matched": 5
     },
     {
       "id": "news-delhi",
       "url": "https://news.google.com/rss/search?q=%22Jantar+Mantar%22+(police+OR+court+OR+NHRC+OR+affidavit)&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 57,
-      "matched": 0
+      "items": 100,
+      "matched": 4
     },
     {
       "id": "news-cases",
       "url": "https://news.google.com/rss/search?q=%22Shailendra+Mani+Tripathi%22+OR+%22Shakeel+Abbas%22+OR+%22280%2F2026%22&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 9,
+      "items": 49,
       "matched": 0
     },
     {
@@ -77,8 +237,8 @@
       "url": "https://news.google.com/rss/search?q=(%22facial+recognition%22+OR+%22Crime+Kundli%22)+(%22Delhi+Police%22+OR+protest)&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 48,
-      "matched": 0
+      "items": 100,
+      "matched": 2
     },
     {
       "id": "news-bihar",
