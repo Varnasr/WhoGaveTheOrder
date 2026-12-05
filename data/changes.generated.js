@@ -5,6 +5,58 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "d0ba948762",
+    "date": "2026-12-04T03:27:40Z",
+    "subject": "Sweep log and archived copies for 2026-12-04 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0345",
+        "kind": "Source",
+        "title": "The Quint explainer, 27 January 2022",
+        "state": null,
+        "url": "https://www.thequint.com/news/india/explained-the-railways-exam-controversy-its-fallout-the-official-response",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20220630011434/https://www.thequint.com/news/india/explained-the-railways-exam-controversy-its-fallout-the-official-response"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0348",
+        "kind": "Source",
+        "title": "India TV, 27 January 2022 (PTI)",
+        "state": null,
+        "url": "https://www.indiatvnews.com/news/india/rrb-ntpc-protest-updates-rrb-ntpc-job-aspirants-clash-prayagraj-lathi-charge-on-students-railways-exam-delayed-railway-recruitment-board-2022-01-27-756498",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20250413184601/https://www.indiatvnews.com/news/india/rrb-ntpc-protest-updates-rrb-ntpc-job-aspirants-clash-prayagraj-lathi-charge-on-students-railways-exam-delayed-railway-recruitment-board-2022-01-27-756498"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0349",
+        "kind": "Source",
+        "title": "Newslaundry, 10 February 2022",
+        "state": null,
+        "url": "https://www.newslaundry.com/2022/02/10/politicians-want-us-divided-in-prayagraj-a-wait-for-jobs-amid-poll-promises",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260517234946/https://www.newslaundry.com/2022/02/10/politicians-want-us-divided-in-prayagraj-a-wait-for-jobs-amid-poll-promises"
+          }
+        ]
+      }
+    ],
+    "summary": "3 records edited"
+  },
+  {
     "commit": "b559fe78ae",
     "date": "2026-12-03T00:50:25Z",
     "subject": "Sweep log and archived copies for 2026-12-03 [skip ci]",

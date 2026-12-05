@@ -3420,8 +3420,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://theprint.in/india/rrb-ntpc-result-row-protests-spread-across-bihar-train-services-hit/812913/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261204032427/https://theprint.in/india/rrb-ntpc-result-row-protests-spread-across-bihar-train-services-hit/812913/",
+    "archivedOn": "2026-12-05",
     "sha256": null,
     "originatesFrom": "Patna district administration release and East Central Railway statement, as quoted by PTI"
   },
@@ -3552,8 +3552,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.altnews.in/rrb-ntpc-protest-dainik-jagran-uses-2019-photo-while-reporting-on-police-excess/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260714185723/https://www.altnews.in/rrb-ntpc-protest-dainik-jagran-uses-2019-photo-while-reporting-on-police-excess/",
+    "archivedOn": "2026-12-05",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3563,8 +3563,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://policeworld.businessworld.in/article/UP-Rlwy-Recruitment-Protest-UP-police-allegedly-broke-into-hostels-arrested-students/27-01-2022-418870",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20231001095554/https://policeworld.businessworld.in/article/UP-Rlwy-Recruitment-Protest-UP-police-allegedly-broke-into-hostels-arrested-students/27-01-2022-418870/",
+    "archivedOn": "2026-12-05",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3574,8 +3574,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.oneindia.com/india/rrb-ntpc-protest-2-held-6-cops-suspended-after-clash-with-job-aspirants-in-prayagraj-3363993.html",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20240920112149/https://www.oneindia.com/india/rrb-ntpc-protest-2-held-6-cops-suspended-after-clash-with-job-aspirants-in-prayagraj-3363993.html",
+    "archivedOn": "2026-12-05",
     "sha256": null,
     "originatesFrom": "Statements of the Prayagraj SSP, as reported by PTI"
   },
