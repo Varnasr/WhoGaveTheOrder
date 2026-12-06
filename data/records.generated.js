@@ -3431,8 +3431,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.etvbharat.com/hindi/bihar/state/patna/rrb-ntpc-student-protest-in-bihar/bh20220126095024995",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "https://web.archive.org/web/20261206104022/https://www.etvbharat.com/hindi/bihar/state/patna/rrb-ntpc-student-protest-in-bihar/bh20220126095024995",
+    "archivedOn": "2026-12-06",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3585,8 +3585,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.tribuneindia.com/news/nation/agnipath-protests-army-aspirant-who-lost-life-to-police-bullet-came-from-a-family-of-farmers-404735",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20220629054838/https://www.tribuneindia.com/news/nation/agnipath-protests-army-aspirant-who-lost-life-to-police-bullet-came-from-a-family-of-farmers-404735",
+    "archivedOn": "2026-12-06",
     "sha256": null,
     "originatesFrom": "PTI"
   },
@@ -3607,8 +3607,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.deccanchronicle.com/nation/crime/170622/agnipath-protest-youth-vandalise-secunderabad-railway-station-premise.html",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20241202181314/https://www.deccanchronicle.com/nation/crime/170622/agnipath-protest-youth-vandalise-secunderabad-railway-station-premise.html",
+    "archivedOn": "2026-12-06",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3618,8 +3618,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.thequint.com/news/breaking-news/agnipath-unrest-army-aspirant-who-lost-life-in-police-firing-was-a-farmers-son",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20240907181850/https://www.thequint.com/news/breaking-news/agnipath-unrest-army-aspirant-who-lost-life-in-police-firing-was-a-farmers-son",
+    "archivedOn": "2026-12-06",
     "sha256": null,
     "originatesFrom": null
   },

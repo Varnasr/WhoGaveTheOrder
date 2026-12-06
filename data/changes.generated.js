@@ -5,6 +5,72 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "3a86ae6a97",
+    "date": "2026-12-05T11:00:36Z",
+    "subject": "Sweep log and archived copies for 2026-12-05 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0338",
+        "kind": "Source",
+        "title": "ThePrint (PTI), 25 January 2022",
+        "state": null,
+        "url": "https://theprint.in/india/rrb-ntpc-result-row-protests-spread-across-bihar-train-services-hit/812913/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261204032427/https://theprint.in/india/rrb-ntpc-result-row-protests-spread-across-bihar-train-services-hit/812913/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0350",
+        "kind": "Source",
+        "title": "Alt News, 29 January 2022",
+        "state": null,
+        "url": "https://www.altnews.in/rrb-ntpc-protest-dainik-jagran-uses-2019-photo-while-reporting-on-police-excess/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260714185723/https://www.altnews.in/rrb-ntpc-protest-dainik-jagran-uses-2019-photo-while-reporting-on-police-excess/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0351",
+        "kind": "Source",
+        "title": "BW Police World, 27 January 2022",
+        "state": null,
+        "url": "https://policeworld.businessworld.in/article/UP-Rlwy-Recruitment-Protest-UP-police-allegedly-broke-into-hostels-arrested-students/27-01-2022-418870",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20231001095554/https://policeworld.businessworld.in/article/UP-Rlwy-Recruitment-Protest-UP-police-allegedly-broke-into-hostels-arrested-students/27-01-2022-418870/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0352",
+        "kind": "Source",
+        "title": "Oneindia, 27 January 2022 (PTI text)",
+        "state": null,
+        "url": "https://www.oneindia.com/india/rrb-ntpc-protest-2-held-6-cops-suspended-after-clash-with-job-aspirants-in-prayagraj-3363993.html",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20240920112149/https://www.oneindia.com/india/rrb-ntpc-protest-2-held-6-cops-suspended-after-clash-with-job-aspirants-in-prayagraj-3363993.html"
+          }
+        ]
+      }
+    ],
+    "summary": "4 records edited"
+  },
+  {
     "commit": "d0ba948762",
     "date": "2026-12-04T03:27:40Z",
     "subject": "Sweep log and archived copies for 2026-12-04 [skip ci]",
