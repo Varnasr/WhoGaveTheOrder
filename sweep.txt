@@ -1,76 +1,22 @@
-Sweep 2026-12-05: 9 targets, 175 watch terms.
+Sweep 2026-12-06: 9 targets, 175 watch terms.
   nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
   matched            nhrc-press
   unreachable        eparlib
-  ok                 barandbench  89 item(s), 5 matched
-  ok                 news-delhi  100 item(s), 4 matched
-  ok                 news-cases  49 item(s), 0 matched
-  ok                 news-frt  100 item(s), 2 matched
-  ok                 news-bihar  100 item(s), 0 matched
+  ok                 barandbench  1 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 0 matched
+  ok                 news-cases  48 item(s), 0 matched
+  ok                 news-frt  100 item(s), 0 matched
+  ok                 news-bihar  100 item(s), 1 matched
 
-13 thing(s) to look at:
-
-· [CHANGED_MATCH] NHRC press releases
-  https://nhrc.nic.in/media/press-release
-  matched: Jantar Mantar, Hyderabad, Aligarh, Kolkata, Lucknow, Ballia, West Bengal, Madhya Pradesh, Darbhanga
+2 thing(s) to look at:
 
 · [UNREACHABLE] Parliamentary library
   https://eparlib.sansad.in/
   fetch failed
 
-· [NEW_ITEM] Bar & Bench
-  Human egg trafficking: Supreme Court protects Hyderabad fertility specialist from arrest
-  https://www.barandbench.com/news/litigation/human-egg-trafficking-supreme-court-protects-hyderabad-fertility-specialist-from-arrest
-  matched: Hyderabad
-
-· [NEW_ITEM] Bar & Bench
-  Mumbai court transfers Jet Airways loan fraud case to magistrate after CBI finds no public servant&apos;s involvement
-  https://www.barandbench.com/news/mumbai-court-transfers-jet-airways-loan-fraud-case-to-magistrate-after-cbi-finds-no-public-servants-involvement
-  matched: Mumbai
-
-· [NEW_ITEM] Bar & Bench
-  Dharavi redevelopment: Supreme Court dismisses UAE firm&apos;s plea against award of tender to Adani
-  https://www.barandbench.com/news/litigation/dharavi-redevelopment-supreme-court-dismisses-uae-firms-plea-against-award-of-tender-to-adani
-  matched: Dharavi
-
-· [NEW_ITEM] Bar & Bench
-  State can&apos;t evade responsibility to provide accommodation to judicial officers: Madhya Pradesh High Court
-  https://www.barandbench.com/news/litigation/state-cant-evade-responsibility-to-provide-accommodation-to-judicial-officers-madhya-pradesh-high-court
-  matched: Madhya Pradesh
-
-· [NEW_ITEM] Bar & Bench
-  CJP Protests: Inquiry panel tells Supreme Court only 2 protestors have filed complaints while more cops have come forward
-  https://www.barandbench.com/news/litigation/cjp-protests-inquiry-panel-tells-supreme-court-only-2-protestors-have-filed-complaints-while-more-cops-have-come-forward
-  matched: CJP protest
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Home Ministry Declines Information on Closure of Jantar Mantar Citing ‘National Security’ - TheWire.in
-  https://news.google.com/rss/articles/CBMixgFBVV95cUxPUjFRTl9qUDdJSF9adHR3N0ZHaEVjUzJyelFQQTZ5VlROdXhadFFiTGp6SGE1UkxtUkE1SGFZRW5VYXFmenZUYnBmRHJURW9SVFg3Y25LYlBBWjMtVVQ0NzZJZ2ZBVFZXaUMyX1N5T2F6SEhXSTBKcmMwMkVHQjFMYXlIM3EyUFcta29CN2lmU0h5bzNmYU53c0VMTGhCRWRUek05dmlWaV9VX0lhcGMwdko0ZHhVcW5pRE1rVXowNXI0ZXNNZmfSAcsBQVVfeXFMUHdYNzQ1enBFeWV6ejhyUE5ORmstSGFJbFJZbnNlanlPdnZsUjZhd1RrcHVSczlBT0ROdnlJdE1IRFhaRm9zYWd5SHNVdERkMERtX2ZsWVN4ZmE2Zkl0d05JdVpNNENMc21mcUtkOFVQNzNvTDJTRmtBaUZ4ZjlRUHZEc0lRVHFTc1pYS1pJMG9CQV9NOU9lS01jZ0didzlJRkhOcERUUDZOaFpqM2xua1ZXSmxUM0RGc25QbWt1cVBhWlZkcFNxR2lSRDg?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi Police's Facial Recognition Flagged 25 Jailed People at Jantar Mantar, This Dragnet Must End - Internet Freedom Foundation
-  https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQkt6Zjl3cC01RnhPWHFrQ3BIQXNqcFJGUUJhVjhRQXZKU2Z1RU5WcEQyclJQZE1PUzRtVVBReTFlYU93alFSblozNndmR1dfT0xzZE9PZGtoRlc5YjZQWGN0elBoMFNIWVFkVHdFTmRkUUQzaE1LYXR3UHYxMkJQNS1SaTV1V1hLU2FzQXIzNE1LaWN0dG5oTkprb2NLQ2liZXRYZU5xYnpCUDMtNmhTcU1OR0FUQXhCei01aDZtWDZ6QQ?oc=5
-  matched: Jantar Mantar, facial recognition
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Jantar Mantar Protest Flashpoint, CJP Workers Detained, Delhi Police Action - India Today - India Today
-  https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUUzQmp6YlRZRW9VUHh6NmVSblhMTjYtYjM1YzdzX0NaVkppNm1FQzZXdzFmZG95ajVBclJiOTRQT2tGc05WTlljMjRSOGZ3cFNxQ1UxM203eUFXX1J6VHZHVU4tdjFXN0pZZ0hXeDkzeGktbG9tWF84VE8ybHVaNEg0OU81cmJVeS1jSzlKb2ZoT25kUnh5VklPS0pwNWxndVk3cmVSaG5ZZ2EtVW95U1lnY0RTTC1lOHhzZl9kbWpLZzY4dVJrU3hkRGtOdFNy0gHWAUFVX3lxTFBOTW0wcE43MDdfWFpoWVJlMzN4aUNCd05RM3Q5S1BHS2k0Mk1za0RQRVFFeTc3TE9MYUdyMkU4ZHVkR2xBWmlIMUdHVFlDMzBfa3pwVllMOXFOdHB4dWNoNWpKUXQ2bTZGVnhVbkhsU05sZ0loM0h6WlRKTXFjd3pBdDl5V3N4Zm5RU2hvRzdyV1Y5cXlDVm1iODZSQWlNTmNSZFJDZnlJLThxUHJXdGN4VlEzUEJQb1pqZktqTWdpNFZGWVo3N1JlTEJPWW5rbEZpRFk0aGc?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi Police denies CJP permission to hold protest at Jantar Mantar tomorrow - The Indian Awaaz
-  https://news.google.com/rss/articles/CBMipwFBVV95cUxPcF9Ccl84cmxLQmVJTkdUMDUyYllWNURDeU5EQXZvaFc2aDM2dS1fZ0ZjVi0wb1VQSDJqcFlnbnNXMGVNUGRkemgwdVRHNEltOGo1NlVOS1BNeEZENFBFTC1GNi1DSVdKU3FVaVNuNlBHMUJfZ0JmaFRFM01GanQtNkxJaFg5TlB2SlFZazBDalNVNGRQYnl5QlROUTYyWVJlckxLcUhwYw?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: facial recognition and the surveillance question
-  Facial recognition units deployed at CJP protest site - The Pioneer
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3picUtMYlMwTjdDcW1wMnVzdkVKZk9tSlBOWHNiVVJwTVlaQkoyTHVmNGpUbXpYdGJIS3pFX1hwQ3hUekktVnh3UlRMMkdaQ3JuS0dzX1UwdGxXV2txRDV4eU1yVUoyQTNKVTV4SnBZMW5TLVprYzB5OEFTNm1XQnItMjB0aTlURTQ0ONIBmgFBVV95cUxORXlRbXZUWmdvWGdYX211MXBiQWM0TGhBOGFTb2VuV3RoM0pLMG1YM1NMRjlvTEZYVW4xUmVQQzZDcTlvMU9BcnNjUlFmbkJlVzVJa0pxbW5telF1S29lUWkxVlJDa3cxcjFVMkFycEh2ekV0YWlmQ0FycWtSY0FobWtjUDYxbzZHbklMdkZWWXJ6c2d2clY4WmF3?oc=5
-  matched: CJP protest, facial recognition
-
-· [NEW_ITEM] News: facial recognition and the surveillance question
-  CPM leader AA Rahim moves SC against facial recognition surveillance at Jantar Mantar protests - Onmanorama
-  https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUlhwY1RVNTlCeWxONXl6N1JhaFo3UWNhcXlHbDZOalMtLTJaaVJnUU5nX2M2TUZhblhFblFvME1pOFM0VTVzc0VSMWU2dzRXNV9QUjJoYkw5R3Rydm9MOEc3a1U1SzBPRmV5RlNpYXJ4aU12aF9YUW84cEZVV044T1g2M19KMlFoLWZPUzA1dHhMNWxOZXU5WVZONUxXNUN5NjFLeWNac0VWUGhoNzZlalZLVVI1WHlSMU8wN0F3bzJQczJidGNMdUNNajVCak50djhyOExR0gHbAUFVX3lxTFBhaGpfZG5xbmI3NTNLLW8zSUFTQTl0cHpEcXZubTRNelVBcl9tUTV4NXh5YzRPa1lZd1JjYUpRU2tPdnZ5bzNGTDlWMzFvNmQ5TjF1MWhpZW1NSGs3c0p4Z3BXc3EyekFiaWNuNl9nVzU3MzViQmhhY2pIbWRQVS1mSkRIV3B5YnQ2M3llRkVDdlo2dmstdTFvekxzZGJnT2ZQZ2lGTTZLbWVaRzU2WVBlMkxhaGxtZmNpaE9hblM1NVNwMkRrRGk2Slc5NGFJQU9yWU54Z3hPMTJKYw?oc=5
-  matched: Jantar Mantar, facial recognition
+· [NEW_ITEM] News: the Bihar incidents
+  Bihar police constable suspended over firing with AK-47 at protest against NEET paper leak - The New Indian Express
+  https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeThEWGo5U0lycTU5akQ2T2JMM0NOWk9uaGZCeHJGVmpvdFJ5aFRxMkJKQ3NfVklJNkIwT3Jvc0RvalgxWDBqVXd2MEVJd2tQYU80Z01DblhhcllsaGlVV0RZdUFuTTJSaE9tTjVyN19XbHg1WkQ0cHNReGJOWTVsSHp0REZkUkktN08zYldzMWw2aFZVYm5MazJVMzkxazYyWF8xWkFxdzZzZUh2RFhZNG05Z1N3NnFaTnI2M0c1R0xId2ZNZ0lkb29kMmhmVlhTZlIzY3RFNUhYd9IB5wFBVV95cUxOcXVtcmRva1dFM0FPNlY5OTY0N252YlhmMEtGWWhnaHJUYzhnMUoxeWFWcHg5RDcwWGVvSmtMVVo3aEMxYnVJdDg1M1VEcWNEY0dGY3BrS1h4blo3ZnRaa2FiRWxhNlB5MzBKczF6d1RDc1FnVC05bHlmR2NPVWpzLXpWY2tFQng0Wm1WeWRvMWtzaDI0T1FWOW4yWGJ3dTVrM1lOYnJDUlhSa2o3bHNEZlFoclFNYVNzWE43Wi02cUFEV1JBb2pmTDFENXJXMGVRVnlkclBPQmVKcTlWd3lRdEg0VWxJZlE?oc=5
+  matched: AK-47
 
