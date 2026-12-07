@@ -1,11 +1,11 @@
 {
   "run": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "targets": 9,
-    "findings": 2,
+    "findings": 5,
     "outcomes": {
       "nothing-published": 1,
-      "changed-no-match": 1,
+      "no-match": 1,
       "matched": 1,
       "unreachable": 1,
       "ok": 5
@@ -22,21 +22,57 @@
     },
     {
       "kind": "NEW_ITEM",
-      "target": "news-bihar",
-      "label": "News: the Bihar incidents",
-      "title": "Bihar police constable suspended over firing with AK-47 at protest against NEET paper leak - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeThEWGo5U0lycTU5akQ2T2JMM0NOWk9uaGZCeHJGVmpvdFJ5aFRxMkJKQ3NfVklJNkIwT3Jvc0RvalgxWDBqVXd2MEVJd2tQYU80Z01DblhhcllsaGlVV0RZdUFuTTJSaE9tTjVyN19XbHg1WkQ0cHNReGJOWTVsSHp0REZkUkktN08zYldzMWw2aFZVYm5MazJVMzkxazYyWF8xWkFxdzZzZUh2RFhZNG05Z1N3NnFaTnI2M0c1R0xId2ZNZ0lkb29kMmhmVlhTZlIzY3RFNUhYd9IB5wFBVV95cUxOcXVtcmRva1dFM0FPNlY5OTY0N252YlhmMEtGWWhnaHJUYzhnMUoxeWFWcHg5RDcwWGVvSmtMVVo3aEMxYnVJdDg1M1VEcWNEY0dGY3BrS1h4blo3ZnRaa2FiRWxhNlB5MzBKczF6d1RDc1FnVC05bHlmR2NPVWpzLXpWY2tFQng0Wm1WeWRvMWtzaDI0T1FWOW4yWGJ3dTVrM1lOYnJDUlhSa2o3bHNEZlFoclFNYVNzWE43Wi02cUFEV1JBb2pmTDFENXJXMGVRVnlkclBPQmVKcTlWd3lRdEg0VWxJZlE?oc=5",
-      "date": "Mon, 27 Jul 2026 07:00:00 GMT",
+      "target": "barandbench",
+      "label": "Bar & Bench",
+      "title": "ELP advises SLK Group on signing of hotels Pullman Bengaluru Airport, ibis Bengaluru Airport",
+      "url": "https://www.barandbench.com/law-firms/dealstreet/elp-advises-slk-group-on-signing-of-hotels-pullman-bengaluru-airport-ibis-bengaluru-airport",
+      "date": "Mon, 07 Dec 2026 15:58:06 +0530",
       "terms": [
-        "AK-47"
+        "Bengaluru"
       ],
-      "note": "Bihar is the deadline-critical jurisdiction: no court has ordered preservation there, so nothing is interrupting any retention schedule."
+      "note": "Legal reporting carries hearings on the day they happen, usually before anything reaches a court website."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Delhi Police detained CJP founder Ashutosh Ranka and team for entering Jantar Mantar - BW Police World",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUUySEt1dFNXYy04Z215R2ZUWUE4bU9EUFVya0xoSmIyNjVzaTZYRmZhUXJsZUtwNWhTOTVOdlZJaUFzb0JtZ2szWXAzLVRrZHpmV3puUXhZUWNLcFBmYUh3c0V2WGNvOTNaZ3E1dVlRVlFGS0Z5YndPUEc4eXdvWFJnYmxjb2F2TC1nUlA5WXhUWkxtS0FTWjZ5amtEQk9tX18xNi1WTjd5UnNvNkdMV3VpbW5jVy15cWJYZk1sV3lqWndjUWk0Qg?oc=5",
+      "date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Jantar Mantar protest: Delhi Police accused of urging Muslims at mosques not to participate; warnings extend to markets, residential areas - Maktoob",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVzlUWjdpbUljaGV1NkJSdk1zRlJfNUE1Y0lIMVdfcmlLeklPS1lZaHlGSXFISDVLeFhZb0lMZUpreGdWazRlMXozRnJZdE9zSXJTM2RHWkZVbFhjTlhuWUl4b1pNX3N0S0c3NS1ndjhDVVNHREM2Z1E2S2xXcFBJS3BsQ0dJSFJVYjZacGpSb1pmS0RQTG5iQjJ2enV6MHkxZUVHcXNaYzcyczh3Y0Zub3NRbEZwbEJTalE5Q1JyQlhrTGo0aTFncW0zU3o1SUEtWGFqcGcyMFg5YjNtNjB5cXl2NC1zcVBKOF8weXdrNVdyeVcwcWx6NW5FdHhYcHFydk9ZT1dncUJiMjJUdWc0QjBPMzBvVThpQlhydU5RRVN0Zlk?oc=5",
+      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "LIVE UPDATES | Jantar Mantar protest against SIR, CEC Gyanesh Kumar: Delhi under siege - Maktoob",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQlZ5SzgweUpiR3lEMlRiYVhpb0o5TG9uV3MzSHhqa2RaaDIwd2stLTNWeFFvZE42alF5bGItREJHZUJ3YjBNNjNkRDYwZjM3Tmx6N0hfNFRpdVN0dG83UjRKbFFrS3NqSm14Q05wS1pqNlhkM2k0cm1xNFY2MEhPRnhOZWVlb21sX1I4NkdzR0RXVmZ6QlBqSGtKOFBCRU9nMVE1UTNzVWVrLWlJNDVvWklNd3c5UlJSLTVJZ3NsLUNoT2xGMHc?oc=5",
+      "date": "Sat, 10 Oct 2026 07:00:00 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_06.12.2026.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_07.12.2026.pdf",
       "status": 404,
       "outcome": "nothing-published"
     },
@@ -45,7 +81,7 @@
       "url": "https://delhihighcourt.nic.in/web/judgement/fetch-data",
       "status": 200,
       "method": "html",
-      "outcome": "changed-no-match"
+      "outcome": "no-match"
     },
     {
       "id": "nhrc-press",
@@ -65,8 +101,8 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 1,
-      "matched": 0
+      "items": 30,
+      "matched": 1
     },
     {
       "id": "news-delhi",
@@ -74,7 +110,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 0
+      "matched": 3
     },
     {
       "id": "news-cases",
@@ -98,7 +134,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 1
+      "matched": 0
     }
   ]
 }

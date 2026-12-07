@@ -1,22 +1,37 @@
-Sweep 2026-12-06: 9 targets, 175 watch terms.
+Sweep 2026-12-07: 9 targets, 175 watch terms.
   nothing-published  delhi-hc-causelist
-  changed-no-match   delhi-hc-judgments
+  no-match           delhi-hc-judgments
   matched            nhrc-press
   unreachable        eparlib
-  ok                 barandbench  1 item(s), 0 matched
-  ok                 news-delhi  100 item(s), 0 matched
+  ok                 barandbench  30 item(s), 1 matched
+  ok                 news-delhi  100 item(s), 3 matched
   ok                 news-cases  48 item(s), 0 matched
   ok                 news-frt  100 item(s), 0 matched
-  ok                 news-bihar  100 item(s), 1 matched
+  ok                 news-bihar  100 item(s), 0 matched
 
-2 thing(s) to look at:
+5 thing(s) to look at:
 
 · [UNREACHABLE] Parliamentary library
   https://eparlib.sansad.in/
   fetch failed
 
-· [NEW_ITEM] News: the Bihar incidents
-  Bihar police constable suspended over firing with AK-47 at protest against NEET paper leak - The New Indian Express
-  https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeThEWGo5U0lycTU5akQ2T2JMM0NOWk9uaGZCeHJGVmpvdFJ5aFRxMkJKQ3NfVklJNkIwT3Jvc0RvalgxWDBqVXd2MEVJd2tQYU80Z01DblhhcllsaGlVV0RZdUFuTTJSaE9tTjVyN19XbHg1WkQ0cHNReGJOWTVsSHp0REZkUkktN08zYldzMWw2aFZVYm5MazJVMzkxazYyWF8xWkFxdzZzZUh2RFhZNG05Z1N3NnFaTnI2M0c1R0xId2ZNZ0lkb29kMmhmVlhTZlIzY3RFNUhYd9IB5wFBVV95cUxOcXVtcmRva1dFM0FPNlY5OTY0N252YlhmMEtGWWhnaHJUYzhnMUoxeWFWcHg5RDcwWGVvSmtMVVo3aEMxYnVJdDg1M1VEcWNEY0dGY3BrS1h4blo3ZnRaa2FiRWxhNlB5MzBKczF6d1RDc1FnVC05bHlmR2NPVWpzLXpWY2tFQng0Wm1WeWRvMWtzaDI0T1FWOW4yWGJ3dTVrM1lOYnJDUlhSa2o3bHNEZlFoclFNYVNzWE43Wi02cUFEV1JBb2pmTDFENXJXMGVRVnlkclBPQmVKcTlWd3lRdEg0VWxJZlE?oc=5
-  matched: AK-47
+· [NEW_ITEM] Bar & Bench
+  ELP advises SLK Group on signing of hotels Pullman Bengaluru Airport, ibis Bengaluru Airport
+  https://www.barandbench.com/law-firms/dealstreet/elp-advises-slk-group-on-signing-of-hotels-pullman-bengaluru-airport-ibis-bengaluru-airport
+  matched: Bengaluru
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi Police detained CJP founder Ashutosh Ranka and team for entering Jantar Mantar - BW Police World
+  https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUUySEt1dFNXYy04Z215R2ZUWUE4bU9EUFVya0xoSmIyNjVzaTZYRmZhUXJsZUtwNWhTOTVOdlZJaUFzb0JtZ2szWXAzLVRrZHpmV3puUXhZUWNLcFBmYUh3c0V2WGNvOTNaZ3E1dVlRVlFGS0Z5YndPUEc4eXdvWFJnYmxjb2F2TC1nUlA5WXhUWkxtS0FTWjZ5amtEQk9tX18xNi1WTjd5UnNvNkdMV3VpbW5jVy15cWJYZk1sV3lqWndjUWk0Qg?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Jantar Mantar protest: Delhi Police accused of urging Muslims at mosques not to participate; warnings extend to markets, residential areas - Maktoob
+  https://news.google.com/rss/articles/CBMiowJBVV95cUxPVzlUWjdpbUljaGV1NkJSdk1zRlJfNUE1Y0lIMVdfcmlLeklPS1lZaHlGSXFISDVLeFhZb0lMZUpreGdWazRlMXozRnJZdE9zSXJTM2RHWkZVbFhjTlhuWUl4b1pNX3N0S0c3NS1ndjhDVVNHREM2Z1E2S2xXcFBJS3BsQ0dJSFJVYjZacGpSb1pmS0RQTG5iQjJ2enV6MHkxZUVHcXNaYzcyczh3Y0Zub3NRbEZwbEJTalE5Q1JyQlhrTGo0aTFncW0zU3o1SUEtWGFqcGcyMFg5YjNtNjB5cXl2NC1zcVBKOF8weXdrNVdyeVcwcWx6NW5FdHhYcHFydk9ZT1dncUJiMjJUdWc0QjBPMzBvVThpQlhydU5RRVN0Zlk?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  LIVE UPDATES | Jantar Mantar protest against SIR, CEC Gyanesh Kumar: Delhi under siege - Maktoob
+  https://news.google.com/rss/articles/CBMixgFBVV95cUxQQlZ5SzgweUpiR3lEMlRiYVhpb0o5TG9uV3MzSHhqa2RaaDIwd2stLTNWeFFvZE42alF5bGItREJHZUJ3YjBNNjNkRDYwZjM3Tmx6N0hfNFRpdVN0dG83UjRKbFFrS3NqSm14Q05wS1pqNlhkM2k0cm1xNFY2MEhPRnhOZWVlb21sX1I4NkdzR0RXVmZ6QlBqSGtKOFBCRU9nMVE1UTNzVWVrLWlJNDVvWklNd3c5UlJSLTVJZ3NsLUNoT2xGMHc?oc=5
+  matched: Jantar Mantar
 
