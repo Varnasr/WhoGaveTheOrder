@@ -3629,8 +3629,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://news.careers360.com/anti-agnipath-agitation-mob-goes-on-rampage-in-hyderabad-one-killed-in-police-firing",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20251210211056/https://news.careers360.com/anti-agnipath-agitation-mob-goes-on-rampage-in-hyderabad-one-killed-in-police-firing",
+    "archivedOn": "2026-12-07",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3651,8 +3651,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.thehansindia.com/telangana/agnipath-stir-telangana-congress-chief-meets-secunderabad-violence-accused-in-jail-750322",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20220627220755/https://www.thehansindia.com/telangana/agnipath-stir-telangana-congress-chief-meets-secunderabad-violence-accused-in-jail-750322",
+    "archivedOn": "2026-12-07",
     "sha256": null,
     "originatesFrom": null
   },
