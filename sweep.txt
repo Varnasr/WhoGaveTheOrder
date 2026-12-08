@@ -1,37 +1,35 @@
-Sweep 2026-12-07: 9 targets, 175 watch terms.
-  nothing-published  delhi-hc-causelist
-  no-match           delhi-hc-judgments
+Sweep 2026-12-08: 9 targets, 175 watch terms.
+  matched            delhi-hc-causelist
+  changed-no-match   delhi-hc-judgments
   matched            nhrc-press
   unreachable        eparlib
-  ok                 barandbench  30 item(s), 1 matched
-  ok                 news-delhi  100 item(s), 3 matched
+  ok                 barandbench  12 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 1 matched
   ok                 news-cases  48 item(s), 0 matched
-  ok                 news-frt  100 item(s), 0 matched
+  ok                 news-frt  100 item(s), 1 matched
   ok                 news-bihar  100 item(s), 0 matched
 
 5 thing(s) to look at:
+
+· [CHANGED_MATCH] Delhi High Court cause list for today
+  https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_08.12.2026.pdf
+  matched: 917/2026, Mumbai, Dadar, Hyderabad, Jamia Millia Islamia, Jawaharlal Nehru University, Jamia Nagar, Okhla, Bengaluru, Lucknow, Civil Lines, University of Delhi, West Bengal, Ashok Nagar, Prayagraj
+
+· [CHANGED_MATCH] NHRC press releases
+  https://nhrc.nic.in/media/press-release
+  matched: Hyderabad, Aligarh, Kolkata, Lucknow, Ballia, West Bengal, Madhya Pradesh
 
 · [UNREACHABLE] Parliamentary library
   https://eparlib.sansad.in/
   fetch failed
 
-· [NEW_ITEM] Bar & Bench
-  ELP advises SLK Group on signing of hotels Pullman Bengaluru Airport, ibis Bengaluru Airport
-  https://www.barandbench.com/law-firms/dealstreet/elp-advises-slk-group-on-signing-of-hotels-pullman-bengaluru-airport-ibis-bengaluru-airport
-  matched: Bengaluru
-
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi Police detained CJP founder Ashutosh Ranka and team for entering Jantar Mantar - BW Police World
-  https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUUySEt1dFNXYy04Z215R2ZUWUE4bU9EUFVya0xoSmIyNjVzaTZYRmZhUXJsZUtwNWhTOTVOdlZJaUFzb0JtZ2szWXAzLVRrZHpmV3puUXhZUWNLcFBmYUh3c0V2WGNvOTNaZ3E1dVlRVlFGS0Z5YndPUEc4eXdvWFJnYmxjb2F2TC1nUlA5WXhUWkxtS0FTWjZ5amtEQk9tX18xNi1WTjd5UnNvNkdMV3VpbW5jVy15cWJYZk1sV3lqWndjUWk0Qg?oc=5
+  Legality Of Internet Shutdown During Jantar Mantar Protest - Live Law
+  https://news.google.com/rss/articles/CBMiowFBVV95cUxOLVY3MXFqQmZKZnFRTmE1ZmlnekRraGZLSHJIMTVBYXhLNmpITXZiaTNldVlHRExpdzZITVM5YUtuU3NDcjZ1OEgtUWxudzFDMDZ2SnY1NGhPRGVIWVFiR1o2VGg5Nm5yaTdYUU9SeWotRkRiZUVod2taaWt6MnBHcHBnaWpHbmtRRUl6RkJ2a3llNEVGSUdOTTB5dG52TDVhVTFZ0gGjAUFVX3lxTE4tVjcxcWpCZkpmcVFOYTVmaWd6RGtoZktIckgxNUFheEs2akhNdmJpM2V1WUdETGl3NkhNUzlhS25Tc0NyNnU4SC1RbG53MUMwNnZKdjU0aE9EZUhZUWJHWjZUaDk2bnJpN1hRT1J5ai1GRGJlRWh3a1ppa3oycEdwcGdpakdua1FFSXpGQnZreWU0RUZJR05NMHl0bnZMNWFVMVk?oc=5
   matched: Jantar Mantar
 
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Jantar Mantar protest: Delhi Police accused of urging Muslims at mosques not to participate; warnings extend to markets, residential areas - Maktoob
-  https://news.google.com/rss/articles/CBMiowJBVV95cUxPVzlUWjdpbUljaGV1NkJSdk1zRlJfNUE1Y0lIMVdfcmlLeklPS1lZaHlGSXFISDVLeFhZb0lMZUpreGdWazRlMXozRnJZdE9zSXJTM2RHWkZVbFhjTlhuWUl4b1pNX3N0S0c3NS1ndjhDVVNHREM2Z1E2S2xXcFBJS3BsQ0dJSFJVYjZacGpSb1pmS0RQTG5iQjJ2enV6MHkxZUVHcXNaYzcyczh3Y0Zub3NRbEZwbEJTalE5Q1JyQlhrTGo0aTFncW0zU3o1SUEtWGFqcGcyMFg5YjNtNjB5cXl2NC1zcVBKOF8weXdrNVdyeVcwcWx6NW5FdHhYcHFydk9ZT1dncUJiMjJUdWc0QjBPMzBvVThpQlhydU5RRVN0Zlk?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  LIVE UPDATES | Jantar Mantar protest against SIR, CEC Gyanesh Kumar: Delhi under siege - Maktoob
-  https://news.google.com/rss/articles/CBMixgFBVV95cUxQQlZ5SzgweUpiR3lEMlRiYVhpb0o5TG9uV3MzSHhqa2RaaDIwd2stLTNWeFFvZE42alF5bGItREJHZUJ3YjBNNjNkRDYwZjM3Tmx6N0hfNFRpdVN0dG83UjRKbFFrS3NqSm14Q05wS1pqNlhkM2k0cm1xNFY2MEhPRnhOZWVlb21sX1I4NkdzR0RXVmZ6QlBqSGtKOFBCRU9nMVE1UTNzVWVrLWlJNDVvWklNd3c5UlJSLTVJZ3NsLUNoT2xGMHc?oc=5
-  matched: Jantar Mantar
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  Facial recognition, fingerprint screening: Delhi Police tightens security ahead of I-Day - Metro Vaartha
+  https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHJIMHlqaGhRd2NTR0l4Mk1QZlE4RkNvLU5ObXpzQmQ5NTVQWVg2YjNfcU8wNlFDUGRNQjlLS05Zd2otcXVkRFVIQXFpazFCa0l6U24yWlctNF9XM0FHTWpLa0xCLXNlUW5ySHctMzUxUDg4emNrNTVhMzUwZDlQS2JGYlRTaktiLVdYUklxdEUzamZKck1TQ3R5SUpmXzctU09XVDdGVzZuNXFxWWFObjZyX2xKTzNNcU5fbXVJVHZ0ejJyMlI0c1VUakNfZ9IB2wFBVV95cUxNTzVsVnczMW5JY3h4WUZ6am9fT3MzRFdBejFSOWh3WG0zRlVHdjlZREJ6UGZiLXJsbWVkeHRfdjFqOVpIRHFUdHNpN2liOUtUa0ItQmVXZHJnOWp5Mk1kRHNkSDV2NFZXWk1qcDg3MTBSbHNVb1FNR2RvVzQ3TS1DMGVtbXdVQzZCY1Qxd2h3ZGF3d3pkQWlXcS1kQnJzWXppVVp2U01lZFZpYXpBcS1GVUVuWHR1cHpDMmZFaDNCcjk3OFF0WkZzUWM1dk8tQlVyQVVfSkJKMTJVaDQ?oc=5
+  matched: facial recognition
 

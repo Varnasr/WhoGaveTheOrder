@@ -1,17 +1,70 @@
 {
   "run": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "targets": 9,
     "findings": 5,
     "outcomes": {
-      "nothing-published": 1,
-      "no-match": 1,
-      "matched": 1,
+      "matched": 2,
+      "changed-no-match": 1,
       "unreachable": 1,
       "ok": 5
     }
   },
   "findings": [
+    {
+      "kind": "CHANGED_MATCH",
+      "target": "delhi-hc-causelist",
+      "label": "Delhi High Court cause list for today",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_08.12.2026.pdf",
+      "terms": [
+        "917/2026",
+        "Mumbai",
+        "Dadar",
+        "Hyderabad",
+        "Jamia Millia Islamia",
+        "Jawaharlal Nehru University",
+        "Jamia Nagar",
+        "Okhla",
+        "Bengaluru",
+        "Lucknow",
+        "Civil Lines",
+        "University of Delhi",
+        "West Bengal",
+        "Ashok Nagar",
+        "Prayagraj"
+      ],
+      "snippets": [
+        "& ANR. ABHISHEK CHAUDHARY, RANJIT SINGH, KARAN VEER TYAGI, ABHISHEK CHAUDHARY, AMIT VERMA 39 CS(OS)-917/2026 I.A. 28306/2026 MEENAA BERRY V/s KALPANA VASUDEVA & ANR. RAGHAV SABHARWAL 40 CS(OS)-938/2026 I.A. 28972/2026 RAJESH GUPTA V/s SIDDHARTH GANGULY & ANR. HARKIRAT",
+        "T JHA OTHER DETAILS OF ADVOCATES: RKS CHAMBERS(ADVROHITSINGH@GMAIL.COM)(9999985408)(PETITIONER) IGM MUMBAI, SPMCIL, UNION OF INDIA(IGM.MUMBAI@SPMCIL.COM, CMD@SPMCIL.COM, DF@SPMCIL.COM, UOIDHC@GMAIL.COM)(1123384193)(RESPONDENT) KAMAL KANT JHA()(9811403833)(PETITIONER",
+        "THER DETAILS OF ADVOCATES: KARTICKAY MATHUR(KARTICKAY7@GMAIL.COM)(9899036093)(PETITIONER) ANIL (ANILDADARADV@GMAIL.COM)()(RESPONDENT) WASEEMUL HAQ ANSARI(WASEEMANSARI.ADV@GMAIL.COM)(9868562400)(PETITIONER) ANIL DAGAR(ANILDAGARADV@GMAIL.COM)(9811570337)(RESPONDENT)",
+        "0664218)(RESPONDENT) 44 W.P.(C)-9630/2016 CM APPL. 16930/2019 CM APPL. 1942/2020 PEOPLE FOR ANIMALS HYDERABAD & SECUNDERABAD V/s THE UNION OF INDIA & ORS AS PER DIRECTED, JASMEET SINGH, PRIYANKA MATHUR SARDANA, SATYAM THAREJA, ADITYA SINGLA, MANISHA T KARIA, KIRTIMAN S"
+      ],
+      "method": "pdf-text",
+      "note": "The listing carries the cause title, the connected matters and the bench. This is how PROC-DEL-002 was established, and it is where the 11 September 2026 hearing will appear."
+    },
+    {
+      "kind": "CHANGED_MATCH",
+      "target": "nhrc-press",
+      "label": "NHRC press releases",
+      "url": "https://nhrc.nic.in/media/press-release",
+      "terms": [
+        "Hyderabad",
+        "Aligarh",
+        "Kolkata",
+        "Lucknow",
+        "Ballia",
+        "West Bengal",
+        "Madhya Pradesh"
+      ],
+      "snippets": [
+        "0 --> NHRC, India’s intervention leads to establishment of a Gender-Neutral Cell at Central Prison, Hyderabad for persons with diverse gender identities and expressions --> Article ID 6404 --> Release Date 03-Nov-2026 Entry Date 2026-11-03 17:33:00 --> NHRC, India take",
+        "nce of the reported sexual abuse of two teachers at a private school by the owner&#039;s brother in Aligarh district, Uttar Pradesh --> Article ID 6414 --> Release Date 05-Nov-2026 Entry Date 2026-11-05 17:09:00 --> NHRC, India takes suo motu cognizance of the report",
+        "suo motu cognizance of the reported parading of three persons in a semi-nude condition by police in Kolkata, West Bengal --> Article ID 6400 --> Release Date 28-Oct-2026 Entry Date 2026-10-28 11:00:00 --> The NHRC, India issues an Advisory on the ‘Protection of Human",
+        "otu cognizance of the reported suicide of two prisoners within a span of seven days at two jails in Lucknow, Uttar Pradesh --> Article ID 6419 --> Release Date 20-Nov-2026 Entry Date 2026-11-20 13:46:00 --> NHRC, India takes suo motu cognizance of the reported transp"
+      ],
+      "method": "html",
+      "note": "The Commission has not announced the suo motu proceeding on its own page. If it does, or if it reports on the Delhi Police response, it appears here first."
+    },
     {
       "kind": "UNREACHABLE",
       "target": "eparlib",
@@ -22,23 +75,11 @@
     },
     {
       "kind": "NEW_ITEM",
-      "target": "barandbench",
-      "label": "Bar & Bench",
-      "title": "ELP advises SLK Group on signing of hotels Pullman Bengaluru Airport, ibis Bengaluru Airport",
-      "url": "https://www.barandbench.com/law-firms/dealstreet/elp-advises-slk-group-on-signing-of-hotels-pullman-bengaluru-airport-ibis-bengaluru-airport",
-      "date": "Mon, 07 Dec 2026 15:58:06 +0530",
-      "terms": [
-        "Bengaluru"
-      ],
-      "note": "Legal reporting carries hearings on the day they happen, usually before anything reaches a court website."
-    },
-    {
-      "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police detained CJP founder Ashutosh Ranka and team for entering Jantar Mantar - BW Police World",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUUySEt1dFNXYy04Z215R2ZUWUE4bU9EUFVya0xoSmIyNjVzaTZYRmZhUXJsZUtwNWhTOTVOdlZJaUFzb0JtZ2szWXAzLVRrZHpmV3puUXhZUWNLcFBmYUh3c0V2WGNvOTNaZ3E1dVlRVlFGS0Z5YndPUEc4eXdvWFJnYmxjb2F2TC1nUlA5WXhUWkxtS0FTWjZ5amtEQk9tX18xNi1WTjd5UnNvNkdMV3VpbW5jVy15cWJYZk1sV3lqWndjUWk0Qg?oc=5",
-      "date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "title": "Legality Of Internet Shutdown During Jantar Mantar Protest - Live Law",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLVY3MXFqQmZKZnFRTmE1ZmlnekRraGZLSHJIMTVBYXhLNmpITXZiaTNldVlHRExpdzZITVM5YUtuU3NDcjZ1OEgtUWxudzFDMDZ2SnY1NGhPRGVIWVFiR1o2VGg5Nm5yaTdYUU9SeWotRkRiZUVod2taaWt6MnBHcHBnaWpHbmtRRUl6RkJ2a3llNEVGSUdOTTB5dG52TDVhVTFZ0gGjAUFVX3lxTE4tVjcxcWpCZkpmcVFOYTVmaWd6RGtoZktIckgxNUFheEs2akhNdmJpM2V1WUdETGl3NkhNUzlhS25Tc0NyNnU4SC1RbG53MUMwNnZKdjU0aE9EZUhZUWJHWjZUaDk2bnJpN1hRT1J5ai1GRGJlRWh3a1ppa3oycEdwcGdpakdua1FFSXpGQnZreWU0RUZJR05NMHl0bnZMNWFVMVk?oc=5",
+      "date": "Tue, 08 Dec 2026 04:30:39 GMT",
       "terms": [
         "Jantar Mantar"
       ],
@@ -46,42 +87,31 @@
     },
     {
       "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Jantar Mantar protest: Delhi Police accused of urging Muslims at mosques not to participate; warnings extend to markets, residential areas - Maktoob",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVzlUWjdpbUljaGV1NkJSdk1zRlJfNUE1Y0lIMVdfcmlLeklPS1lZaHlGSXFISDVLeFhZb0lMZUpreGdWazRlMXozRnJZdE9zSXJTM2RHWkZVbFhjTlhuWUl4b1pNX3N0S0c3NS1ndjhDVVNHREM2Z1E2S2xXcFBJS3BsQ0dJSFJVYjZacGpSb1pmS0RQTG5iQjJ2enV6MHkxZUVHcXNaYzcyczh3Y0Zub3NRbEZwbEJTalE5Q1JyQlhrTGo0aTFncW0zU3o1SUEtWGFqcGcyMFg5YjNtNjB5cXl2NC1zcVBKOF8weXdrNVdyeVcwcWx6NW5FdHhYcHFydk9ZT1dncUJiMjJUdWc0QjBPMzBvVThpQlhydU5RRVN0Zlk?oc=5",
-      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "target": "news-frt",
+      "label": "News: facial recognition and the surveillance question",
+      "title": "Facial recognition, fingerprint screening: Delhi Police tightens security ahead of I-Day - Metro Vaartha",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHJIMHlqaGhRd2NTR0l4Mk1QZlE4RkNvLU5ObXpzQmQ5NTVQWVg2YjNfcU8wNlFDUGRNQjlLS05Zd2otcXVkRFVIQXFpazFCa0l6U24yWlctNF9XM0FHTWpLa0xCLXNlUW5ySHctMzUxUDg4emNrNTVhMzUwZDlQS2JGYlRTaktiLVdYUklxdEUzamZKck1TQ3R5SUpmXzctU09XVDdGVzZuNXFxWWFObjZyX2xKTzNNcU5fbXVJVHZ0ejJyMlI0c1VUakNfZ9IB2wFBVV95cUxNTzVsVnczMW5JY3h4WUZ6am9fT3MzRFdBejFSOWh3WG0zRlVHdjlZREJ6UGZiLXJsbWVkeHRfdjFqOVpIRHFUdHNpN2liOUtUa0ItQmVXZHJnOWp5Mk1kRHNkSDV2NFZXWk1qcDg3MTBSbHNVb1FNR2RvVzQ3TS1DMGVtbXdVQzZCY1Qxd2h3ZGF3d3pkQWlXcS1kQnJzWXppVVp2U01lZFZpYXpBcS1GVUVuWHR1cHpDMmZFaDNCcjk3OFF0WkZzUWM1dk8tQlVyQVVfSkJKMTJVaDQ?oc=5",
+      "date": "Sun, 09 Aug 2026 07:00:00 GMT",
       "terms": [
-        "Jantar Mantar"
+        "facial recognition"
       ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "LIVE UPDATES | Jantar Mantar protest against SIR, CEC Gyanesh Kumar: Delhi under siege - Maktoob",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQlZ5SzgweUpiR3lEMlRiYVhpb0o5TG9uV3MzSHhqa2RaaDIwd2stLTNWeFFvZE42alF5bGItREJHZUJ3YjBNNjNkRDYwZjM3Tmx6N0hfNFRpdVN0dG83UjRKbFFrS3NqSm14Q05wS1pqNlhkM2k0cm1xNFY2MEhPRnhOZWVlb21sX1I4NkdzR0RXVmZ6QlBqSGtKOFBCRU9nMVE1UTNzVWVrLWlJNDVvWklNd3c5UlJSLTVJZ3NsLUNoT2xGMHc?oc=5",
-      "date": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_07.12.2026.pdf",
-      "status": 404,
-      "outcome": "nothing-published"
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_08.12.2026.pdf",
+      "status": 200,
+      "method": "pdf-text",
+      "outcome": "matched"
     },
     {
       "id": "delhi-hc-judgments",
       "url": "https://delhihighcourt.nic.in/web/judgement/fetch-data",
       "status": 200,
       "method": "html",
-      "outcome": "no-match"
+      "outcome": "changed-no-match"
     },
     {
       "id": "nhrc-press",
@@ -101,8 +131,8 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 30,
-      "matched": 1
+      "items": 12,
+      "matched": 0
     },
     {
       "id": "news-delhi",
@@ -110,7 +140,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 3
+      "matched": 1
     },
     {
       "id": "news-cases",
@@ -126,7 +156,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 0
+      "matched": 1
     },
     {
       "id": "news-bihar",
