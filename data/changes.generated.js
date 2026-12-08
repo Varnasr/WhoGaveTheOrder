@@ -5,6 +5,44 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "e9fae33487",
+    "date": "2026-12-07T11:55:01Z",
+    "subject": "Sweep log and archived copies for 2026-12-07 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0357",
+        "kind": "Source",
+        "title": "Careers360 (news wire copy), June 2022",
+        "state": null,
+        "url": "https://news.careers360.com/anti-agnipath-agitation-mob-goes-on-rampage-in-hyderabad-one-killed-in-police-firing",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20251210211056/https://news.careers360.com/anti-agnipath-agitation-mob-goes-on-rampage-in-hyderabad-one-killed-in-police-firing"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0359",
+        "kind": "Source",
+        "title": "The Hans India, 24 June 2022",
+        "state": null,
+        "url": "https://www.thehansindia.com/telangana/agnipath-stir-telangana-congress-chief-meets-secunderabad-violence-accused-in-jail-750322",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20220627220755/https://www.thehansindia.com/telangana/agnipath-stir-telangana-congress-chief-meets-secunderabad-violence-accused-in-jail-750322"
+          }
+        ]
+      }
+    ],
+    "summary": "2 records edited"
+  },
+  {
     "commit": "dba204be8d",
     "date": "2026-12-06T10:42:34Z",
     "subject": "Sweep log and archived copies for 2026-12-06 [skip ci]",

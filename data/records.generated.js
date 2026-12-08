@@ -3453,8 +3453,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.etvbharat.com/english/bharat/rrb-ntpc-row-protesting-students-set-bogies-ablaze-demand-railway-jobs-at-the-earliest/na20220129213924264",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261207115220/https://www.etvbharat.com/english/bharat/rrb-ntpc-row-protesting-students-set-bogies-ablaze-demand-railway-jobs-at-the-earliest/na20220129213924264",
+    "archivedOn": "2026-12-08",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3673,8 +3673,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.thehansindia.com/news/cities/hyderabad/grp-achieves-progress-in-secbad-station-attack-case-750423",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20240724192130/https://www.thehansindia.com/news/cities/hyderabad/grp-achieves-progress-in-secbad-station-attack-case-750423",
+    "archivedOn": "2026-12-08",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3684,8 +3684,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.thenewsminute.com/article/agnipath-protests-army-aspirant-killed-secunderabad-station-violence-cremated-165085",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20240815221224/https://www.thenewsminute.com/article/agnipath-protests-army-aspirant-killed-secunderabad-station-violence-cremated-165085",
+    "archivedOn": "2026-12-08",
     "sha256": null,
     "originatesFrom": null
   },
