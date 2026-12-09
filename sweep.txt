@@ -1,35 +1,96 @@
-Sweep 2026-12-08: 9 targets, 175 watch terms.
-  matched            delhi-hc-causelist
+Sweep 2026-12-09: 9 targets, 117 watch terms.
+  nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
-  matched            nhrc-press
-  unreachable        eparlib
-  ok                 barandbench  12 item(s), 0 matched
-  ok                 news-delhi  100 item(s), 1 matched
+  changed-no-match   nhrc-press
+  ok                 eparlib  20 item(s), 8 matched
+  ok                 barandbench  13 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 8 matched
   ok                 news-cases  48 item(s), 0 matched
-  ok                 news-frt  100 item(s), 1 matched
+  ok                 news-frt  100 item(s), 0 matched
   ok                 news-bihar  100 item(s), 0 matched
 
-5 thing(s) to look at:
+17 thing(s) to look at:
 
-· [CHANGED_MATCH] Delhi High Court cause list for today
-  https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_08.12.2026.pdf
-  matched: 917/2026, Mumbai, Dadar, Hyderabad, Jamia Millia Islamia, Jawaharlal Nehru University, Jamia Nagar, Okhla, Bengaluru, Lucknow, Civil Lines, University of Delhi, West Bengal, Ashok Nagar, Prayagraj
+· [BASELINE_ITEM] Parliamentary library (eLibrary Sansad)
+  Lok Sabha Debates
+  https://elibrary.sansad.in/handle/123456789/1543918
+  matched: "Jantar Mantar" OR "Cockroach Janta Party" (library search)
 
-· [CHANGED_MATCH] NHRC press releases
-  https://nhrc.nic.in/media/press-release
-  matched: Hyderabad, Aligarh, Kolkata, Lucknow, Ballia, West Bengal, Madhya Pradesh
+· [BASELINE_ITEM] Parliamentary library (eLibrary Sansad)
+  The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026(under consideration)
+  https://elibrary.sansad.in/handle/123456789/1543858
+  matched: "Jantar Mantar" OR "Cockroach Janta Party" (library search)
 
-· [UNREACHABLE] Parliamentary library
-  https://eparlib.sansad.in/
-  fetch failed
+· [BASELINE_ITEM] Parliamentary library (eLibrary Sansad)
+  Lok Sabha Debates
+  https://elibrary.sansad.in/handle/123456789/1543392
+  matched: "Jantar Mantar" OR "Cockroach Janta Party" (library search)
+
+· [BASELINE_ITEM] Parliamentary library (eLibrary Sansad)
+  Conservation and Maintenance of Protected Monuments
+  https://elibrary.sansad.in/handle/123456789/1543190
+  matched: "Jantar Mantar" OR "Cockroach Janta Party" (library search)
+
+· [BASELINE_ITEM] Parliamentary library (eLibrary Sansad)
+  Lok Sabha Debates
+  https://elibrary.sansad.in/handle/123456789/1543083
+  matched: "Jantar Mantar" OR "Cockroach Janta Party" (library search)
+
+· [BASELINE_ITEM] Parliamentary library (eLibrary Sansad)
+  Lok Sabha Debates (Uncorrected)
+  https://elibrary.sansad.in/handle/123456789/1538505
+  matched: "Jantar Mantar" OR "Cockroach Janta Party" (library search)
+
+· [BASELINE_ITEM] Parliamentary library (eLibrary Sansad)
+  Papers laid on the Table of the House by Ministers/Members
+  https://elibrary.sansad.in/handle/123456789/1538169
+  matched: "Jantar Mantar" OR "Cockroach Janta Party" (library search)
+
+· [BASELINE_ITEM] Parliamentary library (eLibrary Sansad)
+  Lok Sabha Debates
+  https://elibrary.sansad.in/handle/123456789/1538120
+  matched: "Jantar Mantar" OR "Cockroach Janta Party" (library search)
+
+· [BASELINE_TRIMMED] Parliamentary library (eLibrary Sansad)
+  12 further matching item(s) in the first run were not listed. From tomorrow only genuinely new items are reported.
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Legality Of Internet Shutdown During Jantar Mantar Protest - Live Law
-  https://news.google.com/rss/articles/CBMiowFBVV95cUxOLVY3MXFqQmZKZnFRTmE1ZmlnekRraGZLSHJIMTVBYXhLNmpITXZiaTNldVlHRExpdzZITVM5YUtuU3NDcjZ1OEgtUWxudzFDMDZ2SnY1NGhPRGVIWVFiR1o2VGg5Nm5yaTdYUU9SeWotRkRiZUVod2taaWt6MnBHcHBnaWpHbmtRRUl6RkJ2a3llNEVGSUdOTTB5dG52TDVhVTFZ0gGjAUFVX3lxTE4tVjcxcWpCZkpmcVFOYTVmaWd6RGtoZktIckgxNUFheEs2akhNdmJpM2V1WUdETGl3NkhNUzlhS25Tc0NyNnU4SC1RbG53MUMwNnZKdjU0aE9EZUhZUWJHWjZUaDk2bnJpN1hRT1J5ai1GRGJlRWh3a1ppa3oycEdwcGdpakdua1FFSXpGQnZreWU0RUZJR05NMHl0bnZMNWFVMVk?oc=5
+  Delhi Police Says No Permission For SKM’s Protest March To Jantar Mantar - ETV Bharat
+  https://news.google.com/rss/articles/CBMivgFBVV95cUxOTU5VZ2k5bE5KZTZMTTVOeGVMT2JPZms4cGxGYTNSVDZLZ1VsbmxKOGVsbUh0ZTJuay14N25xc1lKQVJtemxwV1hVUkczbTVZZXU5WHdZeDItVGlwUFh3VXItVnN5dFNMSnljTDJZZVVld2hibEFGM05ES1BVbm9ZSFBoSmJvMzVnV3ZHX3B1RkhmdFhKQm9VelZGWlllRGtDRFd6amZwcGFoUkxfZmxQaDJoeHM1cTZSOEZuWDFB0gHDAUFVX3lxTE5GVndqTnNHci1nZC1qclZFcTUtRmJvV2h5N1UzXzdmR0V5R1dYaG10aTRfV0xDckkwU3BxNWdZR2UwSmVLZDhOVk1lckp0LXpJWnRSeThSUGhqaDV4TGdTQ2FzQ21Mb1ptMzN3YmlFd3JoVmxpeHJ0dHdJUzFmVDM2QUJwelN4Y3pyMnRQRFhheXBIdzgyV3FDQm81cTV0QVpsclprRzZQcDN6Q2dVT1h3ckNZY3U2cTVuWk82cHM5OGJKUQ?oc=5
   matched: Jantar Mantar
 
-· [NEW_ITEM] News: facial recognition and the surveillance question
-  Facial recognition, fingerprint screening: Delhi Police tightens security ahead of I-Day - Metro Vaartha
-  https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHJIMHlqaGhRd2NTR0l4Mk1QZlE4RkNvLU5ObXpzQmQ5NTVQWVg2YjNfcU8wNlFDUGRNQjlLS05Zd2otcXVkRFVIQXFpazFCa0l6U24yWlctNF9XM0FHTWpLa0xCLXNlUW5ySHctMzUxUDg4emNrNTVhMzUwZDlQS2JGYlRTaktiLVdYUklxdEUzamZKck1TQ3R5SUpmXzctU09XVDdGVzZuNXFxWWFObjZyX2xKTzNNcU5fbXVJVHZ0ejJyMlI0c1VUakNfZ9IB2wFBVV95cUxNTzVsVnczMW5JY3h4WUZ6am9fT3MzRFdBejFSOWh3WG0zRlVHdjlZREJ6UGZiLXJsbWVkeHRfdjFqOVpIRHFUdHNpN2liOUtUa0ItQmVXZHJnOWp5Mk1kRHNkSDV2NFZXWk1qcDg3MTBSbHNVb1FNR2RvVzQ3TS1DMGVtbXdVQzZCY1Qxd2h3ZGF3d3pkQWlXcS1kQnJzWXppVVp2U01lZFZpYXpBcS1GVUVuWHR1cHpDMmZFaDNCcjk3OFF0WkZzUWM1dk8tQlVyQVVfSkJKMTJVaDQ?oc=5
-  matched: facial recognition
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  CJP seeks Delhi Police nod for Jantar Mantar protest, gives 24-hr ultimatum - Business Standard
+  https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ1ZpME9fc0g5UDlyRHE5MF9pQldfVS12RUNQY3RzMU01OHVpXzBUT0VEZ3hVUmNpVGFrUlI5cG9JclFiWklXSWFxbzM4WnFwc2tXYWtCUWZkTHZXSmpHQ1NvdE9QY0I2NHZnUHBmQWNDSnlCbnZFa0VlV2RnMU1aeE0tNWpTLXBmWXJKbEloUldUN1VwRllLWVZoVldHOFVNUXZYTmxnUWxnaFFQWldNNy1Wc096TVctcEhlSFJ6QmZKR2dadXJHWV9yTi11ZFlxLWNaLUx30gHbAUFVX3lxTE1YYmtvXzRkd3pWNXdjcGhSNy1lQVAzWXJSeXpjU0xtUGFCX1hmNnc5a3hXYWhjSG4wcWpTak9MR2stT3lmSk5ma1hTTTBiSWFFWUVKd0YtcnVtZXVpSlQ4bmtvdi1JQ0NsWHBXblBHVk1BczVYVUxCbm9SZGJxRUNNNXRzV3o1cnNBTlIzTzFWUmxTZXlrLS1IRTd0MDhpd01MUkp5a0JpSEpUcGR2akZfYzZhV3FObUV0bGVyU2ZEYmozSmNlbmJaZlQteFh4RzFsdFJwU0xVa0pmbw?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  CJP gives Delhi Police 24-hour ultimatum to allot date for Jantar Mantar protest - ANI News
+  https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRENvYjdpMnRoTGpSVTFDNXgyRVpLTW1IS0ZtZFhFcTNOaDkwdmk3WW9EMmRvb1F1OVJ4TkVDMVlQYy1hX1V0R0N5ZlRhMzZoQ0hWV3Uwc3BxS1VwOHVFUE5BNUxsTW1JSkZiYkY3QWZBWWZkekQxMlFVWGNYSFJ4dWlXcGRTdmN4akJNU1NwMU9CTEE1SG9kY19LRkxzRThEczNFWWxoZENfN09rTG9pSjJORzhfczJxTjFheXk5MnhQTDFWcFJvZmM5akp2amZ3ay03ZUpxVjFqOHhX?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi Police denies nod for CJP protest at Jantar Mantar on Saturday - ThePrint
+  https://news.google.com/rss/articles/CBMipgFBVV95cUxOdFhvRFBKMW5hMTh5MHlJZE1rRmtOYkFFTmEwQms4OW1LTFd6MGR0NXpLM2dZVEt2Mkh4Sl9TaDBrUWxvZVlXOW1tZnRLSU15ci05YXpvVWo0ZkdTbW5KLVBlSXNicGVwXzFkMTJGZGtmTHVHemRmYUU2SHRxRUZZQnFaRlZ1Y3RLNHFIUV9iWEVKYlNNSjBHb1RyZzhzRDhYemNmSmZR0gGrAUFVX3lxTE1yWWxYU0tFQUwtTXpWRm5xTU1UWjNqNzUwdlJWSkc0ZTEydXQ0Z1p3NDM5SDZlMlk2TndHUjd6aHFYWUMtckRreHVQNlVIQzAxV3FKbnUwUUlmSlNvb3JIRWw1c0FESENkdUtlS0lyQWRTM1d1SDJ3bmdDQS05NWdpS193RHZ5czM4eTZ2UVZya1JDSUFNSXJTLUlrT0huMVFCTmk4ZEUxYm15dw?oc=5
+  matched: Jantar Mantar, CJP protest
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi Police Denies Jantar Mantar Protest Permission, Imposes Section 163 BNSS - India Today - India Today
+  https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUtzWHA0UXI2ZFdxSGh3MFZHRlVZWEwweFFOdWRzeHBHeTE3anE3cGtHNXhpWnI5ZzNBRWQxQkpZZmRfR2g2UTctR0IwaExCY2pjVVhITEdHRm10NUJNT3BQNXpaakRQUjZQdDdaN2xJTDR6VDhsdi1abVVueHZ6aWxMNzBLQy05Ni1uLXc3ZnZtQ3NsMy1OMFZMelQzeTNWSkJqSkdSaHJNQ3RTdWVOZXFiSU5kT0Znc01uQXdKR1BjQVB2QTRYd1Q4OFRReWUxVGV3WTNn0gHbAUFVX3lxTE1Ta19MN1NpbUhJaUxwZ1hHbGZpM01LcGQ2NVFqTjdRRnI2VzBoS1hsdHFqTS1mT1lneXpSTmsxTGJTalUyR3NKOXc0czFvampGd09mV3hNdHo3V19IS2E1ekhldzB0aks0cnJxZ1kzTjdsVGxQR2w0bEFUdkgyQXVqZTAxVUNGckZXa3kzd0ZoSmU5NzlrMDJfSUkzU3piMlBrZm5DRk03eTlOYi04RGw3cm4weTU5bVMxY3pmSksxNHJaWXZ5VGhWazhsMHRCRVNwempoaVR3ZFBSSQ?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  CJP gives Delhi Police 24 hours to allot date for Jantar Mantar protest - The New Indian Express
+  https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmZLXy1oMkg2SjVmVURtT0FZdUNWd01pSzY5SHd2dVVVYTVERTVTbFE5dTkyRGhiODY3M3BYWkh1XzdpNGM5cVBSWHZiNDViTS1rV0VxWEVhMmY4ZjljM2lTYm82R0pueDRqTUkxWS1hVE1pWVEwMkJWT2tFYWNVRUgxVFlxYjBZQUdpcmFBOTFsRW10ZE9ENXljS2dVUnRrUVJUNEFmVnN5T3VrbkZYeFMwdlRKMk9ZQ0puUmdtSdIBzAFBVV95cUxPaTJ4Qld5NlpmM3BDX0QtMm4xbjZweVVlWWxsMTRNdWdVaGtxUDlXdl8tbUxWOGZIMEF1dDF2dkplTG5lSDc1OXJERkJPRjhhQWsyUmJRbFdvX09RQnV4YXFkZnRzWWtBc1owYWM5TUVaazhWd2M2YTVrU2xTZ1pranI4WnprNHdTR21VajZnTjJqNG42RXBmT3hDdFo0b2J4ZTdscEhhV3RodFljeFRCMHlFNnNzc0d5SERIalRzazFlZk9DcUJBc0JucDI?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi Police Deny CJP Protest Permission at Jantar Mantar Amid Section 163 BNSS Curbs - India Today - India Today
+  https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNVZkendRWWVyTEZWLUVaMnltMFBzQklWMFJ0a2hfM1NxNm0zT2syR1M2dXhSVXBSVWZ1MllGU2lTV1BMYWNVeUxtMWFSOTQwWmxEc1NCQ3lnUGZxa05YUF9GYmVFTW04ZEZmRDJYdEZQY214b09WUW9lLUh1WURGd29rSGZwNmdmS0xoTkl2cXZBWFlhNkNQd0NNWDd1dXFQVTJUTzkzNVFxb2FZS0JHLVBKV01fMVFrT3M5WjJ0U240UjJGV2RJX3RtVDBDV3FreEdGZXZLalpjaHlXWlVsTtIB5gFBVV95cUxOTmhFV3FlS1F2cU1Tb1FoN19XVG01c3Npa3JpUG1KVDVSMkw0MVFkOG9TVVp6VmNSTHdndXBHZGZadVMwbmJ4VjR0Ry00TnhxR25XaGlQMC04RmRpZXB6bkR0MEFnUUtZMm4wSjQ4bWlrWjRqSEljQXlBcVBRTXMzY0F4TnJCWmNyR1M4T1QwT0hjVXhCYnJad3RYZThpRlR4aHcwWWhOS0w2UTRVQ3Iwa0txeVNlbjhwRm4yeE9UOWFITkFBSHFkbGhwSk5RN2ZRSUVuVHhVRzR2QnpUckxGVUZhU2Z2Zw?oc=5
+  matched: Jantar Mantar, CJP protest
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi Police denies nod for Saturday’s CJP protest at Jantar Mantar - ThePrint
+  https://news.google.com/rss/articles/CBMiowFBVV95cUxNZW5rUTB3YmpVOXlqWDBrOXJSTG03XzRvLVlKUkFWX3dVVW9KZzgzUjU4MGxzQkd5bUtiLUFlSlUzaVJNb3lsU3d3MXR2anFUd09tSzllNkZmd1hyNlgzYjlUWlNEOEE2MXdkSFJEQjFnZFdPRUJsMTNDMlMxU1RuZ0ZtcUs1QXhWalFzT2F3X2ptd2IwbVF5QUw2ZnZaU096b2lz0gGoAUFVX3lxTE5tOWVkZHF2cFRuc1RMSHdDZXo5SUw2UTYzWDZYQTFJTnJMWnJSR1N1TUhIM2dZelZtZmRXVzB6RVZZd0wtVEc5TDl5WTlad05DUnFMdzJnZ015NlZsM2dJSUgyNmRCRm5fSkYxeE42SnRvWXJPTVRYZ21HMEk5YW04MlRVc1ppRTZBYlBUYktuc1JHanlsa0lpSGw1dXNvYjFPcDlVQmZJZg?oc=5
+  matched: Jantar Mantar, CJP protest
 
