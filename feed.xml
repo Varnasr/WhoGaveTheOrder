@@ -3,10 +3,19 @@
   <title>WhoGaveTheOrder.in: changes to the record</title>
   <subtitle>Every record that has been added, moved between states, or edited.</subtitle>
   <id>tag:whogavetheorder.in,2026:feed</id>
-  <updated>2026-12-08T13:35:12Z</updated>
+  <updated>2026-12-09T03:36:22Z</updated>
   <link href="https://www.whogavetheorder.in/"/>
   <link rel="self" href="https://www.whogavetheorder.in/feed.xml"/>
   <rights>Reuse with attribution</rights>
+  <entry>
+    <title>2 records added · 3 records edited</title>
+    <id>tag:whogavetheorder.in,2026:change/df20a56187</id>
+    <updated>2026-12-09T03:36:22Z</updated>
+    <link href="https://www.whogavetheorder.in/changes.html#df20a56187"/>
+    <content type="html">
+      &lt;ul&gt;&lt;li&gt;Added Source SRC-1131: BiharWatch&lt;/li&gt;&lt;li&gt;Added Source SRC-1130: NHRC&lt;/li&gt;&lt;li&gt;Edited Evidence INC-BIH-006: Accounts of the PUCL Bihar public hearing of 22 August 2026 disagree on how many people deposed and on one panel member&apos;s name. INC-BIH-005 records 19 deponents&lt;/li&gt;&lt;li&gt;Edited Evidence HIST-RAM-012: Police handling of the 21 February 2017 clash: police were stationed at Ramjas College and, per Newslaundry, escorted participants and advised Umar Khalid not t&lt;/li&gt;&lt;li&gt;Edited Evidence HIST-RAM-019: Magistrate&apos;s court proceedings on a complaint by advocate Vivek Garg that AISA and SFI members raised anti-national slogans at Ramjas: ScoopWhoop reports that o&lt;/li&gt;&lt;/ul&gt;
+    </content>
+  </entry>
   <entry>
     <title>3 records edited</title>
     <id>tag:whogavetheorder.in,2026:change/dcf05417ce</id>
@@ -446,15 +455,6 @@
     <link href="https://www.whogavetheorder.in/changes.html#b4526b828a"/>
     <content type="html">
       &lt;ul&gt;&lt;li&gt;Edited Source SRC-0156: Indian Kanoon, reproducing Supreme Court record of proceedings, 31 August 2016&lt;/li&gt;&lt;li&gt;Edited Source SRC-0174: The Quint&lt;/li&gt;&lt;/ul&gt;
-    </content>
-  </entry>
-  <entry>
-    <title>2 records edited</title>
-    <id>tag:whogavetheorder.in,2026:change/2e8297450c</id>
-    <updated>2026-10-21T07:56:41Z</updated>
-    <link href="https://www.whogavetheorder.in/changes.html#2e8297450c"/>
-    <content type="html">
-      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0170: Sabrang India (interim fact-finding report, 26 March 2016)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0171: Kafila (guest post by HCU students, 23 March 2016)&lt;/li&gt;&lt;/ul&gt;
     </content>
   </entry>
 </feed>
