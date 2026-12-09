@@ -731,6 +731,17 @@ WGO.importedSources = [
     "originatesFrom": null
   },
   {
+    "id": "SRC-1131",
+    "name": "BiharWatch",
+    "kind": "SECONDARY",
+    "url": "https://www.biharwatch.in/2026/08/thirteen-types-of-cases-of-state.html",
+    "retrievedOn": "2026-12-09",
+    "archiveUrl": null,
+    "archivedOn": null,
+    "sha256": null,
+    "originatesFrom": null
+  },
+  {
     "id": "SRC-0095",
     "name": "The Wire",
     "kind": "SECONDARY",
@@ -12259,6 +12270,17 @@ WGO.importedSources = [
     "originatesFrom": null
   },
   {
+    "id": "SRC-1130",
+    "name": "NHRC",
+    "kind": "PRIMARY",
+    "url": "https://nhrc.nic.in/media/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death",
+    "retrievedOn": "2026-12-09",
+    "archiveUrl": null,
+    "archivedOn": null,
+    "sha256": null,
+    "originatesFrom": null
+  },
+  {
     "id": "SRC-0071",
     "name": "NHRC",
     "kind": "PRIMARY",
@@ -13149,10 +13171,11 @@ WGO.importedEvidence = [
     "dateOfItem": null,
     "dateAdded": "2026-09-23",
     "sourceIds": [
-      "SRC-0090"
+      "SRC-0090",
+      "SRC-1131"
     ],
     "origin": "",
-    "establishes": "Recorded as found, and INC-BIH-005 is left exactly as it stands. Averaging the counts, or quietly adopting whichever was read most recently, would destroy the only useful thing here: that two accounts of one afternoon disagree about a countable fact. Little turns on whether it was 16, 17 or 19 people. What turns on it is that this archive holds no copy of the panel's own report, so every figure it carries about that hearing is an outlet's account of it. OQ-049 already asks for the report. This record is the concrete reason that question is worth answering, and the name disagreement is the sharper half: two of the sources cannot both have the panel right. The thirteen types, as the BiharWatch report lists them: brutal lathi charge injuring students and youth; firing on students and youth resulting in some injuries; using a lethal firearm, an AK-47, on students and youth; custodial torture; illegal detention without production before a magistrate; families not informed of detainees' whereabouts; detainees denied access to family; judicial custody without being informed of the charges; judicial custody without access to a lawyer; destruction of evidence, such as seizing mobile phones; raiding the homes of students and activists without search warrants; obstructing advocates on record and filing unsubstantiated charges against lawyers; and releasing photographs and videos of protesters to the media. These are the panel's characterisations of what it heard from witnesses. They are not findings of this archive, and a fact-finding panel is not a court. The hearing is recorded as held at the IMA Hall, Gandhi Maidan, Patna, on 22 August 2026, which both accounts agree on.",
+    "establishes": "Recorded as found, and INC-BIH-005 is left exactly as it stands. Averaging the counts, or quietly adopting whichever was read most recently, would destroy the only useful thing here: that two accounts of one afternoon disagree about a countable fact. Little turns on whether it was 16, 17 or 19 people. What turns on it is that this archive holds no copy of the panel's own report, so every figure it carries about that hearing is an outlet's account of it. OQ-049 already asks for the report. This record is the concrete reason that question is worth answering, and the name disagreement is the sharper half: two of the sources cannot both have the panel right. The thirteen types, as the BiharWatch report lists them: brutal lathi charge injuring students and youth; firing on students and youth resulting in some injuries; using a lethal firearm, an AK-47, on students and youth; custodial torture; illegal detention without production before a magistrate; families not informed of detainees' whereabouts; detainees denied access to family; judicial custody without being informed of the charges; judicial custody without access to a lawyer; destruction of evidence, such as seizing mobile phones; raiding the homes of students and activists without search warrants; obstructing advocates on record and filing unsubstantiated charges against lawyers; and releasing photographs and videos of protesters to the media. These are the panel's characterisations of what it heard from witnesses. They are not findings of this archive, and a fact-finding panel is not a court. The hearing is recorded as held at the IMA Hall, Gandhi Maidan, Patna, on 22 August 2026, which both accounts agree on. Link rot recorded 9 December 2026. The BiharWatch URL cited above answers HTTP 404 to two HTTP clients. The same report is now at a longer address on the same site, found through the site's own feed and added as the second source. It is dated 23 August 2026 and, read on 9 December 2026, carries the sixteen oral testimonies, the one video testimony and the thirteen types. It prints the panel member's name as 'Ajmal Ahsraf'. The second entry is the same report at a new address and adds no independent source for the claim.",
     "doesNotEstablish": "",
     "relatedIds": [],
     "accessNote": "",
@@ -18168,7 +18191,7 @@ WGO.importedEvidence = [
       "SRC-0314"
     ],
     "origin": "",
-    "establishes": "The no-FIR statement for 21 February is Newslaundry's narration and a lawyer's argument in court. The one FIR later registered (HIST-RAM-013) is described as covering the 22 February clash. The Newslaundry text places the lathicharge under 21 February in its summary but is a rolling account dated 22 February, so the day of the lathicharge it mentions is not firmly fixed. See HIST-RAM-015 for who ordered.",
+    "establishes": "The no-FIR statement for 21 February is Newslaundry's narration and a lawyer's argument in court. The one FIR later registered (HIST-RAM-013) is described as covering the 22 February clash. The Newslaundry text places the lathicharge under 21 February in its summary but is a rolling account dated 22 February, so the day of the lathicharge it mentions is not firmly fixed. See HIST-RAM-015 for who ordered. Link rot recorded 9 December 2026. The ScoopWhoop AMP URL cited above answers HTTP 404 to two HTTP clients, and so does the same story without /amp. The Internet Archive has no copy of the AMP URL. It reports a copy of the address without /amp, taken on 14 June 2026, which could not be opened from the build environment and has not been read, so it is not recorded as this source's archived copy. Until somebody reads it, the ScoopWhoop part of this claim rests on the 10 October 2026 retrieval alone.",
     "doesNotEstablish": "",
     "relatedIds": [],
     "accessNote": "",
@@ -18299,7 +18322,7 @@ WGO.importedEvidence = [
       "SRC-0315"
     ],
     "origin": "",
-    "establishes": "This proceeding concerns the slogans complaint and the FIR sought; it has no bearing on police conduct on 21 and 22 February. Court order text not read. Both articles are secondary; one is auto-generated IANS copy.",
+    "establishes": "This proceeding concerns the slogans complaint and the FIR sought; it has no bearing on police conduct on 21 and 22 February. Court order text not read. Both articles are secondary; one is auto-generated IANS copy. Link rot recorded 9 December 2026. The ScoopWhoop AMP URL cited above answers HTTP 404 to two HTTP clients, and so does the same story without /amp. The Internet Archive has no copy of the AMP URL. It reports a copy of the address without /amp, taken on 14 June 2026, which could not be opened from the build environment and has not been read, so it is not recorded as this source's archived copy. Until somebody reads it, the ScoopWhoop part of this claim rests on the 10 October 2026 retrieval alone.",
     "doesNotEstablish": "",
     "relatedIds": [],
     "accessNote": "",
@@ -38129,7 +38152,7 @@ WGO.importedFramework = [
     ],
     "category": "statute",
     "jurisdiction": "all",
-    "note": "Secondary summary. Verify against the gazette before quoting. The minimum-force obligation is statutory, and that matters for framing proportionality."
+    "note": "Secondary summary. Verify against the gazette before quoting. The minimum-force obligation is statutory, and that matters for framing proportionality. Link rot recorded 9 December 2026. The onlinelawconnect URL cited above answers HTTP 410 Gone to two HTTP clients, and the site's BNSS index answers 410 as well, so no new home was found. The claim rests on the 16 August retrieval and on the Internet Archive copy recorded against the source."
   },
   {
     "id": "LAW-BNSS-005",
@@ -38272,18 +38295,19 @@ WGO.importedFramework = [
     ],
     "category": "guideline",
     "jurisdiction": "all",
-    "note": ""
+    "note": "Link rot recorded 9 December 2026. The Ministry of Home Affairs URL cited above answers HTTP 404 to two HTTP clients, and the Ministry's Prison Reforms page no longer lists the compilation. No new home was found. The claim rests on the 16 August retrieval and on the Internet Archive copy recorded against the source."
   },
   {
     "id": "GUI-NHRC-002",
     "text": "NHRC fresh guidelines requiring all reports including post-mortem, videograph and magisterial inquiry report to be sent within two months of the incident, with post-mortem reports in a proforma designed by the Commission.",
     "confidence": "VERIFIED",
     "sourceIds": [
-      "SRC-0070"
+      "SRC-0070",
+      "SRC-1130"
     ],
     "category": "guideline",
     "jurisdiction": "all",
-    "note": ""
+    "note": "Link rot recorded 9 December 2026. The NHRC URL cited above answers HTTP 404 to two HTTP clients. The same press release is now at nhrc.nic.in/media/press-release/, added as the second source. Its text, fetched on 9 December 2026, carries the instruction that all reports 'must be sent within two months of the incident' and that post-mortem reports 'have to be sent in a new proforma designed by the Commission'. The second entry is the same document at a new address and adds no independent source for the claim."
   },
   {
     "id": "GUI-NHRC-003",
@@ -38305,7 +38329,7 @@ WGO.importedFramework = [
     ],
     "category": "guideline",
     "jurisdiction": "all",
-    "note": ""
+    "note": "Link rot recorded 9 December 2026. The Ministry of Home Affairs URL cited above answers HTTP 404 to two HTTP clients, and the Ministry's Prison Reforms page no longer lists the compilation. No new home was found. The claim rests on the 16 August retrieval and on the Internet Archive copy recorded against the source."
   },
   {
     "id": "GUI-SC-001",
@@ -40154,7 +40178,8 @@ WGO.importedOfficeBasis = {
       "text": "NHRC fresh guidelines requiring all reports including post-mortem, videograph and magisterial inquiry report to be sent within two months of the incident, with post-mortem reports in a proforma designed by the Commission.",
       "confidence": "VERIFIED",
       "sourceIds": [
-        "SRC-0070"
+        "SRC-0070",
+        "SRC-1130"
       ],
       "why": "The two-month reporting requirement covers the magisterial inquiry report, which this office produces."
     },

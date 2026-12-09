@@ -726,6 +726,17 @@
     "archiveUrl": null
   },
   {
+    "id": "SRC-1131",
+    "kind": "Source",
+    "title": "BiharWatch",
+    "state": null,
+    "url": "https://www.biharwatch.in/2026/08/thirteen-types-of-cases-of-state.html",
+    "publisher": null,
+    "retrievedOn": "2026-12-09",
+    "sha256": null,
+    "archiveUrl": null
+  },
+  {
     "id": "SRC-0095",
     "kind": "Source",
     "title": "The Wire",
@@ -12252,6 +12263,17 @@
     "retrievedOn": "2026-08-16",
     "sha256": null,
     "archiveUrl": "http://web.archive.org/web/20251011104825/https://nhrc.nic.in/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death"
+  },
+  {
+    "id": "SRC-1130",
+    "kind": "Source",
+    "title": "NHRC",
+    "state": null,
+    "url": "https://nhrc.nic.in/media/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death",
+    "publisher": null,
+    "retrievedOn": "2026-12-09",
+    "sha256": null,
+    "archiveUrl": null
   },
   {
     "id": "SRC-0071",
