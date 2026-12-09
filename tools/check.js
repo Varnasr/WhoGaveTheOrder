@@ -30,7 +30,7 @@ const strict = process.argv.includes('--strict');
 function main() {
   const WGO = load();
   const model = WGO.model;
-  const problems = model.integrity().concat(structural(WGO), correctionLog(WGO), sweepRunsOnce());
+  const problems = model.integrity().concat(structural(WGO), correctionLog(WGO), sweepRunsOnce(), sweepText());
 
   const errors = problems.filter(p => p.severity === 'error');
   const warnings = problems.filter(p => p.severity !== 'error');
@@ -223,6 +223,59 @@ function sweepRunsOnce() {
         severity: 'error', record: '.github/workflows/sweep.yml', field: 'sweep', ref: flags.trim(),
         message: 'The sweep invocation that produces the JSON carries --no-write, so it reports against a log another run already wrote'
       });
+    }
+  }
+  return found;
+}
+
+/* The sweep's matching and its excerpts.
+   ------------------------------------------------------------------------
+   On 8 December 2026 the watch term "917/2026" matched CS(OS)-917/2026, a civil
+   suit between private parties, and the excerpt the sweep published in its
+   standing issue and committed in sweep.json reprinted nine advocates' email
+   addresses and their mobile numbers from the cause list. tools/sweep-text.js
+   now matches a case number only with its case type and removes contact
+   details from every excerpt. This holds both, with the lines that went wrong:
+   the civil-suit line must not match, the same number with its real case type
+   must, a bare number/year in the watchlist fails, and no file the sweep
+   writes and the workflow commits may carry an email address or a phone
+   number. */
+function sweepText() {
+  const found = [];
+  const { compileTerm, matches, redact, contactDetails, BARE_CASE_NUMBER } = require('./sweep-text');
+  const err = (record, ref, message) => found.push({ severity: 'error', record, field: 'sweep', ref, message });
+
+  const civil = '39 CS(OS)-917/2026 I.A. 28306/2026 MEENAA BERRY V/s KALPANA VASUDEVA & ANR. RAGHAV SABHARWAL';
+  const writ = '44 W.P.(C)-917/2026 CM APPL. 16930/2026 SHAKEEL ABBAS V/s UNION OF INDIA & ORS.';
+  if (matches(civil, ['W.P.(C) 917/2026']).length) {
+    err('tools/sweep-text.js', 'CS(OS)-917/2026', 'The watch term W.P.(C) 917/2026 matches a civil suit of the same number');
+  }
+  if (!matches(writ, ['W.P.(C) 917/2026']).length) {
+    err('tools/sweep-text.js', 'W.P.(C)-917/2026', 'The watch term W.P.(C) 917/2026 does not match the case as the cause list prints it');
+  }
+  if (!matches('W.P.(CRL.)-2127/2026', ['W.P.(CRL) 2127/2026']).length) {
+    err('tools/sweep-text.js', 'W.P.(CRL.)-2127/2026', 'The watch term W.P.(CRL) 2127/2026 does not match the cause list form with a dot');
+  }
+  let refused = false;
+  try { compileTerm('917/2026'); } catch (e) { refused = true; }
+  if (!refused) { err('tools/sweep-text.js', '917/2026', 'A bare case number is accepted as a watch term'); }
+
+  const advocates = 'RKS CHAMBERS(ADVROHITSINGH@GMAIL.COM)(9999985408)(PETITIONER) UNION OF INDIA(UOIDHC@GMAIL.COM)(1123384193)(RESPONDENT) 011-23384193 +91 98110 12345';
+  const left = contactDetails(redact(advocates));
+  if (left.length) { err('tools/sweep-text.js', left.join(' '), 'An excerpt keeps an email address or a phone number after redaction'); }
+  if (!contactDetails(advocates).length) { err('tools/sweep-text.js', 'contactDetails', 'The contact-detail test finds nothing in a line that carries them'); }
+
+  const wl = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/watchlist.json'), 'utf8'));
+  for (const t of wl.terms || []) {
+    if (BARE_CASE_NUMBER.test(t)) { err('tools/watchlist.json', t, 'A watch term is a case number with no case type'); }
+  }
+
+  for (const rel of ['sweep.json', 'sweep.txt', 'sourcemap/watch-log.json']) {
+    const file = path.join(ROOT, rel);
+    if (!fs.existsSync(file)) { continue; }
+    const hits = contactDetails(fs.readFileSync(file, 'utf8'));
+    if (hits.length) {
+      err(rel, `${hits.length} found`, 'A file the sweep writes carries an email address or a phone number');
     }
   }
   return found;

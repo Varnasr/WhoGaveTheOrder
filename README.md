@@ -239,10 +239,43 @@ node tools/sweep.js --json     # what the workflow reads
 node tools/sweep.js --date 2026-09-11   # the next Delhi High Court listing
 ```
 
-Watch terms come partly from `tools/watchlist.json` and partly from the records themselves: incident
-places and case numbers: so a new incident starts being watched without anyone updating a list. City
-and state names are deliberately excluded: "New Delhi" matches every article filed from New Delhi, and
+Watch terms come partly from `tools/watchlist.json` and partly from the records themselves (incident
+places and case numbers), so a new incident starts being watched without anyone updating a list. City
+and state names are deliberately excluded. "New Delhi" matches every article filed from New Delhi, and
 a sweep that reports everything reports nothing.
+
+Until 9 December 2026 that exclusion was a list of eight names written when the archive had three
+incidents. It has more than ninety now, and every city the list did not name had become a term. On 8
+December the Delhi High Court cause list matched Mumbai, Hyderabad, Bengaluru, Lucknow and West Bengal,
+all from advocates' addresses and party names. The sweep now reads the place field the way it is
+written, with the site first and the city last ("Jantar Mantar, New Delhi"). The last part of a place
+is never a term, a place that is a single name is a city, and the full list of states and union
+territories is excluded. Two short lists in `tools/sweep.js` cover what the structure cannot tell:
+towns that come first in a list of several, and five residential areas (Dadar, Okhla, Civil Lines,
+Ashok Nagar, Jamia Nagar) that appear in addresses on the cause list. On 8 December the terms fell from
+175 to 117.
+
+A case number is matched only with its case type. The watchlist carried "917/2026" on its own, and on
+8 December it matched CS(OS)-917/2026, a civil suit between two private parties. The cause list holds
+hundreds of numbers ending in /2026. `tools/sweep-text.js` now matches "W.P.(C) 917/2026" however the
+list prints it ("W.P.(C)-917/2026", "WP (C) 917 / 2026") and never matches another case type with the
+same number. It refuses a bare number in the watchlist, and `tools/check.js` fails on one.
+
+The excerpts carry no email address or phone number. The cause list prints each advocate's email
+address and mobile number beside the name, and the excerpts reprinted them into the standing issue and
+into `sweep.json`, which the workflow commits. Both are removed before an excerpt is cut, and the run
+stops if one is left. `tools/check.js` fails if `sweep.json`, `sweep.txt` or the watch log carries one,
+and it runs the matcher and the redaction against the lines from 8 December on every push. The copies
+already written are in the repository's history and in the earlier comments on the standing issue,
+which this change does not touch.
+
+The parliamentary library target was `https://eparlib.sansad.in/`, and the sweep never once reached it:
+the watch log has no entry for it among the pages it has fetched. On 9 December 2026 the host reset the
+connection during the TLS handshake. The library is now served by eLibrary Sansad
+(`elibrary.sansad.in`, DSpace 7.4), whose community list includes "Digital Business Document (eParlib)".
+The sweep reads its OpenSearch feed for "Jantar Mantar" or "Cockroach Janta Party", newest accession
+first. The search covers the full text, so the target carries `search` in the watchlist and every new
+item in the feed is reported, whatever its title says.
 
 ### Are the sources still there?
 
@@ -272,8 +305,15 @@ code alone would not have done the job, in both directions:
   `WhoGaveTheOrder-link-check (+https://www.whogavetheorder.in)` draws a 403 from
   `www.indiacode.nic.in` on URLs that serve 200 to curl's default, which would have
   condemned every source on that host. It sends no custom agent.
-- A 4xx means the document is not there and fails the run. A 5xx means the server
-  is having a bad day and does not.
+- A 404, a 410 or another 4xx means the document is not there and fails the run.
+  A 5xx means the server is having a bad day and does not. A 401, 403 or 429 means
+  the server refused this client, and does not fail either. Business Standard, ANI,
+  The Statesman, India Legal and GIJN answer 403 to both clients from a data centre,
+  and the Internet Archive fetched the Business Standard story with a 200 on
+  2 December 2026. These are reported as `BLOCKED`.
+- curl runs with `-g`. Without it a literal `[1]` in a path is read as a range, and
+  curl gave up on the MHA copy of the NHRC custodial death guidelines before sending
+  a request.
 
 ```bash
 node tools/links.js              # exits 1 if a source is 4xx from two clients
@@ -283,6 +323,36 @@ node tools/links.js --no-fail    # report only
 
 It never edits a record. Where a source has moved, add the new URL **beside** the old one and leave the old one in place: the earlier retrieval did happen, and the date
 the old URL was found dead is itself worth recording.
+
+That date goes on the old source in `sourcemap/evidence-items.json` as `found_dead_on`,
+on every citation of the URL. The new home goes beside it as a second source entry, as
+LAW-DEL-001 did for the Delhi Police Act, or, where there is no new home, the archived
+copy in `archive_url` is the fallback. A URL carrying `found_dead_on` is still checked
+every week. Dead again, it is `KNOWN_DEAD` and does not fail the run. Alive again, it is
+`REVIVED` and fails, because the record now says something untrue about the source. A
+date on some citations of a URL and not others fails as `PART_RECORDED`. A dead URL with
+no date fails exactly as before, so a new death is never hidden by an old one.
+
+```bash
+node tools/links.js --url https://example.org/one --url https://example.org/two
+```
+
+checks only the URLs named, which is how a fix is confirmed without the full run.
+
+Recorded on 9 December 2026, after the runs of 23 November, 30 November and
+7 December failed:
+
+| Source | Cited by | Found | Resolution |
+|---|---|---|---|
+| NHRC press release on intimation of custodial deaths, `nhrc.nic.in/press-release/...` | GUI-NHRC-002 | HTTP 404 | Same release found at `nhrc.nic.in/media/press-release/...` and added as a second source, text read |
+| BiharWatch report of the PUCL hearing, `.../2026/08/thirteen-types-of-state.html` | INC-BIH-006 | HTTP 404 | Same report found at `.../2026/08/thirteen-types-of-cases-of-state.html` and added as a second source, text read |
+| MHA compilation of NHRC letters on deaths in custody (PDF) | GUI-NHRC-001, GUI-NHRC-004 | HTTP 404 | No new home found. The archived copy of May 2026 is on record |
+| onlinelawconnect summary of BNSS chapter 11 | LAW-BNSS-004 | HTTP 410 | No new home found. The archived copy of September 2026 is on record |
+| ScoopWhoop AMP story of 6 March 2017 on the Ramjas complaint | HIST-RAM-012, HIST-RAM-019 | HTTP 404 | No new home and no archived copy of this URL. A copy of the address without `/amp` exists and has not been read |
+
+The other URLs the runs listed answered 403 to both clients and are now reported as
+`BLOCKED`. A 403 does not show that a document has gone, so none of them carries a date.
+
 
 ### Keeping sources checkable
 

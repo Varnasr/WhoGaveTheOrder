@@ -12,7 +12,14 @@
     "      pdf  : a PDF. Same, with the text extracted if a reader is available; otherwise by checksum.",
     "",
     "url may contain {YYYY}, {MM}, {DD}, {DD.MM.YYYY} and {DDMMYYYY}, filled with the sweep's date.",
-    "A 404 on a dated URL is not an error: it means nothing was published there that day."
+    "A 404 on a dated URL is not an error: it means nothing was published there that day.",
+    "",
+    "A case number is written with its case type: \"W.P.(C) 917/2026\", never \"917/2026\". tools/sweep-text.js matches",
+    "it however the cause list formats it (dots, brackets, hyphens, spaces) and refuses a bare number/year,",
+    "which matched the civil suit CS(OS)-917/2026 on 8 December 2026.",
+    "",
+    "search: on an rss target whose URL is itself a search, every new item is reported, because the query",
+    "has already filtered the feed. The label given is what the issue shows as the match."
   ],
   "terms": [
     "Jantar Mantar",
@@ -20,8 +27,6 @@
     "CJP protest",
     "Sansad Chalo",
     "W.P.(CRL) 2127/2026",
-    "W.P.(CRL.) 2127/2026",
-    "2127/2026",
     "Shakeel Abbas",
     "W.P.(Crl.) 280/2026",
     "Shailendra Mani Tripathi",
@@ -38,7 +43,6 @@
     "metallic pellet",
     "anti-riot gun",
     "W.P.(C) 917/2026",
-    "917/2026",
     "Yashovardhan Azad",
     "ammunition log",
     "standing order",
@@ -70,10 +74,11 @@
     },
     {
       "id": "eparlib",
-      "label": "Parliamentary library",
-      "kind": "html",
-      "url": "https://eparlib.sansad.in/",
-      "why": "Answered questions are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Unreachable from the machine this was written on; the sweep records whether that is still true."
+      "label": "Parliamentary library (eLibrary Sansad)",
+      "kind": "rss",
+      "url": "https://elibrary.sansad.in/server/opensearch/search?query=%22Jantar%20Mantar%22%20OR%20%22Cockroach%20Janta%20Party%22&format=rss&sort_by=dc.date.accessioned_dt&order=desc&rpp=20",
+      "why": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase.",
+      "search": "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
     },
     {
       "id": "barandbench",

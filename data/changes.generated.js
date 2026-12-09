@@ -5,6 +5,58 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "dcf05417ce",
+    "date": "2026-12-08T13:35:12Z",
+    "subject": "Sweep log and archived copies for 2026-12-08 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0341",
+        "kind": "Source",
+        "title": "ETV Bharat, 29 January 2022",
+        "state": null,
+        "url": "https://www.etvbharat.com/english/bharat/rrb-ntpc-row-protesting-students-set-bogies-ablaze-demand-railway-jobs-at-the-earliest/na20220129213924264",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261207115220/https://www.etvbharat.com/english/bharat/rrb-ntpc-row-protesting-students-set-bogies-ablaze-demand-railway-jobs-at-the-earliest/na20220129213924264"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0361",
+        "kind": "Source",
+        "title": "The Hans India, 25 June 2022",
+        "state": null,
+        "url": "https://www.thehansindia.com/news/cities/hyderabad/grp-achieves-progress-in-secbad-station-attack-case-750423",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20240724192130/https://www.thehansindia.com/news/cities/hyderabad/grp-achieves-progress-in-secbad-station-attack-case-750423"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0362",
+        "kind": "Source",
+        "title": "The News Minute, 19 June 2022",
+        "state": null,
+        "url": "https://www.thenewsminute.com/article/agnipath-protests-army-aspirant-killed-secunderabad-station-violence-cremated-165085",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20240815221224/https://www.thenewsminute.com/article/agnipath-protests-army-aspirant-killed-secunderabad-station-violence-cremated-165085"
+          }
+        ]
+      }
+    ],
+    "summary": "3 records edited"
+  },
+  {
     "commit": "e9fae33487",
     "date": "2026-12-07T11:55:01Z",
     "subject": "Sweep log and archived copies for 2026-12-07 [skip ci]",
