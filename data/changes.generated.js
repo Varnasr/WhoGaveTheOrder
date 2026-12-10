@@ -28499,57 +28499,5 @@ WGO.changes = [
       }
     ],
     "summary": "5 records edited"
-  },
-  {
-    "commit": "92f20519c8",
-    "date": "2026-09-01T08:00:28Z",
-    "subject": "Sweep log and archived copies for 2026-09-01 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0007",
-        "kind": "Source",
-        "title": "Verdictum",
-        "state": null,
-        "url": "https://www.verdictum.in/delhi-high-court/jantar-mantar-seeks-union-delhi-police-reply-on-police-action-against-protesters-1618289",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260901075543/https://www.verdictum.in/delhi-high-court/jantar-mantar-seeks-union-delhi-police-reply-on-police-action-against-protesters-1618289"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0012",
-        "kind": "Source",
-        "title": "Bar & Bench",
-        "state": null,
-        "url": "https://www.barandbench.com/news/litigation/police-fired-ak-47-after-constable-was-trapped-by-crowd-no-cjp-protestor-was-injured-bihar-to-supreme-court",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260901075614/https://www.barandbench.com/news/litigation/police-fired-ak-47-after-constable-was-trapped-by-crowd-no-cjp-protestor-was-injured-bihar-to-supreme-court"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0013",
-        "kind": "Source",
-        "title": "The Federal",
-        "state": null,
-        "url": "https://thefederal.com/category/news/constable-fired-four-ak-47-shots-in-air-during-siwan-protest-no-injuries-bihat-govt-to-sc-253871",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260901075704/https://thefederal.com/category/news/constable-fired-four-ak-47-shots-in-air-during-siwan-protest-no-injuries-bihat-govt-to-sc-253871"
-          }
-        ]
-      }
-    ],
-    "summary": "3 records edited"
   }
 ];

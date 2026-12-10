@@ -1,124 +1,44 @@
 {
   "run": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "targets": 9,
-    "findings": 17,
+    "findings": 10,
     "outcomes": {
-      "nothing-published": 1,
+      "matched": 1,
       "changed-no-match": 2,
       "ok": 6
     }
   },
   "findings": [
     {
-      "kind": "BASELINE_ITEM",
-      "target": "eparlib",
-      "label": "Parliamentary library (eLibrary Sansad)",
-      "title": "Lok Sabha Debates",
-      "url": "https://elibrary.sansad.in/handle/123456789/1543918",
-      "date": "Mon, 22 Jul 2024 00:00:00 GMT",
+      "kind": "CHANGED_MATCH",
+      "target": "delhi-hc-causelist",
+      "label": "Delhi High Court cause list for today",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_10.12.2026.pdf",
       "terms": [
-        "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
+        "Shakeel Abbas",
+        "W.P.(Crl.) 280/2026",
+        "Jamia Millia Islamia",
+        "Jawaharlal Nehru University",
+        "Delhi University",
+        "W.P.(Crl) 280/2026"
       ],
-      "note": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase."
-    },
-    {
-      "kind": "BASELINE_ITEM",
-      "target": "eparlib",
-      "label": "Parliamentary library (eLibrary Sansad)",
-      "title": "The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026(under consideration)",
-      "url": "https://elibrary.sansad.in/handle/123456789/1543858",
-      "date": "Tue, 28 Jul 2026 00:00:00 GMT",
-      "terms": [
-        "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
+      "snippets": [
+        "6 CM APPL. 72474/2026 CM APPL. 72475/2026 NITIN CHAUHAN V/s MUNICIPAL CORPORATION OF DELHI AND ORS. SHAKEEL ABBAS OTHER DETAILS OF ADVOCATES: SAHKEEL ABBAS AND ASSOCIATES([email removed])([phone removed])(PETITIONER) UNION OF INDIA([email removed], [email removed] )(0)(RES",
+        "KAPIL SHARMA([email removed])([phone removed])(RESPONDENT) P.S.-FIR NO. :(JAGAT PURI-310/2020) 111 W.P.(CRL)-280/2026 PANKAJ V/s THE STATE OF NCT OF DELHI MANISH KUMAR OTHER DETAILS OF ADVOCATES: MANISH KUMAR([email removed])([phone removed])(PETITIONER) KAPIL SHARMA([email re",
+        "RTY NAME ADVOCATE NAME OTHER INFORMATION OLD/TARGETED CASES 1 W.P.(C)-6622/2019 CM APPL. 54694/2024 JAMIA MILLIA ISLAMIA V/s ASHOK KUMAR ZEBA KHAIR, VIPIN TIWARI, FUZAIL AHMAD AYYUBI, AMIT KUMAR DUBEY, ANJANI KUMAR MISHRA, ASHISH KUMAR, KISLAYA MISHRA, STEPHIN SAJIMON GEORGE OTHE",
+        "([phone removed])(PETITIONER) 53 W.P.(C)-2969/2025 CM APPL. 14069/2025 SUSHANTA KUMAR PANIGRAHI V/s JAWAHARLAL NEHRU UNIVERSITY & ANR. MAAROOF OTHER DETAILS OF ADVOCATES: GURUPAL SINGH([email removed])([phone removed])(PETITIONER) VASANTH, JNU([email removed], [email removed], [email re"
       ],
-      "note": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase."
-    },
-    {
-      "kind": "BASELINE_ITEM",
-      "target": "eparlib",
-      "label": "Parliamentary library (eLibrary Sansad)",
-      "title": "Lok Sabha Debates",
-      "url": "https://elibrary.sansad.in/handle/123456789/1543392",
-      "date": "Tue, 28 Jul 2026 00:00:00 GMT",
-      "terms": [
-        "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
-      ],
-      "note": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase."
-    },
-    {
-      "kind": "BASELINE_ITEM",
-      "target": "eparlib",
-      "label": "Parliamentary library (eLibrary Sansad)",
-      "title": "Conservation and Maintenance of Protected Monuments",
-      "url": "https://elibrary.sansad.in/handle/123456789/1543190",
-      "date": "Mon, 03 Aug 2026 00:00:00 GMT",
-      "terms": [
-        "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
-      ],
-      "note": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase."
-    },
-    {
-      "kind": "BASELINE_ITEM",
-      "target": "eparlib",
-      "label": "Parliamentary library (eLibrary Sansad)",
-      "title": "Lok Sabha Debates",
-      "url": "https://elibrary.sansad.in/handle/123456789/1543083",
-      "date": "Mon, 03 Aug 2026 00:00:00 GMT",
-      "terms": [
-        "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
-      ],
-      "note": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase."
-    },
-    {
-      "kind": "BASELINE_ITEM",
-      "target": "eparlib",
-      "label": "Parliamentary library (eLibrary Sansad)",
-      "title": "Lok Sabha Debates (Uncorrected)",
-      "url": "https://elibrary.sansad.in/handle/123456789/1538505",
-      "date": "Tue, 28 Jul 2026 00:00:00 GMT",
-      "terms": [
-        "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
-      ],
-      "note": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase."
-    },
-    {
-      "kind": "BASELINE_ITEM",
-      "target": "eparlib",
-      "label": "Parliamentary library (eLibrary Sansad)",
-      "title": "Papers laid on the Table of the House by Ministers/Members",
-      "url": "https://elibrary.sansad.in/handle/123456789/1538169",
-      "date": "Mon, 23 Mar 2026 00:00:00 GMT",
-      "terms": [
-        "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
-      ],
-      "note": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase."
-    },
-    {
-      "kind": "BASELINE_ITEM",
-      "target": "eparlib",
-      "label": "Parliamentary library (eLibrary Sansad)",
-      "title": "Lok Sabha Debates",
-      "url": "https://elibrary.sansad.in/handle/123456789/1538120",
-      "date": "Mon, 23 Mar 2026 00:00:00 GMT",
-      "terms": [
-        "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
-      ],
-      "note": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase."
-    },
-    {
-      "kind": "BASELINE_TRIMMED",
-      "target": "eparlib",
-      "label": "Parliamentary library (eLibrary Sansad)",
-      "detail": "12 further matching item(s) in the first run were not listed. From tomorrow only genuinely new items are reported."
+      "method": "pdf-text",
+      "note": "The listing carries the cause title, the connected matters and the bench. This is how PROC-DEL-002 was established, and it is where the 11 September 2026 hearing will appear."
     },
     {
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police Says No Permission For SKM’s Protest March To Jantar Mantar - ETV Bharat",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTU5VZ2k5bE5KZTZMTTVOeGVMT2JPZms4cGxGYTNSVDZLZ1VsbmxKOGVsbUh0ZTJuay14N25xc1lKQVJtemxwV1hVUkczbTVZZXU5WHdZeDItVGlwUFh3VXItVnN5dFNMSnljTDJZZVVld2hibEFGM05ES1BVbm9ZSFBoSmJvMzVnV3ZHX3B1RkhmdFhKQm9VelZGWlllRGtDRFd6amZwcGFoUkxfZmxQaDJoeHM1cTZSOEZuWDFB0gHDAUFVX3lxTE5GVndqTnNHci1nZC1qclZFcTUtRmJvV2h5N1UzXzdmR0V5R1dYaG10aTRfV0xDckkwU3BxNWdZR2UwSmVLZDhOVk1lckp0LXpJWnRSeThSUGhqaDV4TGdTQ2FzQ21Mb1ptMzN3YmlFd3JoVmxpeHJ0dHdJUzFmVDM2QUJwelN4Y3pyMnRQRFhheXBIdzgyV3FDQm81cTV0QVpsclprRzZQcDN6Q2dVT1h3ckNZY3U2cTVuWk82cHM5OGJKUQ?oc=5",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "title": "Jantar Mantar Case: CJP's Saurav Das, Ashutosh Ranka Move Court Seeking Return Of Phones, Allege Evidence ... - LawBeat",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWXMxV29FZjBHXy1kRWFjU2Vab1FYZWJuWHdVMzBDREhuSGtVdDZMNUVjNTNOYUlGYkQ3cDJHQVFRZmJ4LXZ3QW1FdHhkS292VzI4YTNPbmdESEtheEJhTEc4YW0tUTJ5Nk5jYnRhWkF0X1VvS0hVNWRkSzFWeFRsVWpaWm9BdW5FX3dubHByVXJvYWpPc0QweWtNbHhCd0xfNTN6R0NyR0JqTzBiaU5sUUlXQ3o3TjBqa2JoNWh2QXVRa3djQlBoVmR5ZlZLT19rdUlkZnZ5SUlKY0JYQ2I0YWI5dHrSAeoBQVVfeXFMT2NxM1NPT3owMGtoMTlLMnlKUDZmaGJuamhXUnB3YjVVaGtYQl9fYnVPX05temRwd1BHQnk2UWZqUGZwTHpGb2cyY25ZR3RpYlpRTEhhVE1mSEEtdGp4Ny11OGRHa3VabFNRUlcyQl9wSGIySHpwdWRQYnFMLXljZ1l5NmpQSks2Ny1OT3lJcUUzRllKOGRJUllTVVFLLWdGblp3RWdMRTgzNnBuYlZERFZkREhUcWRLcXktUXowRlY1TThWa2Z1WkpNOUtVdmUxUV9BZEJVWUNVWEZmT19RQXcya2VLZUZBcUhR?oc=5",
+      "date": "Thu, 10 Dec 2026 14:14:59 GMT",
       "terms": [
         "Jantar Mantar"
       ],
@@ -128,9 +48,9 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "CJP seeks Delhi Police nod for Jantar Mantar protest, gives 24-hr ultimatum - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ1ZpME9fc0g5UDlyRHE5MF9pQldfVS12RUNQY3RzMU01OHVpXzBUT0VEZ3hVUmNpVGFrUlI5cG9JclFiWklXSWFxbzM4WnFwc2tXYWtCUWZkTHZXSmpHQ1NvdE9QY0I2NHZnUHBmQWNDSnlCbnZFa0VlV2RnMU1aeE0tNWpTLXBmWXJKbEloUldUN1VwRllLWVZoVldHOFVNUXZYTmxnUWxnaFFQWldNNy1Wc096TVctcEhlSFJ6QmZKR2dadXJHWV9yTi11ZFlxLWNaLUx30gHbAUFVX3lxTE1YYmtvXzRkd3pWNXdjcGhSNy1lQVAzWXJSeXpjU0xtUGFCX1hmNnc5a3hXYWhjSG4wcWpTak9MR2stT3lmSk5ma1hTTTBiSWFFWUVKd0YtcnVtZXVpSlQ4bmtvdi1JQ0NsWHBXblBHVk1BczVYVUxCbm9SZGJxRUNNNXRzV3o1cnNBTlIzTzFWUmxTZXlrLS1IRTd0MDhpd01MUkp5a0JpSEpUcGR2akZfYzZhV3FObUV0bGVyU2ZEYmozSmNlbmJaZlQteFh4RzFsdFJwU0xVa0pmbw?oc=5",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "title": "CJP's Saurav Das, Ashutosh Ranka Move Delhi Court Seeking Return Of Seized Phones In Jantar Mantar Case;... - Live Law",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNmRZMFF6cGJPNEtmNktwR1VfVHZTVXV6dENhbVI4VHlmRWh2bjVneDk0M2NjdUJDa0dSRkdtN3BHY21zTmRxQndoY0F0dTFLbEl1a1doTnVsVnEtYUQ3TnZJNlJ4NUVQZVh2MWNzM29hS3FjZFBCS3pwN1FMLXpTTEtDendwYTNNdmplWnY5LXZfV0VRdzRBX3RBNUQ1S29iM3ZtZ0tQZktDOFpleHJsVkM4cDJvWnFaWVNHbUZ1M1lmbklnekVtbmJ6WlRBakMzRFlNOExNc2hxNWloSHE0U2VmcFoxQzZlOWxreGQwbTBFcHZub3VFN9IB-AFBVV95cUxPNmRZMFF6cGJPNEtmNktwR1VfVHZTVXV6dENhbVI4VHlmRWh2bjVneDk0M2NjdUJDa0dSRkdtN3BHY21zTmRxQndoY0F0dTFLbEl1a1doTnVsVnEtYUQ3TnZJNlJ4NUVQZVh2MWNzM29hS3FjZFBCS3pwN1FMLXpTTEtDendwYTNNdmplWnY5LXZfV0VRdzRBX3RBNUQ1S29iM3ZtZ0tQZktDOFpleHJsVkM4cDJvWnFaWVNHbUZ1M1lmbklnekVtbmJ6WlRBakMzRFlNOExNc2hxNWloSHE0U2VmcFoxQzZlOWxreGQwbTBFcHZub3VFNw?oc=5",
+      "date": "Thu, 10 Dec 2026 14:10:22 GMT",
       "terms": [
         "Jantar Mantar"
       ],
@@ -140,9 +60,9 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "CJP gives Delhi Police 24-hour ultimatum to allot date for Jantar Mantar protest - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRENvYjdpMnRoTGpSVTFDNXgyRVpLTW1IS0ZtZFhFcTNOaDkwdmk3WW9EMmRvb1F1OVJ4TkVDMVlQYy1hX1V0R0N5ZlRhMzZoQ0hWV3Uwc3BxS1VwOHVFUE5BNUxsTW1JSkZiYkY3QWZBWWZkekQxMlFVWGNYSFJ4dWlXcGRTdmN4akJNU1NwMU9CTEE1SG9kY19LRkxzRThEczNFWWxoZENfN09rTG9pSjJORzhfczJxTjFheXk5MnhQTDFWcFJvZmM5akp2amZ3ay03ZUpxVjFqOHhX?oc=5",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "title": "Delhi Police deny permission for reservation reform protest at Jantar Mantar on August 21 - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeFlNMnVHeTRIRUdEVGlaanJaSlo2TE5iOGl3YTlzajY3VzRiWjJwdUo4Y2FNTnlhTWhoaFRtemhXNFg3SFdlU2J6RW1rVzRtd2hra2dlVHBaSE9RTTJvWWZCM1A2Z3d2cXg2WTRublhkMXB1czRzWUY0Wl9VOVA1QWM1N183NGJYWXdTNmViNzlkdzRTRElpeTBJLWNPc3p3azJBdXFyeG5CYjNOVzUxc21NMjQyVWtpRE9qV05qT2FXWVJGQ0M5NFRwRE4xVGFnTjhGZXBFZmh2WDR4WDhiWkJTZHhLY3FPU1FBc1IxSW5iZw?oc=5",
+      "date": "Thu, 10 Dec 2026 11:15:00 GMT",
       "terms": [
         "Jantar Mantar"
       ],
@@ -152,72 +72,83 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police denies nod for CJP protest at Jantar Mantar on Saturday - ThePrint",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdFhvRFBKMW5hMTh5MHlJZE1rRmtOYkFFTmEwQms4OW1LTFd6MGR0NXpLM2dZVEt2Mkh4Sl9TaDBrUWxvZVlXOW1tZnRLSU15ci05YXpvVWo0ZkdTbW5KLVBlSXNicGVwXzFkMTJGZGtmTHVHemRmYUU2SHRxRUZZQnFaRlZ1Y3RLNHFIUV9iWEVKYlNNSjBHb1RyZzhzRDhYemNmSmZR0gGrAUFVX3lxTE1yWWxYU0tFQUwtTXpWRm5xTU1UWjNqNzUwdlJWSkc0ZTEydXQ0Z1p3NDM5SDZlMlk2TndHUjd6aHFYWUMtckRreHVQNlVIQzAxV3FKbnUwUUlmSlNvb3JIRWw1c0FESENkdUtlS0lyQWRTM1d1SDJ3bmdDQS05NWdpS193RHZ5czM4eTZ2UVZya1JDSUFNSXJTLUlrT0huMVFCTmk4ZEUxYm15dw?oc=5",
+      "title": "Inside SFLC’s petition challenging state surveillance of citizens over Jantar Mantar protests - MediaNama",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU0FnYl9uY3k0QkZCYmZLNkFDR08tMWY3LTVzYWFQWi1uZzM4ZEhvOV9ydGtONm1ITlRJVk8wNW0zaGt1dFQyV19UdE1KYkczTTlSanpVWV9ENnJnMkVwakdWMzdseE14TUdjNTBTbzJqMGgxY01kZzdER3VrY2F2Q3NBRkg4ZHV6UG1nUWJNZU1FOVNrQ201Sw?oc=5",
+      "date": "Thu, 10 Dec 2026 11:55:51 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Jantar Mantar denotified as protest site, police names three new venues - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUUZVMHE4dm5yM04teUtKaTNiMm9WZnl0aDRaVzI2eUpaeVBvNGZIR1FTZkVLU0J6MTgwc2V6dUwxN0YwYThmZEVqZEVBaENzLWNyQ2Z2akticmNKbTlVOUtXT19LTlg4QkZmdEJOTEhLS25fdWwwdGFyY3BfZEN0dVFkUmMtdkFuNUZCYzFFQ3liNXFUeG5JN3JWcWZrc2o0RmctR0RtRFd2X2tFWFJBeFI5YzRRNGJTSXNhT3FJcmdoT3FzWjVOeWhQbHHSAdMBQVVfeXFMTnM4TzVqZThmS2VSY2F0d0lNLW1DaUZDcGpLU2JlNXkxM0VNaXpmN1dWYXpSZjcxLXBMeVo3V0JtcndUNHRWYlpwbEVndTNLUFVsSnoyT3kxWHpMQjd6ZXpLRmJqeHhQLVpBRGZKRVFVbkNPajlqRUlmcm1fN3EzcFBoUEZIYkR1T21iSThaYXNvUjNTVjRmZ0NpRFc3c011UjNDUnp3SWJueHpFa1JvS0lSUzdKUl9zaS1VLWNJbFhjQXdLUVdRdmNOOG9saFN1WkZBZw?oc=5",
+      "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-frt",
+      "label": "News: facial recognition and the surveillance question",
+      "title": "Delhi Police deploys 3,000 personnel, AI-based facial recognition for IITF at Bharat Mandapam - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR1VoTFBUN2FOUUx1Tkg0eHptUG1NX0dMdmVZdGs3Q1ljczRhOFBsQzl3TjBHN2I1bmlaSkZMTktYNkhETk1JdGpqUFZnUUd0WV9RbzRkV2wzYlhYMlZoel9EOGhWV2czZ2ZvR3R6aW5LTDl2V21NRm5Yek8zRzhady1kZTAxb05iR0JmN3ZUS3lNXzJUaTV5WXRrSlRQTzB1eVZHYmNpQ0VyNTRxazVqVFBseEdwTnNGWEpZNEV2a1ZOQUcyR1BqMEdFTzl3YmxNOVM1THRiaW1SSEMwVkw1ejhSQUNEM0hObmFkV9IB8wFBVV95cUxPRDlHQTNJa29RS2JlN0NzSGItaU9nVmlsVzF1ZWhuZkxpYmZySGIyOHBkQWZfQmpvMk83c2RWdnVNY1hKSlEzWXA0cHNLR09pTmJPcE50YldBMi1kblJTOHlNb0pfQTFPOXJwdlM1NkY5UDJDWG1wQ21zTGswR0VSS1ZRaktuTWE3a3c4U3ZLX1NESE9nT1d0Rm1KcS1QQ21GX0RCRWt2N2lBd2RSQ0dWRTUyTXFOenlpNExvOEhkY2l1a2NaMGNQQ2p1T3pRZjVIZWw3UHNBa1BWUkU1X2VvVGNTMHg0UnY1UTZZY0E3LXlJanc?oc=5",
+      "date": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "terms": [
+        "facial recognition"
+      ],
+      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-frt",
+      "label": "News: facial recognition and the surveillance question",
+      "title": "India’s criminal codes say nothing about facial recognition tools. 3 amendments can fix this - ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbzVSNzljM0hrbnMxNnFPd0lNMm54WTNWSXJzdG8wNGlLWmJNMnAtRUlLODNaWE5XSkpoaGdRVV8yNVBuVTNaa1BNNzBKMjBoekZhMm9ZamVZTTVRc1BBWEpDMjlPWklJVkRVbm1ablp1WHhva0gzUTNSWmRHMzJ0ZmlJcUZSYmlGcC1nSUFnUmptV1E?oc=5",
       "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "terms": [
+        "facial recognition"
+      ],
+      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-frt",
+      "label": "News: facial recognition and the surveillance question",
+      "title": "Supreme Court agrees to hear plea challenging facial recognition, biometric surveillance at protest sites - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZW1OQzNNWVJxYjQxWU5uNjFwUXU4aUt6SGhlcGRKT3FYMXlHaDRlanRIM2UxejJJaDVtRkhCQVlvZV96VHpzTW14a3NxZVFEYnExbkZZMjBwOEJkZVU3M0FLZ3NrdnM2TXZNUHNrQzFpNU5kRVBfeXhZSDhwcGdoQTdxSUNrUHQyRl93aENlcGJoQlduT2xxNzFjRGJENXRuNXhwRGxTSjFRNGZnbFdkWVdPME1BamNFNERQbzNUWHZoNk5aWUU4dHpyWEtnSVNZZ1ZuT3N2UWJMajA5NjRPN1k5azQtaGdiTUxfeFUwNkFUdl9iOElVM3RHbnFJUdIBhAJBVV95cUxPVzV5TzJkYXhIT0wwVEVGRWpRc0RGODBUeE9vc3JfYzkwdEtibmhyN1lIRWFHekduYlF6OURtdzlrcWZXOHpkMGlWSlAtdW55a0NuMklnLWR4SWZSVnJVZTVuUXRHcTRFZlRQLTdHS2tsd2ZONnA4V2hJeFlsb3JSSXp6OFhiVDF6OG9JYzl3N282M3RrUkZqOWNodDVKWFVpaUVyTWJUSThiWEtVR2MxZnBsSGxvM2JwNEdtdWtBYkpkVnpLc1ZsMV90VktxakVYNjF5YWxVajJXOXd2UEtNek9vT3VHeWoxTEpjWGcwcGhiSWNSZFdybi1tOEU4dnEya0ZRYw?oc=5",
+      "date": "Thu, 13 Aug 2026 07:00:00 GMT",
+      "terms": [
+        "facial recognition"
+      ],
+      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-frt",
+      "label": "News: facial recognition and the surveillance question",
+      "title": "Delhi Police detects over 2,500 with criminal records at Jantar Mantar through facial recognition - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONjlJdXVpb2VGbnR0OEtJM1l5SlFZM1hyaGRwTnZBc0FnV1FMcUFSajNZWkRRWUdDbFZtNllLaXJ6TDU4Z2o5dGNybmtpTnl6Rk50T1FNQW9pSzk4Wnl3ZWhJdEU0RHhzSmozSzZsQ1RQMjlKOE1TX1FWUGFhT3Z0R1JFVUNUR291cGduejFUenRLSjlrQzNUNE1iWUQxWEotSk5BR0pmZXFfakJRSDZNTnVBSEY3MTZPQWdXUDBBNVdtMTd4b0hqQWRsWkVDQjI0R29aUTdiNFdtektCMWVwMm5EaGJWQQ?oc=5",
+      "date": "Sat, 25 Jul 2026 07:00:00 GMT",
       "terms": [
         "Jantar Mantar",
-        "CJP protest"
+        "facial recognition"
       ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police Denies Jantar Mantar Protest Permission, Imposes Section 163 BNSS - India Today - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUtzWHA0UXI2ZFdxSGh3MFZHRlVZWEwweFFOdWRzeHBHeTE3anE3cGtHNXhpWnI5ZzNBRWQxQkpZZmRfR2g2UTctR0IwaExCY2pjVVhITEdHRm10NUJNT3BQNXpaakRQUjZQdDdaN2xJTDR6VDhsdi1abVVueHZ6aWxMNzBLQy05Ni1uLXc3ZnZtQ3NsMy1OMFZMelQzeTNWSkJqSkdSaHJNQ3RTdWVOZXFiSU5kT0Znc01uQXdKR1BjQVB2QTRYd1Q4OFRReWUxVGV3WTNn0gHbAUFVX3lxTE1Ta19MN1NpbUhJaUxwZ1hHbGZpM01LcGQ2NVFqTjdRRnI2VzBoS1hsdHFqTS1mT1lneXpSTmsxTGJTalUyR3NKOXc0czFvampGd09mV3hNdHo3V19IS2E1ekhldzB0aks0cnJxZ1kzTjdsVGxQR2w0bEFUdkgyQXVqZTAxVUNGckZXa3kzd0ZoSmU5NzlrMDJfSUkzU3piMlBrZm5DRk03eTlOYi04RGw3cm4weTU5bVMxY3pmSksxNHJaWXZ5VGhWazhsMHRCRVNwempoaVR3ZFBSSQ?oc=5",
-      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "CJP gives Delhi Police 24 hours to allot date for Jantar Mantar protest - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmZLXy1oMkg2SjVmVURtT0FZdUNWd01pSzY5SHd2dVVVYTVERTVTbFE5dTkyRGhiODY3M3BYWkh1XzdpNGM5cVBSWHZiNDViTS1rV0VxWEVhMmY4ZjljM2lTYm82R0pueDRqTUkxWS1hVE1pWVEwMkJWT2tFYWNVRUgxVFlxYjBZQUdpcmFBOTFsRW10ZE9ENXljS2dVUnRrUVJUNEFmVnN5T3VrbkZYeFMwdlRKMk9ZQ0puUmdtSdIBzAFBVV95cUxPaTJ4Qld5NlpmM3BDX0QtMm4xbjZweVVlWWxsMTRNdWdVaGtxUDlXdl8tbUxWOGZIMEF1dDF2dkplTG5lSDc1OXJERkJPRjhhQWsyUmJRbFdvX09RQnV4YXFkZnRzWWtBc1owYWM5TUVaazhWd2M2YTVrU2xTZ1pranI4WnprNHdTR21VajZnTjJqNG42RXBmT3hDdFo0b2J4ZTdscEhhV3RodFljeFRCMHlFNnNzc0d5SERIalRzazFlZk9DcUJBc0JucDI?oc=5",
-      "date": "Sun, 11 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police Deny CJP Protest Permission at Jantar Mantar Amid Section 163 BNSS Curbs - India Today - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNVZkendRWWVyTEZWLUVaMnltMFBzQklWMFJ0a2hfM1NxNm0zT2syR1M2dXhSVXBSVWZ1MllGU2lTV1BMYWNVeUxtMWFSOTQwWmxEc1NCQ3lnUGZxa05YUF9GYmVFTW04ZEZmRDJYdEZQY214b09WUW9lLUh1WURGd29rSGZwNmdmS0xoTkl2cXZBWFlhNkNQd0NNWDd1dXFQVTJUTzkzNVFxb2FZS0JHLVBKV01fMVFrT3M5WjJ0U240UjJGV2RJX3RtVDBDV3FreEdGZXZLalpjaHlXWlVsTtIB5gFBVV95cUxOTmhFV3FlS1F2cU1Tb1FoN19XVG01c3Npa3JpUG1KVDVSMkw0MVFkOG9TVVp6VmNSTHdndXBHZGZadVMwbmJ4VjR0Ry00TnhxR25XaGlQMC04RmRpZXB6bkR0MEFnUUtZMm4wSjQ4bWlrWjRqSEljQXlBcVBRTXMzY0F4TnJCWmNyR1M4T1QwT0hjVXhCYnJad3RYZThpRlR4aHcwWWhOS0w2UTRVQ3Iwa0txeVNlbjhwRm4yeE9UOWFITkFBSHFkbGhwSk5RN2ZRSUVuVHhVRzR2QnpUckxGVUZhU2Z2Zw?oc=5",
-      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar",
-        "CJP protest"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police denies nod for Saturday’s CJP protest at Jantar Mantar - ThePrint",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZW5rUTB3YmpVOXlqWDBrOXJSTG03XzRvLVlKUkFWX3dVVW9KZzgzUjU4MGxzQkd5bUtiLUFlSlUzaVJNb3lsU3d3MXR2anFUd09tSzllNkZmd1hyNlgzYjlUWlNEOEE2MXdkSFJEQjFnZFdPRUJsMTNDMlMxU1RuZ0ZtcUs1QXhWalFzT2F3X2ptd2IwbVF5QUw2ZnZaU096b2lz0gGoAUFVX3lxTE5tOWVkZHF2cFRuc1RMSHdDZXo5SUw2UTYzWDZYQTFJTnJMWnJSR1N1TUhIM2dZelZtZmRXVzB6RVZZd0wtVEc5TDl5WTlad05DUnFMdzJnZ015NlZsM2dJSUgyNmRCRm5fSkYxeE42SnRvWXJPTVRYZ21HMEk5YW04MlRVc1ppRTZBYlBUYktuc1JHanlsa0lpSGw1dXNvYjFPcDlVQmZJZg?oc=5",
-      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar",
-        "CJP protest"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_09.12.2026.pdf",
-      "status": 404,
-      "outcome": "nothing-published"
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_10.12.2026.pdf",
+      "status": 200,
+      "method": "pdf-text",
+      "outcome": "matched"
     },
     {
       "id": "delhi-hc-judgments",
@@ -239,14 +170,14 @@
       "status": 200,
       "outcome": "ok",
       "items": 20,
-      "matched": 8
+      "matched": 0
     },
     {
       "id": "barandbench",
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 13,
+      "items": 8,
       "matched": 0
     },
     {
@@ -255,14 +186,14 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 8
+      "matched": 5
     },
     {
       "id": "news-cases",
       "url": "https://news.google.com/rss/search?q=%22Shailendra+Mani+Tripathi%22+OR+%22Shakeel+Abbas%22+OR+%22280%2F2026%22&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 48,
+      "items": 49,
       "matched": 0
     },
     {
@@ -271,7 +202,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 0
+      "matched": 4
     },
     {
       "id": "news-bihar",
