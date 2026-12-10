@@ -1213,7 +1213,9 @@
         "url": "https://nhrc.nic.in/media/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death",
         "source_type": "primary",
         "publication": "NHRC",
-        "retrieved_on": "2026-12-09"
+        "retrieved_on": "2026-12-09",
+        "archive_url": "http://web.archive.org/web/20261209150943/https://nhrc.nic.in/media/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death",
+        "archived_on": "2026-12-10"
       }
     ],
     "notes": "Link rot recorded 9 December 2026. The NHRC URL cited above answers HTTP 404 to two HTTP clients. The same press release is now at nhrc.nic.in/media/press-release/, added as the second source. Its text, fetched on 9 December 2026, carries the instruction that all reports 'must be sent within two months of the incident' and that post-mortem reports 'have to be sent in a new proforma designed by the Commission'. The second entry is the same document at a new address and adds no independent source for the claim.",

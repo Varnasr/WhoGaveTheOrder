@@ -12275,8 +12275,8 @@ WGO.importedSources = [
     "kind": "PRIMARY",
     "url": "https://nhrc.nic.in/media/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death",
     "retrievedOn": "2026-12-09",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261209150943/https://nhrc.nic.in/media/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death",
+    "archivedOn": "2026-12-10",
     "sha256": null,
     "originatesFrom": null
   },
