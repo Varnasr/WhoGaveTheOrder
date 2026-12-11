@@ -5,6 +5,30 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "17b88c2d5a",
+    "date": "2026-12-10T17:03:10Z",
+    "subject": "Sweep log and archived copies for 2026-12-10 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-1130",
+        "kind": "Source",
+        "title": "NHRC",
+        "state": null,
+        "url": "https://nhrc.nic.in/media/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261209150943/https://nhrc.nic.in/media/press-release/nhrc-issues-fresh-guidelines-regarding-intimation-custodial-death"
+          }
+        ]
+      }
+    ],
+    "summary": "1 record edited"
+  },
+  {
     "commit": "df20a56187",
     "date": "2026-12-09T03:36:22Z",
     "subject": "Fix the link check, the Parliamentary library watch, case-number matching and contact details in sweep excerpts",
@@ -28419,85 +28443,5 @@ WGO.changes = [
       }
     ],
     "summary": "3 records edited"
-  },
-  {
-    "commit": "69aacabd53",
-    "date": "2026-09-02T07:20:41Z",
-    "subject": "Sweep log and archived copies for 2026-09-02 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0001",
-        "kind": "Source",
-        "title": "Bar & Bench",
-        "state": null,
-        "url": "https://www.barandbench.com/news/litigation/not-an-isolated-incident-file-your-response-preserve-cctv-footage-delhi-hc-to-police-on-excesses-against-jantar-mantar-protestors",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260902071352/https://www.barandbench.com/news/litigation/not-an-isolated-incident-file-your-response-preserve-cctv-footage-delhi-hc-to-police-on-excesses-against-jantar-mantar-protestors"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0015",
-        "kind": "Source",
-        "title": "Bar & Bench",
-        "state": null,
-        "url": "https://www.barandbench.com/news/litigation/nhrc-takes-suo-motu-cognisance-of-delhi-police-excesses-during-jantar-mantar-protests",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260902071506/https://www.barandbench.com/news/litigation/nhrc-takes-suo-motu-cognisance-of-delhi-police-excesses-during-jantar-mantar-protests"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0016",
-        "kind": "Source",
-        "title": "India Legal",
-        "state": null,
-        "url": "https://indialegallive.com/constitutional-law-news/courts-news/nhrc-takes-suo-motu-cognisance-of-alleged-police-excess-during-cjp-protest-seeks-report-from-delhi-police/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260902071547/https://indialegallive.com/constitutional-law-news/courts-news/nhrc-takes-suo-motu-cognisance-of-alleged-police-excess-during-cjp-protest-seeks-report-from-delhi-police/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0067",
-        "kind": "Source",
-        "title": "LegitQuest",
-        "state": null,
-        "url": "https://www.legitquest.com/act/the-bihar-police-amendment-act-2014/FBD1",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260902071904/https://www.legitquest.com/act/the-bihar-police-amendment-act-2014/FBD1"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0072",
-        "kind": "Source",
-        "title": "commoner-law.com",
-        "state": null,
-        "url": "https://commoner-law.com/india/police-encounters/encounter-killings-and-custodial-deaths",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260902071947/https://commoner-law.com/india/police-encounters/encounter-killings-and-custodial-deaths"
-          }
-        ]
-      }
-    ],
-    "summary": "5 records edited"
   }
 ];

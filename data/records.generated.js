@@ -736,8 +736,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.biharwatch.in/2026/08/thirteen-types-of-cases-of-state.html",
     "retrievedOn": "2026-12-09",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261210170236/https://www.biharwatch.in/2026/08/thirteen-types-of-cases-of-state.html",
+    "archivedOn": "2026-12-11",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3519,8 +3519,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://theprint.in/india/rrb-ntpc-iyc-files-complaint-with-nhrc-over-police-action-against-students/814612/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261208133203/https://theprint.in/india/rrb-ntpc-iyc-files-complaint-with-nhrc-over-police-action-against-students/814612/",
+    "archivedOn": "2026-12-11",
     "sha256": null,
     "originatesFrom": "Indian Youth Congress statement of 27 January 2022"
   },
@@ -3706,8 +3706,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://news.careers360.com/telangana-govt-issues-order-provide-job-brother-of-deceased-in-anti-agnipath-stir",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20251214180837/https://news.careers360.com/telangana-govt-issues-order-provide-job-brother-of-deceased-in-anti-agnipath-stir",
+    "archivedOn": "2026-12-11",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3717,8 +3717,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://kashmirreader.com/2024/06/21/ucg-net-cancelled-dozens-of-students-detained-for-protesting-outside-moe-pradhans-residence/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20240624000048/https://kashmirreader.com/2024/06/21/ucg-net-cancelled-dozens-of-students-detained-for-protesting-outside-moe-pradhans-residence/",
+    "archivedOn": "2026-12-11",
     "sha256": null,
     "originatesFrom": "PTI"
   },
