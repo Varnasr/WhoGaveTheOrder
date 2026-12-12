@@ -3,10 +3,19 @@
   <title>WhoGaveTheOrder.in: changes to the record</title>
   <subtitle>Every record that has been added, moved between states, or edited.</subtitle>
   <id>tag:whogavetheorder.in,2026:feed</id>
-  <updated>2026-12-10T17:03:10Z</updated>
+  <updated>2026-12-11T18:30:17Z</updated>
   <link href="https://www.whogavetheorder.in/"/>
   <link rel="self" href="https://www.whogavetheorder.in/feed.xml"/>
   <rights>Reuse with attribution</rights>
+  <entry>
+    <title>4 records edited</title>
+    <id>tag:whogavetheorder.in,2026:change/b37d1390a3</id>
+    <updated>2026-12-11T18:30:17Z</updated>
+    <link href="https://www.whogavetheorder.in/changes.html#b37d1390a3"/>
+    <content type="html">
+      &lt;ul&gt;&lt;li&gt;Edited Source SRC-1131: BiharWatch&lt;/li&gt;&lt;li&gt;Edited Source SRC-0346: ThePrint (PTI), 27 January 2022&lt;/li&gt;&lt;li&gt;Edited Source SRC-0363: Careers360 (news wire copy), 25 June 2022&lt;/li&gt;&lt;li&gt;Edited Source SRC-0364: Kashmir Reader, 21 June 2024 (credited to Agencies, body text attributed to PTI)&lt;/li&gt;&lt;/ul&gt;
+    </content>
+  </entry>
   <entry>
     <title>1 record edited</title>
     <id>tag:whogavetheorder.in,2026:change/17b88c2d5a</id>
@@ -446,15 +455,6 @@
     <link href="https://www.whogavetheorder.in/changes.html#858b964048"/>
     <content type="html">
       &lt;ul&gt;&lt;li&gt;Edited Source SRC-0158: Indian Kanoon, reproducing Supreme Court record of proceedings, 11 September 2017&lt;/li&gt;&lt;li&gt;Edited Source SRC-0159: Round Table India (Amar Khade, 23 March 2016)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0167: The News Minute (19 July 2016)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0180: Outlook&lt;/li&gt;&lt;/ul&gt;
-    </content>
-  </entry>
-  <entry>
-    <title>3 records edited</title>
-    <id>tag:whogavetheorder.in,2026:change/09c7f019ec</id>
-    <updated>2026-10-23T07:50:23Z</updated>
-    <link href="https://www.whogavetheorder.in/changes.html#09c7f019ec"/>
-    <content type="html">
-      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0173: Outlook&lt;/li&gt;&lt;li&gt;Edited Source SRC-0175: Morung Express (IANS)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0176: Newslaundry&lt;/li&gt;&lt;/ul&gt;
     </content>
   </entry>
 </feed>

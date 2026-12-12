@@ -28457,57 +28457,5 @@ WGO.changes = [
       }
     ],
     "summary": "7 records edited"
-  },
-  {
-    "commit": "0cd00ccfb2",
-    "date": "2026-09-04T07:23:59Z",
-    "subject": "Sweep log and archived copies for 2026-09-04 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0059",
-        "kind": "Source",
-        "title": "onlinelawconnect",
-        "state": null,
-        "url": "https://onlinelawconnect.com/actsandrules/criminal/bnss/SummaryChapter11.php",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260903072504/https://onlinelawconnect.com/actsandrules/criminal/bnss/SummaryChapter11.php"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0073",
-        "kind": "Source",
-        "title": "Bellingcat",
-        "state": null,
-        "url": "https://www.bellingcat.com/news/americas/2020/10/29/a-new-platform-maps-us-police-violence-against-protesters/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260809185716/https://www.bellingcat.com/news/americas/2020/10/29/a-new-platform-maps-us-police-violence-against-protesters/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0074",
-        "kind": "Source",
-        "title": "GIJN",
-        "state": null,
-        "url": "https://gijn.org/stories/how-bellingcat-and-forensic-architecture-teamed-up-with-colombias-cerosetenta-to-map-police-violence/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260531012041/https://gijn.org/stories/how-bellingcat-and-forensic-architecture-teamed-up-with-colombias-cerosetenta-to-map-police-violence/"
-          }
-        ]
-      }
-    ],
-    "summary": "3 records edited"
   }
 ];
