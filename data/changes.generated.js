@@ -5,6 +5,72 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "b37d1390a3",
+    "date": "2026-12-11T18:30:17Z",
+    "subject": "Sweep log and archived copies for 2026-12-11 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-1131",
+        "kind": "Source",
+        "title": "BiharWatch",
+        "state": null,
+        "url": "https://www.biharwatch.in/2026/08/thirteen-types-of-cases-of-state.html",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261210170236/https://www.biharwatch.in/2026/08/thirteen-types-of-cases-of-state.html"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0346",
+        "kind": "Source",
+        "title": "ThePrint (PTI), 27 January 2022",
+        "state": null,
+        "url": "https://theprint.in/india/rrb-ntpc-iyc-files-complaint-with-nhrc-over-police-action-against-students/814612/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261208133203/https://theprint.in/india/rrb-ntpc-iyc-files-complaint-with-nhrc-over-police-action-against-students/814612/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0363",
+        "kind": "Source",
+        "title": "Careers360 (news wire copy), 25 June 2022",
+        "state": null,
+        "url": "https://news.careers360.com/telangana-govt-issues-order-provide-job-brother-of-deceased-in-anti-agnipath-stir",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20251214180837/https://news.careers360.com/telangana-govt-issues-order-provide-job-brother-of-deceased-in-anti-agnipath-stir"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0364",
+        "kind": "Source",
+        "title": "Kashmir Reader, 21 June 2024 (credited to Agencies, body text attributed to PTI)",
+        "state": null,
+        "url": "https://kashmirreader.com/2024/06/21/ucg-net-cancelled-dozens-of-students-detained-for-protesting-outside-moe-pradhans-residence/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20240624000048/https://kashmirreader.com/2024/06/21/ucg-net-cancelled-dozens-of-students-detained-for-protesting-outside-moe-pradhans-residence/"
+          }
+        ]
+      }
+    ],
+    "summary": "4 records edited"
+  },
+  {
     "commit": "17b88c2d5a",
     "date": "2026-12-10T17:03:10Z",
     "subject": "Sweep log and archived copies for 2026-12-10 [skip ci]",

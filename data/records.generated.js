@@ -3739,8 +3739,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://maktoobmedia.com/india/delhi-students-manhandled-detained-for-protesting-ugc-net-cancellation/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20250724113817/https://maktoobmedia.com/india/delhi-students-manhandled-detained-for-protesting-ugc-net-cancellation/",
+    "archivedOn": "2026-12-12",
     "sha256": null,
     "originatesFrom": "Police officer speaking to PTI, as quoted"
   },
@@ -3750,8 +3750,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://businesstoday.in/education/story/nsui-members-detained-during-protest-against-ugc-net-cancellation-434044-2024-06-20",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260209023036/https://www.businesstoday.in/education/story/nsui-members-detained-during-protest-against-ugc-net-cancellation-434044-2024-06-20",
+    "archivedOn": "2026-12-12",
     "sha256": null,
     "originatesFrom": "PTI"
   },
