@@ -28335,57 +28335,5 @@ WGO.changes = [
       }
     ],
     "summary": "3 records edited"
-  },
-  {
-    "commit": "8548cee8e6",
-    "date": "2026-09-06T07:18:21Z",
-    "subject": "Sweep log and archived copies for 2026-09-06 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0019",
-        "kind": "Source",
-        "title": "High Court of Delhi",
-        "state": null,
-        "url": "https://delhihighcourt.nic.in/files/2026-07/cause-list/combined_cause_list_22.07.2026.pdf",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260905070335/https://delhihighcourt.nic.in/files/2026-07/cause-list/combined_cause_list_22.07.2026.pdf"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0026",
-        "kind": "Source",
-        "title": "Supreme Court Observer",
-        "state": null,
-        "url": "https://www.scobserver.in/journal/sc-says-jantar-mantar-protest-firs-cannot-define-students-futures/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260819034504/https://www.scobserver.in/journal/sc-says-jantar-mantar-protest-firs-cannot-define-students-futures/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0027",
-        "kind": "Source",
-        "title": "LiveLaw",
-        "state": null,
-        "url": "https://www.livelaw.in/top-stories/supreme-court-forms-5-member-committee-led-by-ex-sc-judge-subhash-reddy-to-probe-student-protest-violence-546666",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260830214718/https://www.livelaw.in/top-stories/supreme-court-forms-5-member-committee-led-by-ex-sc-judge-subhash-reddy-to-probe-student-protest-violence-546666"
-          }
-        ]
-      }
-    ],
-    "summary": "3 records edited"
   }
 ];
