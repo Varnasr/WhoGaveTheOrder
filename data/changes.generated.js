@@ -5,6 +5,44 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "68137fb6fe",
+    "date": "2026-12-12T17:09:16Z",
+    "subject": "Sweep log and archived copies for 2026-12-12 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0366",
+        "kind": "Source",
+        "title": "Maktoob Media, 21 June 2024",
+        "state": null,
+        "url": "https://maktoobmedia.com/india/delhi-students-manhandled-detained-for-protesting-ugc-net-cancellation/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20250724113817/https://maktoobmedia.com/india/delhi-students-manhandled-detained-for-protesting-ugc-net-cancellation/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0367",
+        "kind": "Source",
+        "title": "Business Today, 20 June 2024, with inputs from PTI",
+        "state": null,
+        "url": "https://businesstoday.in/education/story/nsui-members-detained-during-protest-against-ugc-net-cancellation-434044-2024-06-20",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260209023036/https://www.businesstoday.in/education/story/nsui-members-detained-during-protest-against-ugc-net-cancellation-434044-2024-06-20"
+          }
+        ]
+      }
+    ],
+    "summary": "2 records edited"
+  },
+  {
     "commit": "b37d1390a3",
     "date": "2026-12-11T18:30:17Z",
     "subject": "Sweep log and archived copies for 2026-12-11 [skip ci]",
@@ -28349,113 +28387,5 @@ WGO.changes = [
       }
     ],
     "summary": "3 records edited"
-  },
-  {
-    "commit": "d1a5027846",
-    "date": "2026-09-05T07:04:17Z",
-    "subject": "Sweep log and archived copies for 2026-09-05 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0021",
-        "kind": "Source",
-        "title": "Oneindia",
-        "state": null,
-        "url": "https://www.oneindia.com/india/cjp-protests-2-873-with-criminal-records-identified-using-facial-recognition-system-delhi-police-t-8179549.html",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260821014829/https://www.oneindia.com/india/cjp-protests-2-873-with-criminal-records-identified-using-facial-recognition-system-delhi-police-t-8179549.html"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0022",
-        "kind": "Source",
-        "title": "NewsX",
-        "state": null,
-        "url": "https://www.newsx.com/india/ak-47-fired-at-siwan-student-protest-but-no-one-hit-by-rifle-what-bihar-govt-told-supreme-court-261593/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260830200539/https://www.newsx.com/india/ak-47-fired-at-siwan-student-protest-but-no-one-hit-by-rifle-what-bihar-govt-told-supreme-court-261593/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0023",
-        "kind": "Source",
-        "title": "Business Standard",
-        "state": null,
-        "url": "https://www.business-standard.com/india-news/history-sheeters-infiltrated-jul-20-protest-240-cops-injured-delhi-police-126081800545_1.html",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260823094654/https://www.business-standard.com/india-news/history-sheeters-infiltrated-jul-20-protest-240-cops-injured-delhi-police-126081800545_1.html"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0024",
-        "kind": "Source",
-        "title": "LawChakra",
-        "state": null,
-        "url": "https://lawchakra.in/supreme-court/delhi-police-supreme-court-affidavit-no-excessive-force-student-protesters/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260821170343/https://lawchakra.in/supreme-court/delhi-police-supreme-court-affidavit-no-excessive-force-student-protesters/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0075",
-        "kind": "Source",
-        "title": "The Polis Project",
-        "state": null,
-        "url": "https://thepolisproject.com/research/documenting-custodial-violence-reflections-and-further-research-5/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20250902211559/https://thepolisproject.com/research/documenting-custodial-violence-reflections-and-further-research-5/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0076",
-        "kind": "Source",
-        "title": "Wikipedia",
-        "state": null,
-        "url": "https://en.wikipedia.org/wiki/DOTO_Database",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20250115011529/https://en.wikipedia.org/wiki/DOTO_Database"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0077",
-        "kind": "Source",
-        "title": "Common Cause and CSDS",
-        "state": null,
-        "url": "https://www.commoncause.in/wotadmin/upload/SPIR_2025.pdf",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260818140637/https://www.commoncause.in/wotadmin/upload/SPIR_2025.pdf"
-          }
-        ]
-      }
-    ],
-    "summary": "7 records edited"
   }
 ];
