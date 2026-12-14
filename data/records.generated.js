@@ -3530,8 +3530,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.deccanherald.com/amp/story/india%2Fup-police-cane-students-protesting-against-railway-recruitment-test-3-cops-suspended-1074937.html",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261213161848/https://www.deccanherald.com/amp/story/india/up-police-cane-students-protesting-against-railway-recruitment-test-3-cops-suspended-1074937.html",
+    "archivedOn": "2026-12-14",
     "sha256": null,
     "originatesFrom": "Unnamed officials in Prayagraj"
   },

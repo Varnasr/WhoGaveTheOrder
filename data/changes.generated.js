@@ -28283,57 +28283,5 @@ WGO.changes = [
       }
     ],
     "summary": "5 records edited"
-  },
-  {
-    "commit": "cde3e43efa",
-    "date": "2026-09-07T07:35:08Z",
-    "subject": "Sweep log and archived copies for 2026-09-07 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0014",
-        "kind": "Source",
-        "title": "ANI",
-        "state": null,
-        "url": "https://aninews.in/news/national/general-news/suspended-cop-who-fired-ak-47-after-being-surrounded-by-protesters-bihar-govt-tells-sc20260818130412/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260907072725/https://aninews.in/news/national/general-news/suspended-cop-who-fired-ak-47-after-being-surrounded-by-protesters-bihar-govt-tells-sc20260818130412/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0033",
-        "kind": "Source",
-        "title": "The Tribune",
-        "state": null,
-        "url": "https://www.tribuneindia.com/news/delhi/cop-linked-to-pellet-gun-use-at-jantar-mantar-protest-shunted/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260820220535/https://www.tribuneindia.com/news/delhi/cop-linked-to-pellet-gun-use-at-jantar-mantar-protest-shunted/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0034",
-        "kind": "Source",
-        "title": "The Tribune",
-        "state": null,
-        "url": "https://www.tribuneindia.com/news/delhi/in-major-delhi-police-rejig-43-ips-danips-officers-transferred/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260821105320/https://www.tribuneindia.com/news/delhi/in-major-delhi-police-rejig-43-ips-danips-officers-transferred/"
-          }
-        ]
-      }
-    ],
-    "summary": "3 records edited"
   }
 ];
