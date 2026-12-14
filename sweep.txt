@@ -1,23 +1,37 @@
-Sweep 2026-12-13: 9 targets, 117 watch terms.
-  nothing-published  delhi-hc-causelist
+Sweep 2026-12-14: 9 targets, 117 watch terms.
+  matched            delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
-  no-match           nhrc-press
+  changed-no-match   nhrc-press
   ok                 eparlib  20 item(s), 0 matched
-  ok                 barandbench  1 item(s), 0 matched
-  ok                 news-delhi  100 item(s), 2 matched
-  ok                 news-cases  48 item(s), 0 matched
-  ok                 news-frt  100 item(s), 0 matched
+  ok                 barandbench  9 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 3 matched
+  ok                 news-cases  49 item(s), 0 matched
+  ok                 news-frt  100 item(s), 1 matched
   ok                 news-bihar  100 item(s), 0 matched
 
-2 thing(s) to look at:
+5 thing(s) to look at:
+
+· [CHANGED_MATCH] Delhi High Court cause list for today
+  https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_14.12.2026.pdf
+  matched: Jawaharlal Nehru University
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  LIVE UPDATES | Jantar Mantar protest against SIR, CEC Gyanesh Kumar: Delhi under siege - Maktoob
-  https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWUl1SEVHUm5HUC0zZ25zOFFQNkNPZUZkS0lMX0dsMnl1Z25YbEVkRDZCVXBodmRLNzBCeDZ3aERfVmkyS2ZzZ3FHSHVNUjhwNzVJbWdETk81cGh4ZjRHRllZWk5Fc01FQlR5X0lZcE16eUxmYkk4MDdKVWR5QXAyNjg4R1V3V2pZQVhySzhaMWxwVE1mVzQtQ1VscW5DVWVOdEN6TmdVTW51Ti01TEd3LS1LQkpQQjE4MmZ2MHlZdlJoZW8yd3BkZV9wa1VoVUdSbHhrRDhsczhHZnZo?oc=5
+  Out of site: On Jantar Mantar denotification, protests and democracy - The Hindu
+  https://news.google.com/rss/articles/CBMizwFBVV95cUxNWHk1UGhHcUlxc3h3VVJtQy1LOEI4eWNEY0Y1YlZCZkdJeTNLeW1mY2ZDeXh0c1MzbkVZRklEWlRpd1ZFc3pnQUI5VTBWZDhyR0NOQXlCRU9GMVpMWXZReWEtWW9rY2tqb1NKcDJfekNQWGhDMDA0OFQ4SWhOWk1PbVVKR25kQmxTYjJDVFNzY1FjYjBoTTJjbUtnbUpXRTVDNXh4QzlyNnRBc29fd2tuMUlMNWsybDY0N2RXaDNzSXJ5UkMtRE0zWTZjMFFSQUHSAc8BQVVfeXFMTVh5NVBoR3FJcXN4d1VSbUMtSzhCOHljRGNGNWJWQmZHSXkzS3ltZmNmQ3l4dHNTM25FWUZJRFpUaXdWRXN6Z0FCOVUwVmQ4ckdDTkF5QkVPRjFaTFl2UXlhLVlva2Nram9TSnAyX3pDUFhoQzAwNDhUOEloTlpNT21VSkduZEJsU2IyQ1RTc2NRY2IwaE0yY21LZ21KV0U1QzV4eEM5cjZ0QXNvX3drbjFJTDVrMmw2NDdkV2gzc0lyeVJDLURNM1k2YzBRUkFB?oc=5
   matched: Jantar Mantar
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Around Jantar Mantar in 15,967 steps - Newslaundry
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFA2czFXT1NWY1Naaml4aUJzYlcxU1JPOXYxOU9seTdIRXNkOXh1dWdnazhPRjJfMGRuaG5Qa25wdEtPNFFTemxUVjJ6MzNKaFdlWVFsLURoSHYzOVc3RllyQ09jMGprMld0SWdsb0dIYXlHMUpjMHRudFVnYkNZelXSAZQBQVVfeXFMUGhONjl0Nm4tLTYzVXpEUVc2Wm8zLXc4UURUeGxSU0tWSlJWbEtsQUZwMHVDYXh3U1MtMHRCd29ZT3VuMFJCY3lyV29hYkstUHVIOS14TjY2UEl1MUpuanF3SWN4MkgxeERBME56UExMZWVMQ3dqekViQ1dVWl9fWVRJbmxwaUhVY2pRYnFSUVdDV1gtbw?oc=5
+  Jantar Mantar protest: Delhi Police accused of urging Muslims at mosques not to participate; warnings extend to markets, residential areas - Maktoob
+  https://news.google.com/rss/articles/CBMijAJBVV95cUxPanp3RmtpVnZpRzVEaHNXaC1NYTFMUXgxMzh4M1huM0o0am9fQUFUWEJLelktZEZSZWZxYUw5MVJDVVZtYkEzVlpZQnE2NENWQkRiSVNiM1p6VVBScUxUdDZ6RTJNRWpleDlldG85aWlCOTlsTVJlU1dNRWJvT0dIVjlMTmgyNzJ5YjktZW01dlFIcnJoU0pGOEl1QmVXOXJMY0lKcVBZYWZNT21sQ0hPMVJNUnlYY0lFQ2xBN2VqLWxzZ1ZGQzNSQ3hlRkJTVDVNeDZwbkNuZFFLZEtfek9XSElQYVhqNzRWNjNITmVjVGlsNE1KdjZ4RlFZVWRKS3ZZZGhoVlgxLXoxTWk5?oc=5
   matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  No more protests at Jantar Mantar, government designates 3 other sites in Delhi - India Today
+  https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeWZLTWIxOXV1ZmY4eEVaMlNlWEtHZ2t2VWRiSW9jVF9fSkVpVWhEZ1lXZDZiSGZMcjdWakhtLW5TWUtFdjJDdEdseDdSX011NDMyVlZCMDZkUmlBWmlHYy1EWGhVczMxLXM2WU91QVZWRG1uQklVTHNUb2lSb1pmRFNadlpLWXE4bmt5MktRLVFqS05xc0pCMERMYUctMjNIdzl5VDU4bDBVWHUwYWppSmhILXItSXdUZklvQVM2cnhRdDYycGpyckQwSTJxNl8wSkgzc3U1LVdLNDVhem92a3liZzBvVW1zdUF1UWRHNUrSAfYBQVVfeXFMUGdyTGQ1WmxIYWpTa3RocTBvbV8wTUpGelFmc29KcmpvanRDckFMZnVBY1pSbndQNHUyTi1zNmdFT0xhWWlSRmZjYnBpMVNSQnFxQ2ZXOFdfUmNwamh3Yzk3S21sX0ZiYnl6WjRtbmlCeTlqaDYtWklleURQZURfNWNNUC02NXZUc2pNXzdGZnJSanFhM2lIYWxQWXgtYmFGN0xGWHVDc3hTRW1EMUNnclRkVWlhRnBNOUdYSVpld2xMcHBabnNrUGlRUDRUT1FubGJZdUVEcF82NEhXeldLTEpTOVk5RWtfbUFNVHNXamlhZUVrNVFn?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  Delhi Police deploys 3,000 personnel, AI-based facial recognition for IITF at Bharat Mandapam - ANI News
+  https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdWxYcnhKWWFFY0ZRaFQxQ1NodFpPWnpZRFJhSWlXOTBfY3FWdjZzbmpKaUt1UlVJenp5U0E3TGd1UkdsaUdMTktKZ2VGNk5PM3N5ZENPNlhIaExlQVFVV19RZGpGNkxnU0ZBbTJnVklCLXF4TVkwTEJ4bkU1VTh0ZXVjcGYzSkpqYXJqaHpTQmc5UDl0azhha2hqSEZ3c2VGel9udXpmM1Yxa1d3Z01POUZaY29fVjhPQXJVdHVnY1RFOXRXVWtMVTk1amljTmc3TE4xV1RrZU5uTndwQ1ZxQ29rZUl2VC0wTVM0NTRRX2dyVDQt0gH0AUFVX3lxTE91bFhyeEpZYUVjRlFoVDFDU2h0Wk9aellEUmFJaVc5MF9jcVZ2NnNuakppS3VSVUl6enlTQTdMZ3VSR2xpR0xOS0pnZUY2Tk8zc3lkQ082WEhoTGVBUVVXX1FkakY2TGdTRkFtMmdWSUItcXhNWTBMQnhuRTVVOHRldWNwZjNKSmphcmpoelNCZzlQOXRrOGFraGpIRndzZUZ6X251emYzVjFrV3dnTU85Rlpjb19WOE9BclV0dWdjVEU5dFdVa0xVOTVqaWNOZzdMTjFXVGtlTm5Od3BDVnFDb2tlSXZULTBNUzQ1NFFfZ3JUNC0?oc=5
+  matched: facial recognition
 
