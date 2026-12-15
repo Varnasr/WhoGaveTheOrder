@@ -12944,7 +12944,9 @@
         "url": "https://archive.siasat.com/news/hyderabad-why-did-the-police-open-fire-at-agnipath-protestors-2351046/",
         "source_type": "secondary",
         "publication": "The Siasat Daily (archive copy), June 2022",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20261214174738/https://archive.siasat.com/news/hyderabad-why-did-the-police-open-fire-at-agnipath-protestors-2351046/",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://news.careers360.com/anti-agnipath-agitation-mob-goes-on-rampage-in-hyderabad-one-killed-in-police-firing",
@@ -13000,7 +13002,9 @@
         "url": "https://archive.siasat.com/news/hyderabad-why-did-the-police-open-fire-at-agnipath-protestors-2351046/",
         "source_type": "secondary",
         "publication": "The Siasat Daily (archive copy), June 2022",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20261214174738/https://archive.siasat.com/news/hyderabad-why-did-the-police-open-fire-at-agnipath-protestors-2351046/",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://www.deccanchronicle.com/nation/crime/170622/agnipath-protest-youth-vandalise-secunderabad-railway-station-premise.html",
@@ -13037,7 +13041,9 @@
         "url": "https://archive.siasat.com/news/hyderabad-why-did-the-police-open-fire-at-agnipath-protestors-2351046/",
         "source_type": "secondary",
         "publication": "The Siasat Daily (archive copy), June 2022",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20261214174738/https://archive.siasat.com/news/hyderabad-why-did-the-police-open-fire-at-agnipath-protestors-2351046/",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://www.thequint.com/news/breaking-news/agnipath-unrest-army-aspirant-who-lost-life-in-police-firing-was-a-farmers-son",
@@ -13075,7 +13081,9 @@
         "url": "https://www.sakshipost.com/news/telangana/agnipath-arson-what-exactly-happened-secunderabad-railway-station-156806",
         "source_type": "secondary",
         "publication": "Sakshi Post, 18 June 2022",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20261214174759/https://www.sakshipost.com/news/telangana/agnipath-arson-what-exactly-happened-secunderabad-railway-station-156806",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://www.tribuneindia.com/news/nation/agnipath-protests-army-aspirant-who-lost-life-to-police-bullet-came-from-a-family-of-farmers-404735",
@@ -13333,14 +13341,18 @@
         "source_type": "secondary",
         "publication": "The Tribune, 24 June 2024, PTI report",
         "retrieved_on": "2026-10-10",
-        "originates_from": "PTI"
+        "originates_from": "PTI",
+        "archive_url": "http://web.archive.org/web/20261212170837/https://www.tribuneindia.com/news/delhi/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-633684",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://www.etvbharat.com/en/!bharat/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-enn24062404015",
         "source_type": "secondary",
         "publication": "ETV Bharat, 24 June 2024, PTI report",
         "retrieved_on": "2026-10-10",
-        "originates_from": "PTI"
+        "originates_from": "PTI",
+        "archive_url": "http://web.archive.org/web/20240624122620/https://www.etvbharat.com/en/!bharat/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-enn24062404015",
+        "archived_on": "2026-12-15"
       }
     ],
     "notes": "Both pages are the same PTI report, so this is one source family. Neither alleges excessive force, so this is recorded as detentions with no force alleged. The officer is unnamed and no rank is given. No exact count is given.",
@@ -13358,13 +13370,17 @@
         "url": "https://news.careers360.com/neet-ug-irregularities-jnu-students-detained-for-protesting-at-jantar-mantar",
         "source_type": "secondary",
         "publication": "Careers360, 26 June 2024, agency not named on the page",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20260609114026/https://news.careers360.com/neet-ug-irregularities-jnu-students-detained-for-protesting-at-jantar-mantar",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://www.republicworld.com/india/delhi-cops-lathi-charge-youth-congress-members-protesting-against-neet-paper-leak-jantar-mantar",
         "source_type": "secondary",
         "publication": "Republic World, 27 June 2024, Digital Desk; JNU section carries 'with PTI inputs'",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20241204052806/https://www.republicworld.com/india/delhi-cops-lathi-charge-youth-congress-members-protesting-against-neet-paper-leak-jantar-mantar",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://l-www.dinamalar.com/news/kalvimalar-news-en/-neet-ug-row-indefinite-sit-in-by-students-enter-3rd-day-agitation-against-nta-continues/51128",
@@ -13395,7 +13411,9 @@
         "url": "https://www.republicworld.com/india/delhi-cops-lathi-charge-youth-congress-members-protesting-against-neet-paper-leak-jantar-mantar",
         "source_type": "secondary",
         "publication": "Republic World, 27 June 2024, Digital Desk; JNU section carries 'with PTI inputs'",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20241204052806/https://www.republicworld.com/india/delhi-cops-lathi-charge-youth-congress-members-protesting-against-neet-paper-leak-jantar-mantar",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://en.themooknayak.com/education/detentions-and-lathicharge-in-ongoing-protests-youth-congress-storms-nta-office",
@@ -13432,7 +13450,9 @@
         "url": "https://www.republicworld.com/india/delhi-cops-lathi-charge-youth-congress-members-protesting-against-neet-paper-leak-jantar-mantar",
         "source_type": "secondary",
         "publication": "Republic World, 27 June 2024, Digital Desk; JNU section carries 'with PTI inputs'",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20241204052806/https://www.republicworld.com/india/delhi-cops-lathi-charge-youth-congress-members-protesting-against-neet-paper-leak-jantar-mantar",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://en.themooknayak.com/education/detentions-and-lathicharge-in-ongoing-protests-youth-congress-storms-nta-office",
@@ -13643,14 +13663,18 @@
         "source_type": "secondary",
         "publication": "The Tribune, 24 June 2024, PTI report",
         "retrieved_on": "2026-10-10",
-        "originates_from": "PTI"
+        "originates_from": "PTI",
+        "archive_url": "http://web.archive.org/web/20261212170837/https://www.tribuneindia.com/news/delhi/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-633684",
+        "archived_on": "2026-12-15"
       },
       {
         "url": "https://www.etvbharat.com/en/!bharat/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-enn24062404015",
         "source_type": "secondary",
         "publication": "ETV Bharat, 24 June 2024, PTI report",
         "retrieved_on": "2026-10-10",
-        "originates_from": "PTI"
+        "originates_from": "PTI",
+        "archive_url": "http://web.archive.org/web/20240624122620/https://www.etvbharat.com/en/!bharat/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-enn24062404015",
+        "archived_on": "2026-12-15"
       }
     ],
     "notes": "Only 'police' and an unnamed officer appear. The permission decision itself (who refused, in what document) was not found.",
@@ -13668,7 +13692,9 @@
         "url": "https://news.careers360.com/neet-ug-irregularities-jnu-students-detained-for-protesting-at-jantar-mantar",
         "source_type": "secondary",
         "publication": "Careers360, 26 June 2024, agency not named on the page",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20260609114026/https://news.careers360.com/neet-ug-irregularities-jnu-students-detained-for-protesting-at-jantar-mantar",
+        "archived_on": "2026-12-15"
       }
     ],
     "notes": "The court order was not located and no court is named in the page. No individual is named.",

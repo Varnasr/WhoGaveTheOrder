@@ -5,6 +5,30 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "375f72a280",
+    "date": "2026-12-14T17:48:49Z",
+    "subject": "Sweep log and archived copies for 2026-12-14 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0347",
+        "kind": "Source",
+        "title": "Deccan Herald (DHNS), 26 January 2022",
+        "state": null,
+        "url": "https://www.deccanherald.com/amp/story/india%2Fup-police-cane-students-protesting-against-railway-recruitment-test-3-cops-suspended-1074937.html",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261213161848/https://www.deccanherald.com/amp/story/india/up-police-cane-students-protesting-against-railway-recruitment-test-3-cops-suspended-1074937.html"
+          }
+        ]
+      }
+    ],
+    "summary": "1 record edited"
+  },
+  {
     "commit": "68137fb6fe",
     "date": "2026-12-12T17:09:16Z",
     "subject": "Sweep log and archived copies for 2026-12-12 [skip ci]",
@@ -28118,86 +28142,6 @@ WGO.changes = [
             "field": "archiveUrl",
             "from": null,
             "to": "http://web.archive.org/web/20260904223111/https://www.altnews.in/at-least-10-persons-suffered-pellet-injuries-on-sansad-chalo-march-20th-july-rti"
-          }
-        ]
-      }
-    ],
-    "summary": "5 records edited"
-  },
-  {
-    "commit": "5a19db5201",
-    "date": "2026-09-09T07:36:08Z",
-    "subject": "Sweep log and archived copies for 2026-09-09 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0028",
-        "kind": "Source",
-        "title": "Bar & Bench",
-        "state": null,
-        "url": "https://www.barandbench.com/news/supreme-court-forms-panel-headed-by-former-judge-to-probe-police-excesses-against-cjp-protestors",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260909073225/https://www.barandbench.com/news/supreme-court-forms-panel-headed-by-former-judge-to-probe-police-excesses-against-cjp-protestors"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0029",
-        "kind": "Source",
-        "title": "Bar & Bench",
-        "state": null,
-        "url": "https://www.barandbench.com/news/litigation/cpim-mp-moves-supreme-court-against-use-of-facial-recognition-tech-by-police-at-jantar-mantar-protest-site",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260909073306/https://www.barandbench.com/news/litigation/cpim-mp-moves-supreme-court-against-use-of-facial-recognition-tech-by-police-at-jantar-mantar-protest-site"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0038",
-        "kind": "Source",
-        "title": "The Week",
-        "state": null,
-        "url": "https://www.theweek.in/news/india/2026/07/30/supreme-court-pellet-gun-use-protest-delhi-police-sop-pellet-guns-neet-ug-strike.html",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260731044038/https://www.theweek.in/news/india/2026/07/30/supreme-court-pellet-gun-use-protest-delhi-police-sop-pellet-guns-neet-ug-strike.html"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0041",
-        "kind": "Source",
-        "title": "BOOM",
-        "state": null,
-        "url": "https://www.boomlive.in/news/cjp-protest-delhi-police-deny-pellet-gun-use-victim-account-31912",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260831145508/https://www.boomlive.in/news/cjp-protest-delhi-police-deny-pellet-gun-use-victim-account-31912"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0042",
-        "kind": "Source",
-        "title": "India TV News",
-        "state": null,
-        "url": "https://www.indiatvnews.com/news/india/delhi-police-to-register-fir-on-pellet-gun-complaint-as-rahul-gandhi-stages-dharna-outside-police-station-2026-08-21-1052071",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260823234420/https://www.indiatvnews.com/news/india/delhi-police-to-register-fir-on-pellet-gun-complaint-as-rahul-gandhi-stages-dharna-outside-police-station-2026-08-21-1052071"
           }
         ]
       }
