@@ -3,10 +3,19 @@
   <title>WhoGaveTheOrder.in: changes to the record</title>
   <subtitle>Every record that has been added, moved between states, or edited.</subtitle>
   <id>tag:whogavetheorder.in,2026:feed</id>
-  <updated>2026-12-12T17:09:16Z</updated>
+  <updated>2026-12-14T17:48:49Z</updated>
   <link href="https://www.whogavetheorder.in/"/>
   <link rel="self" href="https://www.whogavetheorder.in/feed.xml"/>
   <rights>Reuse with attribution</rights>
+  <entry>
+    <title>1 record edited</title>
+    <id>tag:whogavetheorder.in,2026:change/375f72a280</id>
+    <updated>2026-12-14T17:48:49Z</updated>
+    <link href="https://www.whogavetheorder.in/changes.html#375f72a280"/>
+    <content type="html">
+      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0347: Deccan Herald (DHNS), 26 January 2022&lt;/li&gt;&lt;/ul&gt;
+    </content>
+  </entry>
   <entry>
     <title>2 records edited</title>
     <id>tag:whogavetheorder.in,2026:change/68137fb6fe</id>
@@ -446,15 +455,6 @@
     <link href="https://www.whogavetheorder.in/changes.html#917ccabc6f"/>
     <content type="html">
       &lt;ul&gt;&lt;li&gt;Edited Source SRC-0168: The Quint (25 March 2016)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0181: Aaj Tak&lt;/li&gt;&lt;li&gt;Edited Source SRC-0184: Eastern Mirror (PTI)&lt;/li&gt;&lt;/ul&gt;
-    </content>
-  </entry>
-  <entry>
-    <title>5 records added</title>
-    <id>tag:whogavetheorder.in,2026:change/0858a0e6c2</id>
-    <updated>2026-10-25T05:29:38Z</updated>
-    <link href="https://www.whogavetheorder.in/changes.html#0858a0e6c2"/>
-    <content type="html">
-      &lt;ul&gt;&lt;li&gt;Added Evidence PROC-SC-025: The High Powered Enquiry Committee will hold a sitting at its office at Shiksha Sadan, 17 Rouse Avenue Institutional Area, New Delhi, on Thursday 29 October 202&lt;/li&gt;&lt;li&gt;Added Source SRC-1127: Rediff (PTI), updated 24 Oct 2026 15:10 IST&lt;/li&gt;&lt;li&gt;Added Source SRC-1128: The Tribune (Tribune News Service), updated 25 Oct 2026 00:09 IST&lt;/li&gt;&lt;li&gt;Added Source SRC-1129: India Today, 24 Oct 2026 13:10 IST&lt;/li&gt;&lt;li&gt;Added Question OQ-067: Does the High Powered Enquiry Committee&apos;s own notice give the date, the hours and the venue of its sitting on 29 October 2026, and does it say whether the sitting continues on 30 October?&lt;/li&gt;&lt;/ul&gt;
     </content>
   </entry>
 </feed>
