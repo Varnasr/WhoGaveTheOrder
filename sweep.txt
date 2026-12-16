@@ -1,33 +1,42 @@
-Sweep 2026-12-15: 9 targets, 117 watch terms.
-  nothing-published  delhi-hc-causelist
+Sweep 2026-12-16: 9 targets, 117 watch terms.
+  matched            delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
   changed-no-match   nhrc-press
   ok                 eparlib  20 item(s), 0 matched
-  ok                 barandbench  1 item(s), 0 matched
+  ok                 barandbench  31 item(s), 0 matched
   ok                 news-delhi  100 item(s), 4 matched
-  ok                 news-cases  48 item(s), 0 matched
-  ok                 news-frt  100 item(s), 0 matched
+  ok                 news-cases  49 item(s), 0 matched
+  ok                 news-frt  100 item(s), 1 matched
   ok                 news-bihar  100 item(s), 0 matched
 
-4 thing(s) to look at:
+6 thing(s) to look at:
+
+· [CHANGED_MATCH] Delhi High Court cause list for today
+  https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_16.12.2026.pdf
+  matched: Jamia Millia Islamia, Jawaharlal Nehru University
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  ‘Why is Narendra Modi scared of Jantar Mantar?’ CJP remains defiant as Delhi Police name alternative protest venues - Telegraph India
-  https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdmlnX2piTWF4a0NMc05MNmJXb2EwaGYzaGpnbmlkRk1zN2xVekZRV3RjaEJiYlR1V0ZRZm1rSE1DaUI0WERscl9rYWUxLWtOTkRLbUxKbkpmS2VuNXF0MFR6dlczcUh6U054cldfYk5sc0MwWU1hUldybnVacldtZS1sTGVLaEY5TGtFODhSY0szYWU1by1kcEcxNjhKbXdRUXU1a2d5QVhISE8yRDRnRjVwNTVHSjhYRkVlVGJzMzBFaDRJbmVfN2c5M0NmN1F5QjFvVXEtT0xOWXUwSWR1LVA2SEY5UzBpU1g5RkRjRGtaTWPSAfgBQVVfeXFMTUVOWHFrMlZBTUVXMjgxaE1kc1k5LUI4RWRMcmNISDAtWURvN1hPTnN1Mmt1LVpwdHBCRnN6QTNLMnZ0SHl6TEEwcWFOZjN1b1NiTzRGYzFrLWRraExwbDNLS1VwdjZwbGQzZ0V3a3dKWmxDQlNqanBPN0VOQWVvVEF1NjN0OUVwMVZKNC1odVRzVFdfTS1iUFpsdWIyWWNQRVRQRS0wUmpjakd5aS1CX1hQQ0ZtYUdRUFY4NlFKam5wbGxqdTBCRkx4OHloZ1EzUEplVmVfUE5hcFVjN0M1U1VLSjlPRkZzR0t2T21SU180Ukl4eGRJUlo?oc=5
+  CJP's Saurav Das, Ashutosh Ranka Move Delhi Court Seeking Return Of Seized Phones In Jantar Mantar Case;... - Live Law
+  https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOHZyMTNmdFBOMG4ycks0MFdFUFpTQUJRWXlVb3RfUmNtNjFGZXJYNEZoWEo5QXVEbVMyMVRDLVhOTi1odW5zYy1Nek1pQzZOWXcwX3R5dzZwTFhYNTNCeFpDVFpfYWsyZkdRYy11d2t0aEJMV0JMMkNiVGV1NDJibXp6N05BVzFVaGtVcS1DcmZwYnpFUW1QLVYyeEx4cmp1bzhJbk9hVGUzQ2I3eC1DNUxzc1hwbmwxUWR2WG5fMmZncGlyVTEtNzlSellTOTZvb29jMndxZ1lQYWRDRGZZcGRqWjJMYU1lWkFLUmNKdFd3aG_SAfgBQVVfeXFMTzZkWTBRenBiTzRLZjZLcEdVX1R2U1V1enRDYW1SOFR5ZkVodm41Z3g5NDNjY3VCQ2tHUkZHbTdwR2Ntc05kcUJ3aGNBdHUxS2xJdWtXaE51bFZxLWFEN052STZSeDVFUGVYdjFjczNvYUtxY2RQQkt6cDdRTC16U0xLQ3p3cGEzTXZqZVp2OS12X1dFUXc0QV90QTVENUtvYjN2bWdLUGZLQzhaZXhybFZDOHAyb1pxWllTR21GdTNZZm5JZ3pFbW5ielpUQWpDM0RZTThMTXNocTVpaEhxNFNlZnBaMUM2ZTlsa3hkMG0wRXB2bm91RTc?oc=5
   matched: Jantar Mantar
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Over 2,500 detained as anti-CEC protesters seek to march to Jantar Mantar - The Hindu
-  https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcEVEU3VUV2taSjFEX3h1aV9adFRfZUpEVnYwTk9HSWFFUC1CV21xbHdvZHFPSHBobXNrWG1TdUlFMFpYanh6VHRwM2hGbjYweW1xYlBNUm9VMzJPa3pxcHNaZ3BVTXp1Nm1Zci1BaDNKa3k0SmdzMklNNU9uN01VVUxsa2FnalpCNDRxTklvRU9GREJCVGlKcTNjd0Q4MWFGV2dIYm4yQTBIZ3d4ZkIxUi1CcFZISVRReHZqNWxVaXFNRm1aTFJmdEUxOWwwazgw0gHXAUFVX3lxTE5Ta1I2bUQzbDZTdmdWQTVMdUMxVW9vMlZtR3VwTFBYWnFxbFJuU3RqcGs1Q0YwQ3VMcEgtdXZrdTNoYkJhd1lvUWdKS19zRDAtQ21wcV9Qd29DeFUwamMyOVNwbTl0c1RIZUtjbXlXVHBYbUktZWh2dVE1SXVwa21namJuWHFhekFuS09rRmJUeHpWMkFXRG5hTEVXSTNJclVxVEJHRk9IbDlka2d6Nml2TXRqU0FqbUN1Q1UyemFDQ1hrSDFaY2RjTjM5UGo4aVB4elpoYjZZ?oc=5
+  Home Ministry Denotifies Jantar Mantar as Designated Protest Site - TheWire.in
+  https://news.google.com/rss/articles/CBMinAFBVV95cUxQTWdCMjlydFRrUUUzY3lXdGdBWG5CUndOaF82cHZMZFdKNnRwUVF2bkw5TWZVU1lnRGY3RlFhZ3pQNG1QRE5CVU44dzY4dFgwQk9JRXVVaThRMjBsdFNKYjFwMkJhTzA5cTJwQW0ySmdfa1ZRZnNqc2QtRGFHMzJodGRkaXBNRi0xQW1QVjRoM2R3WU9feFdrYzd0dTXSAa4BQVVfeXFMT0ZiVm1FYXV4QTJuZldkbFBUYU5ZakxFeld5QmRXU2hMcVhLd0V6SnMycldkV0lWWTgwdlVuZERZZ3d5Rmw3bFFXcUV4X3NRRmRVMGxCTHljVzVWV0d5S2NHTmtsYnpMMGhjSThvM1dDd1k0LS1sLTEwOVFsUmtwbzc1QWttYXhoRG1UZmc4QU9TQVl0dFhRUnBmaXV2RGw5ZmRSaERCU3dMdnN4bmd3?oc=5
   matched: Jantar Mantar
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  IYC Drops Plea For Jantar Mantar Protest, Delhi HC Issues Notice On Challenge To Alleged ‘Arbitrary’... - LawBeat
-  https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR3pteW9zMGp6RGF2b2xpQ251TUZnWC0tcEFpVWZmSTdTdUdyVmtXdlRuYmlMUEN2WXBEbVhDMGJFcDdDOGVxMUJUcWt0ZXFvaXpsSDhRU3ZTTHN3SFJRaS0wZ2ZJajNOQkRlR1lid09KNUhwS2ltUGpYLUZEQ1RsNEgzTUpzQ2pEaXQ4NHFoVGxZektqdnZDa1dibDViUFNRZ0hwbkh5UExJNlFTcTAxR2M2SV80ZW51ZXV3YVltMXpBLVdRODBGbXhOTWpHSnBXSWF1WDZTUjdFZzlBYkFWejhodHVzS2hBS00w0gHwAUFVX3lxTE5yMmxnLUFiYlpIR05mWjFFUFJkTlphOE9BWkpiYV9xd2w3SkkxdUZjTk1ROHExTjhhQm9VLWV3a05yM0FDVlNrUFVybnVCLXVmVWs5V1I4ZU9adkhQcHFlRlJnWHFOLUNwODloQWVaVEcweUhLSjVJa0p3cDc2c0gxY2dqc3BtbHNDbV81VG5GTzhKYUl3S3BkeGRWOFNleXZ1Ti1CbVh5UVd4Wmk4U1Z3anAyTDFTbzI4by02MHhsTlpvV1RrMURwVlNQZG5neTEzeGdGRFdDU2JPdW5hdVNnQ0JVVTZfM1JxUnlkbWJYOA?oc=5
-  matched: Jantar Mantar
+  No permission for CJP protest in Jantar Mantar — Delhi Police cites ‘serious’ law and order concerns - Livemint
+  https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQXBmUWVlYUJLb3dWejFWUUx4ZGJUMVVrQ1o5bmZqYTJuci0wN3k2MHRsTmVhbEdmcTVDNTRoUU93czdKcDhpanpiUS1zV3h3QkFnRlZzRHlqbTBZMHVqcTlxNkZNcWZJQzRtbm1DUlpvNzRxOHFwWFowWTlmU0xkVVBua3NZRnVvd3RaRF94VVBWanYzM2ZhUGI5VFZ2TjdlU0JNcEFSeVM0VnkxNVNJVmpQUTltNGoxWjlZeG1sZ0lna1ZTUGI1ODlFN2pkNEVFSUcyLV9veFZmdWVnRGJnaEc2ZEFsU1XSAewBQVVfeXFMUG1jNEJxUGVaNG9zWl9SaXBuRlRwdW0xRjlnaGFoaWtqR2tMMktFLXNvbmFBTmo5RlZOUVBYVXJMbnJ6TlBSQzFBdkJKTlc3dXFhSEo3RUJ5ZzZ4VTFxT1RoNkoxRGFwa0I5MktzTUw3bENJbHhRZ0pycTdCa2pHcTc5SFFDT0JLUFgwcU84NDRBLU9FYWpDYzl1eG9jWkIwdDBxR1dXVTZFNmVHamI0TmZHR2EtaTdpTG1oREhYSEZmOUlJc0pEMkJOZmRIWlZHMXhkcGM4dThYYTQxN2w3VWtPN0x5UlhoR01KUC0?oc=5
+  matched: Jantar Mantar, CJP protest
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Jantar Mantar de-notified as protest site, Delhi Police designates three new venues - MillenniumPost
-  https://news.google.com/rss/articles/CBMixAFBVV95cUxPVFhKU1JwMkRwMllObloxc29uaFhSVlJjRUhLN3dWT3ZHU0plUm1PQXU3dUZXeEowQ2RUNnlqTVBHSHcydWNYd2d6LXRPSHhGX2F1aVY2T0trblZkc2pDRDBhVW1YZ19EQ0VSLXd5dEZHZVczRVA2eWlZbWRvY1N5YUxXV003TkdlZG5pOGJrWGJYOEZPelNnamNPaHRvZVVFeXFuSFROTVREZVJzTW8tdVI5cl9kVGppd21PSXFLYkZuLXQt0gHKAUFVX3lxTE5QYnRsTWRDNWJaNXViSDBuei01Sk1hVmYzX0FNR1Z1alpkSFhlMTJ2eEV1VGFkVmNhR2hJMXZFbWFRRjBZem8zVXdncWRSWklzSnNVVnY0SzlGR1NTQ0xXOFpPdnhYTEdHdlBPWXpZZVNnbE1PeHpyMmpXcmVHVmpuTVV0SXlOMVVaQjhoVGg4VU1DX3J2U1lYSVppa0dOWnpjYVllRGRxSTdFMmRXVkU0ZW5qNlRkWXNJWWoyZUk0Tk4tWTRjckxmQmc?oc=5
-  matched: Jantar Mantar
+  CJP Protest at Jantar Mantar: Why is Delhi under ‘shut down’? How police explained strict curbs amid criticism - Livemint
+  https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOUt4UHJKd19SRW0wMVpCMVhFUzVoQ3RjOFVRSXpYd3RJcklsc1FDcXdSMFh3UkFHdnBPZUNiZTdzWC1XQjZtT1pIWWd0a2Q1WWZrZUhKVDlMV0JqUms0UlhCdXRvYzVjZjFKVWxKLWduZTdwMm55QWVTdHlNRHc3SDN1WGdFdWF0YWpOUkd1N0pVSVByclo1TkRObHJLR3Y4UkduNi1vRlhheVppY3JKM3ZDSVlpZk1TQnQ3V0RhdUxIbmpfell4SXdUSmw3eFpqM0drU1lKT3MzM0YwUGpnY25weFVjR0RNUUxEZEJiU2FzUmt00gH6AUFVX3lxTE4yTWVmMllWMTBpUkZ4a2RYTzNIclVrcldyOGMxRkdlbGttTFdsM0J1V3JJMFE2cEE2V3RtR1JxUDBFMlhpVkJUTU9mU0dWZ2M3MG5RNFBMZGZUbklqUjZ4SmJGU1VVQWwyZjE5Yy1fdERFQW91dVpIc2hzRG1xTHpxRTRwZ012cVhTa2VPY3pfZjNoLTNRSE1kb3NQM01tRW9veWMyaElORnpEenFzUGlQcnNhdHBJdTM4dnBOWmZNcnhYTmVpM2lHM3BiSU13M0RJV25vSWVBZ0NFTHVtRDZxMHkxV2lCR1ZRTUw1TnU5U3c1U3RFeWtPcGc?oc=5
+  matched: Jantar Mantar, CJP protest
+
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  Delhi Police uses facial recognition system to identify 2,873 people at Jantar Mantar protest - Mathrubhumi English
+  https://news.google.com/rss/articles/CBMipwFBVV95cUxOclVSSW80S2VWZHdrejB6VUFBckktSUR3eGNZY19OOVBCdWVTVXJxRlN2TWREcE5ZNE1WYWU1WlNPOVozZGtpWFpyT1RFekRoTGZYTk9QY2IxNGRSb3V3WW1nUXl6aFhTVGE2VmFJTHJuTVNaVk9ZSXV4U0tZeWdhLVppRFcyNmNsWGtwUkk4QThDU25FcEpFSjVVQnBmSHVRYm9SY3ZKTdIBrAFBVV95cUxQWm5COFg4bGoxeFB3WUxLUjkzWmFhYmNTLTVyWjFOcjdfMVozSnZieEpQZm9vLWk3UGpabGpTTGlSYUdMMmZ4NExuci0taUtKd1JhLTN3UUlab3kyTU84V09mYzR6eG01N29VZkllUjRYcGpibnZNS3VCbWdkR1FnQTNteUY4SEx1bnJxc0x3Z1JZcE1xNS1oZ3Jna3QxaGVPX1Y1dHQ1NTM5bmot?oc=5
+  matched: Jantar Mantar, facial recognition
 
