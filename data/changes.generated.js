@@ -5,6 +5,100 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "a8d88813c3",
+    "date": "2026-12-15T21:58:20Z",
+    "subject": "Sweep log and archived copies for 2026-12-15 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0358",
+        "kind": "Source",
+        "title": "The Siasat Daily (archive copy), June 2022",
+        "state": null,
+        "url": "https://archive.siasat.com/news/hyderabad-why-did-the-police-open-fire-at-agnipath-protestors-2351046/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261214174738/https://archive.siasat.com/news/hyderabad-why-did-the-police-open-fire-at-agnipath-protestors-2351046/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0360",
+        "kind": "Source",
+        "title": "Sakshi Post, 18 June 2022",
+        "state": null,
+        "url": "https://www.sakshipost.com/news/telangana/agnipath-arson-what-exactly-happened-secunderabad-railway-station-156806",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261214174759/https://www.sakshipost.com/news/telangana/agnipath-arson-what-exactly-happened-secunderabad-railway-station-156806"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0368",
+        "kind": "Source",
+        "title": "The Tribune, 24 June 2024, PTI report",
+        "state": null,
+        "url": "https://www.tribuneindia.com/news/delhi/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-633684",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261212170837/https://www.tribuneindia.com/news/delhi/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-633684"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0369",
+        "kind": "Source",
+        "title": "ETV Bharat, 24 June 2024, PTI report",
+        "state": null,
+        "url": "https://www.etvbharat.com/en/!bharat/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-enn24062404015",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20240624122620/https://www.etvbharat.com/en/!bharat/neet-ug-row-over-2-dozen-students-detained-during-march-to-parliament-enn24062404015"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0370",
+        "kind": "Source",
+        "title": "Careers360, 26 June 2024, agency not named on the page",
+        "state": null,
+        "url": "https://news.careers360.com/neet-ug-irregularities-jnu-students-detained-for-protesting-at-jantar-mantar",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260609114026/https://news.careers360.com/neet-ug-irregularities-jnu-students-detained-for-protesting-at-jantar-mantar"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0371",
+        "kind": "Source",
+        "title": "Republic World, 27 June 2024, Digital Desk; JNU section carries 'with PTI inputs'",
+        "state": null,
+        "url": "https://www.republicworld.com/india/delhi-cops-lathi-charge-youth-congress-members-protesting-against-neet-paper-leak-jantar-mantar",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20241204052806/https://www.republicworld.com/india/delhi-cops-lathi-charge-youth-congress-members-protesting-against-neet-paper-leak-jantar-mantar"
+          }
+        ]
+      }
+    ],
+    "summary": "6 records edited"
+  },
+  {
     "commit": "375f72a280",
     "date": "2026-12-14T17:48:49Z",
     "subject": "Sweep log and archived copies for 2026-12-14 [skip ci]",
@@ -27973,99 +28067,5 @@ WGO.changes = [
       }
     ],
     "summary": "4 records edited"
-  },
-  {
-    "commit": "9c670cdb00",
-    "date": "2026-09-11T07:26:45Z",
-    "subject": "Sweep log and archived copies for 2026-09-11 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0031",
-        "kind": "Source",
-        "title": "LawBeat",
-        "state": null,
-        "url": "https://lawbeat.in/top-stories/supreme-court-agrees-to-hear-pil-challenging-delhi-polices-facial-recognition-surveillance-at-jantar-mantar-protest-1621910",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260910072838/https://lawbeat.in/top-stories/supreme-court-agrees-to-hear-pil-challenging-delhi-polices-facial-recognition-surveillance-at-jantar-mantar-protest-1621910"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0039",
-        "kind": "Source",
-        "title": "DNA",
-        "state": null,
-        "url": "https://www.dnaindia.com/india/report-supreme-court-says-pellet-guns-can-be-used-only-in-exceptional-situations-directs-govt-to-preserve-raf-ammunition-log-book-3217450",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260911072510/https://www.dnaindia.com/india/report-supreme-court-says-pellet-guns-can-be-used-only-in-exceptional-situations-directs-govt-to-preserve-raf-ammunition-log-book-3217450"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0046",
-        "kind": "Source",
-        "title": "Scroll.in",
-        "state": null,
-        "url": "https://scroll.in/latest/1094930/ten-persons-injured-by-pellets-during-youth-protest-march-to-parliament-shows-rti-response",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260830153427/https://scroll.in/latest/1094930/ten-persons-injured-by-pellets-during-youth-protest-march-to-parliament-shows-rti-response"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0048",
-        "kind": "Source",
-        "title": "The Tribune",
-        "state": null,
-        "url": "https://www.tribuneindia.com/news/india/10-faced-pellet-gun-injuries-during-cjp-stir-tmc-ex-mp-cites-rti/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260811010445/https://www.tribuneindia.com/news/india/10-faced-pellet-gun-injuries-during-cjp-stir-tmc-ex-mp-cites-rti/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0049",
-        "kind": "Source",
-        "title": "Alt News",
-        "state": null,
-        "url": "https://www.altnews.in/bihar-siwan-opened-fire-by-police-on-student-protesters-cjp-bihar-band",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260907212204/https://www.altnews.in/bihar-siwan-opened-fire-by-police-on-student-protesters-cjp-bihar-band/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0050",
-        "kind": "Source",
-        "title": "SabrangIndia",
-        "state": null,
-        "url": "https://sabrangindia.in/bihar-not-just-delhi-patna-siwan-too-saw-brute-police-violence-against-demonstrating-students-pucl/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260828181810/https://sabrangindia.in/bihar-not-just-delhi-patna-siwan-too-saw-brute-police-violence-against-demonstrating-students-pucl/"
-          }
-        ]
-      }
-    ],
-    "summary": "6 records edited"
   }
 ];

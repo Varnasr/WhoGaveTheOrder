@@ -3607,8 +3607,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://theprint.in/india/agnipath-protest-case-registered-after-violence-at-secunderabad-railway-station/1001548/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261215215620/https://theprint.in/india/agnipath-protest-case-registered-after-violence-at-secunderabad-railway-station/1001548/",
+    "archivedOn": "2026-12-16",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3816,8 +3816,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.tribuneindia.com/news/delhi/indian-youth-congress-protests-over-neet-exam-irregularities-634679",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20240629031501/https://www.tribuneindia.com/news/delhi/indian-youth-congress-protests-over-neet-exam-irregularities-634679",
+    "archivedOn": "2026-12-16",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3827,8 +3827,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://en.themooknayak.com/education/detentions-and-lathicharge-in-ongoing-protests-youth-congress-storms-nta-office",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260312231042/https://en.themooknayak.com/education/detentions-and-lathicharge-in-ongoing-protests-youth-congress-storms-nta-office",
+    "archivedOn": "2026-12-16",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3860,8 +3860,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://news.careers360.com/neet-ug-row-over-dozen-students-detained-while-attempting-march-towards-parliament",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20250623022655/https://news.careers360.com/neet-ug-row-over-dozen-students-detained-while-attempting-march-towards-parliament",
+    "archivedOn": "2026-12-16",
     "sha256": null,
     "originatesFrom": "PTI"
   },
