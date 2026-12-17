@@ -3871,8 +3871,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://scroll.in/latest/1077353/bihar-civil-service-aspirants-stage-protest-seeking-re-exam-lathi-charged-by-police",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260726224721/https://scroll.in/latest/1077353/bihar-civil-service-aspirants-stage-protest-seeking-re-exam-lathi-charged-by-police",
+    "archivedOn": "2026-12-17",
     "sha256": null,
     "originatesFrom": "PTI, for the District Magistrate's statement"
   },
@@ -3882,8 +3882,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20251019044231/https://www.etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
+    "archivedOn": "2026-12-17",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3893,8 +3893,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260710142238/https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/",
+    "archivedOn": "2026-12-17",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3904,8 +3904,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260517220652/https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/",
+    "archivedOn": "2026-12-17",
     "sha256": null,
     "originatesFrom": null
   },

@@ -5,6 +5,72 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "c509cce587",
+    "date": "2026-12-16T13:42:12Z",
+    "subject": "Sweep log and archived copies for 2026-12-16 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0354",
+        "kind": "Source",
+        "title": "ThePrint, 17 June 2022",
+        "state": null,
+        "url": "https://theprint.in/india/agnipath-protest-case-registered-after-violence-at-secunderabad-railway-station/1001548/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261215215620/https://theprint.in/india/agnipath-protest-case-registered-after-violence-at-secunderabad-railway-station/1001548/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0373",
+        "kind": "Source",
+        "title": "The Tribune, 27 June 2024 (updated 28 June), Tribune News Service",
+        "state": null,
+        "url": "https://www.tribuneindia.com/news/delhi/indian-youth-congress-protests-over-neet-exam-irregularities-634679",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20240629031501/https://www.tribuneindia.com/news/delhi/indian-youth-congress-protests-over-neet-exam-irregularities-634679"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0374",
+        "kind": "Source",
+        "title": "The Mooknayak, 28 June 2024, by Ayanabha Banerjee",
+        "state": null,
+        "url": "https://en.themooknayak.com/education/detentions-and-lathicharge-in-ongoing-protests-youth-congress-storms-nta-office",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260312231042/https://en.themooknayak.com/education/detentions-and-lathicharge-in-ongoing-protests-youth-congress-storms-nta-office"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0377",
+        "kind": "Source",
+        "title": "Careers360, 2 July 2024, PTI report",
+        "state": null,
+        "url": "https://news.careers360.com/neet-ug-row-over-dozen-students-detained-while-attempting-march-towards-parliament",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20250623022655/https://news.careers360.com/neet-ug-row-over-dozen-students-detained-while-attempting-march-towards-parliament"
+          }
+        ]
+      }
+    ],
+    "summary": "4 records edited"
+  },
+  {
     "commit": "a8d88813c3",
     "date": "2026-12-15T21:58:20Z",
     "subject": "Sweep log and archived copies for 2026-12-15 [skip ci]",
@@ -27977,29 +28043,5 @@ WGO.changes = [
       }
     ],
     "summary": "3 records edited"
-  },
-  {
-    "commit": "5521f03670",
-    "date": "2026-09-13T07:35:32Z",
-    "subject": "Sweep log and archived copies for 2026-09-13 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0047",
-        "kind": "Source",
-        "title": "The Wire",
-        "state": null,
-        "url": "https://m.thewire.in/article/rights/at-least-10-persons-suffered-pellet-injuries-on-july-20-in-delhi-shows-rti-response",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260912071805/https://m.thewire.in/article/rights/at-least-10-persons-suffered-pellet-injuries-on-july-20-in-delhi-shows-rti-response"
-          }
-        ]
-      }
-    ],
-    "summary": "1 record edited"
   }
 ];

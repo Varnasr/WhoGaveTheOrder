@@ -13797,25 +13797,33 @@
         "source_type": "secondary",
         "publication": "Scroll.in, 30 December 2024",
         "retrieved_on": "2026-10-10",
-        "originates_from": "PTI, for the District Magistrate's statement"
+        "originates_from": "PTI, for the District Magistrate's statement",
+        "archive_url": "http://web.archive.org/web/20260726224721/https://scroll.in/latest/1077353/bihar-civil-service-aspirants-stage-protest-seeking-re-exam-lathi-charged-by-police",
+        "archived_on": "2026-12-17"
       },
       {
         "url": "https://etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
         "source_type": "secondary",
         "publication": "ETV Bharat",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20251019044231/https://www.etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
+        "archived_on": "2026-12-17"
       },
       {
         "url": "https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/",
         "source_type": "secondary",
         "publication": "The Logical Indian, 30 December 2024",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20260710142238/https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/",
+        "archived_on": "2026-12-17"
       },
       {
         "url": "https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/",
         "source_type": "secondary",
         "publication": "Patna Press, 29 December 2024",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20260517220652/https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/",
+        "archived_on": "2026-12-17"
       }
     ],
     "notes": "Four outlets agree on the date, the place, the water cannon and the lathicharge. Scroll's account of the DM's statement comes from PTI; the others report on their own. No primary document (order, report, court record) was read. One source (Drishti IAS, summarising a complaint) dates the lathi charge to 28 December 2024; the four above and the other outlets read say Sunday, which is 29 December 2024. The pages were read as summaries and no copies were saved, so no sha256 is recorded.",
@@ -13833,13 +13841,17 @@
         "url": "https://etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
         "source_type": "secondary",
         "publication": "ETV Bharat",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20251019044231/https://www.etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
+        "archived_on": "2026-12-17"
       },
       {
         "url": "https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/",
         "source_type": "secondary",
         "publication": "The Logical Indian, 30 December 2024",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20260710142238/https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/",
+        "archived_on": "2026-12-17"
       }
     ],
     "notes": "Single outlet for the DM's words (ETV Bharat). The quote was checked against the raw page text on 10 October 2026. Protesters and opposition figures describe the force as excessive; those are their unproven allegations.",
@@ -13869,7 +13881,9 @@
         "source_type": "secondary",
         "publication": "Scroll.in, 30 December 2024",
         "retrieved_on": "2026-10-10",
-        "originates_from": "PTI, for the District Magistrate's statement"
+        "originates_from": "PTI, for the District Magistrate's statement",
+        "archive_url": "http://web.archive.org/web/20260726224721/https://scroll.in/latest/1077353/bihar-civil-service-aspirants-stage-protest-seeking-re-exam-lathi-charged-by-police",
+        "archived_on": "2026-12-17"
       },
       {
         "url": "https://news.careers360.com/bpsc-exam-stalemate-continues-students-reject-offer-for-talks-demand-audience-cm",
@@ -13882,7 +13896,9 @@
         "url": "https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/",
         "source_type": "secondary",
         "publication": "Patna Press, 29 December 2024",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20260517220652/https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/",
+        "archived_on": "2026-12-17"
       }
     ],
     "notes": "Scroll and Careers360 both attribute the DM's words to PTI, so they share one origin. The administration's account, that protesters went to JP Golambar without permission, blocked the road and argued with magistrates on duty, comes from the administration through Patna Press and is its allegation. Protest-side accounts say the march was peaceful.",
@@ -13911,19 +13927,25 @@
         "url": "https://etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
         "source_type": "secondary",
         "publication": "ETV Bharat",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20251019044231/https://www.etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
+        "archived_on": "2026-12-17"
       },
       {
         "url": "https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/",
         "source_type": "secondary",
         "publication": "Patna Press, 29 December 2024",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20260517220652/https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/",
+        "archived_on": "2026-12-17"
       },
       {
         "url": "https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/",
         "source_type": "secondary",
         "publication": "The Logical Indian, 30 December 2024",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20260710142238/https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/",
+        "archived_on": "2026-12-17"
       },
       {
         "url": "https://www.drishtiias.com/state-pcs-current-affairs/complaint-against-police-action-on-bpsc-students",
@@ -13948,7 +13970,9 @@
         "source_type": "secondary",
         "publication": "Scroll.in, 30 December 2024",
         "retrieved_on": "2026-10-10",
-        "originates_from": "PTI, for the District Magistrate's statement"
+        "originates_from": "PTI, for the District Magistrate's statement",
+        "archive_url": "http://web.archive.org/web/20260726224721/https://scroll.in/latest/1077353/bihar-civil-service-aspirants-stage-protest-seeking-re-exam-lathi-charged-by-police",
+        "archived_on": "2026-12-17"
       },
       {
         "url": "https://patnapress.com/prashant-kishor-among-key-figures-named-in-fir-following-bpsc-aspirants-protest-in-patna/",
@@ -13960,7 +13984,9 @@
         "url": "https://etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
         "source_type": "secondary",
         "publication": "ETV Bharat",
-        "retrieved_on": "2026-10-10"
+        "retrieved_on": "2026-10-10",
+        "archive_url": "http://web.archive.org/web/20251019044231/https://www.etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
+        "archived_on": "2026-12-17"
       }
     ],
     "notes": "Number of unidentified persons differs: 'nearly 600' (Scroll) and '600 to 700' (Patna Press and ETV Bharat). The DM is reported as the source for the FIR in ETV Bharat and Careers360 coverage. Sections of law, FIR number and date were not stated in any page read. The FIR targets the organisers and is an unproven allegation. Two Patna tutors were also arrested and later granted conditional bail, per Scroll and ETV Bharat.",
@@ -13997,7 +14023,9 @@
         "source_type": "secondary",
         "publication": "Scroll.in, 30 December 2024",
         "retrieved_on": "2026-10-10",
-        "originates_from": "PTI, for the District Magistrate's statement"
+        "originates_from": "PTI, for the District Magistrate's statement",
+        "archive_url": "http://web.archive.org/web/20260726224721/https://scroll.in/latest/1077353/bihar-civil-service-aspirants-stage-protest-seeking-re-exam-lathi-charged-by-police",
+        "archived_on": "2026-12-17"
       }
     ],
     "notes": "Single source, second-hand. Scroll gives no direct Governor quote. No answer from the DM or SP was found.",
