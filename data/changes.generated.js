@@ -27991,57 +27991,5 @@ WGO.changes = [
       }
     ],
     "summary": "1 record edited"
-  },
-  {
-    "commit": "16cbf895fd",
-    "date": "2026-09-14T08:01:30Z",
-    "subject": "Sweep log and archived copies for 2026-09-14 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0032",
-        "kind": "Source",
-        "title": "ANI",
-        "state": null,
-        "url": "https://aninews.in/news/national/general-news/pil-in-sc-challenges-delhi-polices-use-of-facial-recognition-ai-surveillance-at-jantar-mantar-protest20260728140154/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260913073422/https://aninews.in/news/national/general-news/pil-in-sc-challenges-delhi-polices-use-of-facial-recognition-ai-surveillance-at-jantar-mantar-protest20260728140154/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0052",
-        "kind": "Source",
-        "title": "Counterview",
-        "state": null,
-        "url": "https://www.counterview.net/2026/08/public-hearing-documents-widespread.html",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260913073444/https://www.counterview.net/2026/08/public-hearing-documents-widespread.html"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0055",
-        "kind": "Source",
-        "title": "LawBeat",
-        "state": null,
-        "url": "https://lawbeat.in/top-stories/supreme-court-refuses-to-take-suo-motu-cognizance-of-women-sexually-assaulted-at-jantar-mantar-protests-1625139",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260913073525/https://lawbeat.in/top-stories/supreme-court-refuses-to-take-suo-motu-cognizance-of-women-sexually-assaulted-at-jantar-mantar-protests-1625139"
-          }
-        ]
-      }
-    ],
-    "summary": "3 records edited"
   }
 ];
