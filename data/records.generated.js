@@ -3838,8 +3838,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://theprint.in/india/neet-ug-row-nsui-members-storm-nta-hq-and-lock-its-office-protests-held-at-jantar-mantar/2150693/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261217084145/https://theprint.in/india/neet-ug-row-nsui-members-storm-nta-hq-and-lock-its-office-protests-held-at-jantar-mantar/2150693/",
+    "archivedOn": "2026-12-18",
     "sha256": null,
     "originatesFrom": "PTI"
   },
@@ -3915,8 +3915,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://news.careers360.com/bpsc-exam-stalemate-continues-students-reject-offer-for-talks-demand-audience-cm",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20251212092001/https://news.careers360.com/bpsc-exam-stalemate-continues-students-reject-offer-for-talks-demand-audience-cm",
+    "archivedOn": "2026-12-18",
     "sha256": null,
     "originatesFrom": "PTI, for the District Magistrate's statement (attribution as printed by the outlet)"
   },
@@ -3937,8 +3937,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://patnapress.com/prashant-kishor-among-key-figures-named-in-fir-following-bpsc-aspirants-protest-in-patna/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20251019003424/https://patnapress.com/prashant-kishor-among-key-figures-named-in-fir-following-bpsc-aspirants-protest-in-patna/",
+    "archivedOn": "2026-12-18",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3948,8 +3948,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.livelaw.in/amp/high-court/patna-high-court/patna-high-court-dismiss-pleas-bpsc-70th-prelims-no-systemic-irregularity-proven-commission-allowed-mains-examination-287927",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20250727122618/https://www.livelaw.in/amp/high-court/patna-high-court/patna-high-court-dismiss-pleas-bpsc-70th-prelims-no-systemic-irregularity-proven-commission-allowed-mains-examination-287927",
+    "archivedOn": "2026-12-18",
     "sha256": null,
     "originatesFrom": null
   },

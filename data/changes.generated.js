@@ -5,6 +5,72 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "04a98ed1cd",
+    "date": "2026-12-17T08:43:42Z",
+    "subject": "Sweep log and archived copies for 2026-12-17 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0378",
+        "kind": "Source",
+        "title": "Scroll.in, 30 December 2024",
+        "state": null,
+        "url": "https://scroll.in/latest/1077353/bihar-civil-service-aspirants-stage-protest-seeking-re-exam-lathi-charged-by-police",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260726224721/https://scroll.in/latest/1077353/bihar-civil-service-aspirants-stage-protest-seeking-re-exam-lathi-charged-by-police"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0379",
+        "kind": "Source",
+        "title": "ETV Bharat",
+        "state": null,
+        "url": "https://etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20251019044231/https://www.etvbharat.com/en/!state/bpsc-aspirants-continue-their-protest-in-patnas-gandhi-maidan-enn24122903615"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0380",
+        "kind": "Source",
+        "title": "The Logical Indian, 30 December 2024",
+        "state": null,
+        "url": "https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260710142238/https://thelogicalindian.com/thousands-of-bpsc-aspirants-clash-with-bihar-police-water-cannons-and-lathi-charges-at-gandhi-maidan/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0381",
+        "kind": "Source",
+        "title": "Patna Press, 29 December 2024",
+        "state": null,
+        "url": "https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260517220652/https://patnapress.com/lathicharge-and-water-cannon-used-on-bpsc-protesters-in-patna/"
+          }
+        ]
+      }
+    ],
+    "summary": "4 records edited"
+  },
+  {
     "commit": "c509cce587",
     "date": "2026-12-16T13:42:12Z",
     "subject": "Sweep log and archived copies for 2026-12-16 [skip ci]",
