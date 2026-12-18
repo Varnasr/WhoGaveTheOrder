@@ -3,10 +3,19 @@
   <title>WhoGaveTheOrder.in: changes to the record</title>
   <subtitle>Every record that has been added, moved between states, or edited.</subtitle>
   <id>tag:whogavetheorder.in,2026:feed</id>
-  <updated>2026-12-16T13:42:12Z</updated>
+  <updated>2026-12-17T08:43:42Z</updated>
   <link href="https://www.whogavetheorder.in/"/>
   <link rel="self" href="https://www.whogavetheorder.in/feed.xml"/>
   <rights>Reuse with attribution</rights>
+  <entry>
+    <title>4 records edited</title>
+    <id>tag:whogavetheorder.in,2026:change/04a98ed1cd</id>
+    <updated>2026-12-17T08:43:42Z</updated>
+    <link href="https://www.whogavetheorder.in/changes.html#04a98ed1cd"/>
+    <content type="html">
+      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0378: Scroll.in, 30 December 2024&lt;/li&gt;&lt;li&gt;Edited Source SRC-0379: ETV Bharat&lt;/li&gt;&lt;li&gt;Edited Source SRC-0380: The Logical Indian, 30 December 2024&lt;/li&gt;&lt;li&gt;Edited Source SRC-0381: Patna Press, 29 December 2024&lt;/li&gt;&lt;/ul&gt;
+    </content>
+  </entry>
   <entry>
     <title>4 records edited</title>
     <id>tag:whogavetheorder.in,2026:change/c509cce587</id>
@@ -446,15 +455,6 @@
     <link href="https://www.whogavetheorder.in/changes.html#bd71309f59"/>
     <content type="html">
       &lt;ul&gt;&lt;li&gt;Edited Evidence PROC-SC-025: The High Powered Enquiry Committee will hold a sitting at its office at Shiksha Sadan, 17 Rouse Avenue Institutional Area, New Delhi, on Thursday 29 October 202&lt;/li&gt;&lt;/ul&gt;
-    </content>
-  </entry>
-  <entry>
-    <title>4 records edited</title>
-    <id>tag:whogavetheorder.in,2026:change/09f2f7165a</id>
-    <updated>2026-10-27T08:11:38Z</updated>
-    <link href="https://www.whogavetheorder.in/changes.html#09f2f7165a"/>
-    <content type="html">
-      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0178: The Tribune&lt;/li&gt;&lt;li&gt;Edited Source SRC-0183: The Tribune&lt;/li&gt;&lt;li&gt;Edited Source SRC-0188: LiveLaw&lt;/li&gt;&lt;li&gt;Edited Source SRC-0190: The Quint&lt;/li&gt;&lt;/ul&gt;
     </content>
   </entry>
 </feed>

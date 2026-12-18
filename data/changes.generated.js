@@ -28033,29 +28033,5 @@ WGO.changes = [
     "removed": [],
     "changed": [],
     "summary": "3 records added"
-  },
-  {
-    "commit": "420f67e688",
-    "date": "2026-09-16T07:50:53Z",
-    "subject": "Sweep log and archived copies for 2026-09-16 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0080",
-        "kind": "Source",
-        "title": "The Federal",
-        "state": null,
-        "url": "https://thefederal.com/category/states/north/delhi/delhi-police-guidelines-to-handle-gen-z-254444",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260915075622/https://thefederal.com/category/states/north/delhi/delhi-police-guidelines-to-handle-gen-z-254444"
-          }
-        ]
-      }
-    ],
-    "summary": "1 record edited"
   }
 ];
