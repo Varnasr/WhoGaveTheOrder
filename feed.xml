@@ -3,10 +3,19 @@
   <title>WhoGaveTheOrder.in: changes to the record</title>
   <subtitle>Every record that has been added, moved between states, or edited.</subtitle>
   <id>tag:whogavetheorder.in,2026:feed</id>
-  <updated>2026-12-17T08:43:42Z</updated>
+  <updated>2026-12-18T08:36:11Z</updated>
   <link href="https://www.whogavetheorder.in/"/>
   <link rel="self" href="https://www.whogavetheorder.in/feed.xml"/>
   <rights>Reuse with attribution</rights>
+  <entry>
+    <title>4 records edited</title>
+    <id>tag:whogavetheorder.in,2026:change/a219fe76a6</id>
+    <updated>2026-12-18T08:36:11Z</updated>
+    <link href="https://www.whogavetheorder.in/changes.html#a219fe76a6"/>
+    <content type="html">
+      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0375: ThePrint, 27 June 2024, auto-published PTI wire report&lt;/li&gt;&lt;li&gt;Edited Source SRC-0382: Careers360, 29 December 2024&lt;/li&gt;&lt;li&gt;Edited Source SRC-0384: Patna Press&lt;/li&gt;&lt;li&gt;Edited Source SRC-0385: LiveLaw, 29 March 2025&lt;/li&gt;&lt;/ul&gt;
+    </content>
+  </entry>
   <entry>
     <title>4 records edited</title>
     <id>tag:whogavetheorder.in,2026:change/04a98ed1cd</id>
@@ -446,15 +455,6 @@
     <link href="https://www.whogavetheorder.in/changes.html#fbc94225d2"/>
     <content type="html">
       &lt;ul&gt;&lt;li&gt;Edited Source SRC-0179: Indian Awaaz&lt;/li&gt;&lt;li&gt;Edited Source SRC-0182: Dynamite News&lt;/li&gt;&lt;li&gt;Edited Source SRC-0189: Wikipedia&lt;/li&gt;&lt;li&gt;Edited Source SRC-0192: The Wire&lt;/li&gt;&lt;li&gt;Edited Source SRC-0193: The Quint&lt;/li&gt;&lt;li&gt;Edited Source SRC-0194: Scroll.in&lt;/li&gt;&lt;li&gt;Edited Source SRC-0195: The Tribune (PTI)&lt;/li&gt;&lt;/ul&gt;
-    </content>
-  </entry>
-  <entry>
-    <title>1 record edited</title>
-    <id>tag:whogavetheorder.in,2026:change/bd71309f59</id>
-    <updated>2026-10-28T07:50:36Z</updated>
-    <link href="https://www.whogavetheorder.in/changes.html#bd71309f59"/>
-    <content type="html">
-      &lt;ul&gt;&lt;li&gt;Edited Evidence PROC-SC-025: The High Powered Enquiry Committee will hold a sitting at its office at Shiksha Sadan, 17 Rouse Avenue Institutional Area, New Delhi, on Thursday 29 October 202&lt;/li&gt;&lt;/ul&gt;
     </content>
   </entry>
 </feed>

@@ -1,27 +1,33 @@
-Sweep 2026-12-18: 9 targets, 117 watch terms.
-  matched            delhi-hc-causelist
+Sweep 2026-12-19: 9 targets, 117 watch terms.
+  changed-no-match   delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
   changed-no-match   nhrc-press
   ok                 eparlib  20 item(s), 0 matched
-  ok                 barandbench  20 item(s), 0 matched
-  ok                 news-delhi  100 item(s), 2 matched
-  ok                 news-cases  48 item(s), 0 matched
-  ok                 news-frt  100 item(s), 0 matched
+  ok                 barandbench  15 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 3 matched
+  ok                 news-cases  49 item(s), 0 matched
+  ok                 news-frt  100 item(s), 1 matched
   ok                 news-bihar  100 item(s), 0 matched
 
-3 thing(s) to look at:
-
-· [CHANGED_MATCH] Delhi High Court cause list for today
-  https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_18.12.2026.pdf
-  matched: Jamia Millia Islamia, Jawaharlal Nehru University, Delhi University
+4 thing(s) to look at:
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi Police detains CJP leaders Saurav Das, Ashutosh Ranka near Jantar Mantar - News On AIR
-  https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTItTUpjcGNqejk0aVlVellzTXZTbm5BUnpLYldRbExWQnhZdTFhQk1rRGpRLXNRalVGTlh0RFlZd1BsUElDZGFiVkxIcjhCXzZwYzFRZ2JnSV9PWDhTdEpqbnA3eEttWG9WcGhCc1cyOE05VmRiTWlac0ZTNVBMRzBtTElWNmJGaWxzd0FCUFNVSDlsTHgxajVqamxLeVhmVEdyU3ZR?oc=5
-  matched: Jantar Mantar, near Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Jantar Mantar closed, no alternate site, says plea; Delhi High Court refuses urgent hearing - The Indian Express
-  https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGhFYk56WDl1U2RnZTJ5cXBsNEtyMHNmQnk1QktuWXlhWTJvU2ZOd0dlTmJnY0V1T1ZxM2FvT2U2UkRienBXaFRRZXFKYjQ1SEdMRWR1VHpfaWs3T1NRNFpkdGZJUnEtN0p6aHNaUVp2UzlzbjE1ak5NNElIU3dydVRKdUZReDA3bzBCQkRVcjhTU2F3ZVlVVWxRTTJYUkxNQW5VSnAxVl9YcFRlUUhqMFM3NzgtN0RPd3JDdNIBwwFBVV95cUxNdV9lX2o4QndtTkM2elpVZ2lvQlVpaWxRNl9DRlAxaW5OV1VBYV9iRm1nd1piaEtkQ1ZZdmZwTUxvRHVYdDFBRWQyMjhuRGRzY2MtQ2R4bVRoV2pITGJudktGNWNmNFBmZHREUTl6dFYtN3VSXzdqRzEwT1FXU2NiN2d5TEZSNFJ0RkpncTR1X1BjUFBxT3h6RnYyMlZmNU9MWEJyNm1KczZhY2U2Nl9vQ1BydzF3VEt5TnRoSy1ZWnFtVXM?oc=5
+  Delhi’s many Jantar Mantars - People's Archive of Rural India
+  https://news.google.com/rss/articles/CBMickFVX3lxTFBPZUJsbWxlWTBjR3FyN3VjVWQzSWYtYl9HZVVLSTBHb1NtaGFRd3RWM2o2X1BVeDhXRFVZUDlod0hUOUN6NlY1OGhTRVRwWWpWeTEtbTJvU1h3a3pSdnktZnlocnl0NWtLaXlXYjdVekEtZw?oc=5
   matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi Police: Jantar Mantar unsuitable for protests, decision predates SC order - Awaz The Voice
+  https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWhlVUZsdTJXLVZ5dDh1MVdFUnhlbjVJTWhRbjlza0N2VTZzNU9ya1ZqcXprdVdjS0JicXRNMDcyc0FKdTRfQy1vSUQwWEFIaEYyU21teHk0NHkzaVQ3R1JfYmxUdmtUSzRvdGdwU0ZBTUliOW1aVEs3b2hUUmlleFJkby1XN1JKNWt6cE9nTmREVGtFSVVGdVZVVTE0M3dsM2d2bFZLT1g3VG1mSGZLeThSc2NxTlZLVWdSUkNua0NZaUpyNkE?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Jantar Mantar Protest Restrictions: Who Decides Where India Can Protest? - Vajiram & Ravi
+  https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEREMUVubndsZEdCR0pxUF9JLWJHOHl6MnlRQ2tnX1p5TnQ5U3Joa3hERm1LbXdLS1htVERmSndtdjFFZHpaVlZNUEllM1REaENGVV80a1FZUG9NRW5tSXVRWUZNck5KQUxaNVdTeHBSYlAzelEtV1RKMW9NelhXazBxVGg?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  Tech, Trade And History – How Facial Recognition Technology Made Its Way To India - BehanBox
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxPODQxTkY1UmZyTTAxemFJSUoyOHljVzlyYjllQUZKQTVYQjRRSzFTaFRZN2wwX2JiazJQemVreUlxX2s1NktqQi1nV1R4NHZReWJEMGE4dlFGZDZNaUhxU0FXZEhSaEFGRnpyU3c1M1pHR1N0RHgySjIyaUtoYUQ2Y0IxaThSU3ZmeDREdDAtS1pBVzdfSDJqRzZ0dXlZNUhYNmlwVGRwWHJOTU9DYmFPSA?oc=5
+  matched: facial recognition
 

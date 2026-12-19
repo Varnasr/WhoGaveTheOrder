@@ -1,66 +1,70 @@
 {
   "run": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "targets": 9,
-    "findings": 3,
+    "findings": 4,
     "outcomes": {
-      "matched": 1,
-      "changed-no-match": 2,
+      "changed-no-match": 3,
       "ok": 6
     }
   },
   "findings": [
     {
-      "kind": "CHANGED_MATCH",
-      "target": "delhi-hc-causelist",
-      "label": "Delhi High Court cause list for today",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_18.12.2026.pdf",
-      "terms": [
-        "Jamia Millia Islamia",
-        "Jawaharlal Nehru University",
-        "Delhi University"
-      ],
-      "snippets": [
-        "removed])(RESPONDENT) 48 W.P.(C)-5376/2026 CM APPL. 31457/2026 CM APPL. 69739/2026 MOHD. USMAN V/s JAMIA MILLIA ISLAMIA & ORS. ATUL KUMAR, PRITISH SABHARWAL OTHER DETAILS OF ADVOCATES: ATUL KUMAR([email removed])([phone removed])(PETITIONER) PRITISH SABHARWAL([email removed], [e",
-        "mail removed])([phone removed])(RESPONDENT) 26 W.P.(C)-6372/2025 CM APPL. 29097/2025 ANUJ KUMAR V/s JAWAHARLAL NEHRU UNIVERSITY & ORS. RITU BHARDWAJ, PARMANAND GAUR OTHER DETAILS OF ADVOCATES: ABHISHEK KUMAR / SHIVAM SHARMA/ RITU BHARDWAJ/ RAJAT GAUR([email removed])([phone removed])(PE",
-        "NAME OTHER INFORMATION TARGETED MATTERS- 37 CM(M)-354/2018 CM APPL. 12026/2018 CM APPL. 87665/2026 DELHI UNIVERSITY V/s HARBANS LAL SOOD(DECEASED) THR LRS AND OTHERS G K PATHAK, AAKANKSHA KAUL OTHER DETAILS OF ADVOCATES: G K PATHAK()([phone removed])(PETITIONER) AAKANKSHA KA"
-      ],
-      "method": "pdf-text",
-      "note": "The listing carries the cause title, the connected matters and the bench. This is how PROC-DEL-002 was established, and it is where the 11 September 2026 hearing will appear."
-    },
-    {
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police detains CJP leaders Saurav Das, Ashutosh Ranka near Jantar Mantar - News On AIR",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZTItTUpjcGNqejk0aVlVellzTXZTbm5BUnpLYldRbExWQnhZdTFhQk1rRGpRLXNRalVGTlh0RFlZd1BsUElDZGFiVkxIcjhCXzZwYzFRZ2JnSV9PWDhTdEpqbnA3eEttWG9WcGhCc1cyOE05VmRiTWlac0ZTNVBMRzBtTElWNmJGaWxzd0FCUFNVSDlsTHgxajVqamxLeVhmVEdyU3ZR?oc=5",
-      "date": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar",
-        "near Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Jantar Mantar closed, no alternate site, says plea; Delhi High Court refuses urgent hearing - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGhFYk56WDl1U2RnZTJ5cXBsNEtyMHNmQnk1QktuWXlhWTJvU2ZOd0dlTmJnY0V1T1ZxM2FvT2U2UkRienBXaFRRZXFKYjQ1SEdMRWR1VHpfaWs3T1NRNFpkdGZJUnEtN0p6aHNaUVp2UzlzbjE1ak5NNElIU3dydVRKdUZReDA3bzBCQkRVcjhTU2F3ZVlVVWxRTTJYUkxNQW5VSnAxVl9YcFRlUUhqMFM3NzgtN0RPd3JDdNIBwwFBVV95cUxNdV9lX2o4QndtTkM2elpVZ2lvQlVpaWxRNl9DRlAxaW5OV1VBYV9iRm1nd1piaEtkQ1ZZdmZwTUxvRHVYdDFBRWQyMjhuRGRzY2MtQ2R4bVRoV2pITGJudktGNWNmNFBmZHREUTl6dFYtN3VSXzdqRzEwT1FXU2NiN2d5TEZSNFJ0RkpncTR1X1BjUFBxT3h6RnYyMlZmNU9MWEJyNm1KczZhY2U2Nl9vQ1BydzF3VEt5TnRoSy1ZWnFtVXM?oc=5",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "title": "Delhi’s many Jantar Mantars - People's Archive of Rural India",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPZUJsbWxlWTBjR3FyN3VjVWQzSWYtYl9HZVVLSTBHb1NtaGFRd3RWM2o2X1BVeDhXRFVZUDlod0hUOUN6NlY1OGhTRVRwWWpWeTEtbTJvU1h3a3pSdnktZnlocnl0NWtLaXlXYjdVekEtZw?oc=5",
+      "date": "Wed, 21 Oct 2026 07:00:00 GMT",
       "terms": [
         "Jantar Mantar"
       ],
       "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Delhi Police: Jantar Mantar unsuitable for protests, decision predates SC order - Awaz The Voice",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWhlVUZsdTJXLVZ5dDh1MVdFUnhlbjVJTWhRbjlza0N2VTZzNU9ya1ZqcXprdVdjS0JicXRNMDcyc0FKdTRfQy1vSUQwWEFIaEYyU21teHk0NHkzaVQ3R1JfYmxUdmtUSzRvdGdwU0ZBTUliOW1aVEs3b2hUUmlleFJkby1XN1JKNWt6cE9nTmREVGtFSVVGdVZVVTE0M3dsM2d2bFZLT1g3VG1mSGZLeThSc2NxTlZLVWdSUkNua0NZaUpyNkE?oc=5",
+      "date": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-delhi",
+      "label": "News: Jantar Mantar and the police action",
+      "title": "Jantar Mantar Protest Restrictions: Who Decides Where India Can Protest? - Vajiram & Ravi",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEREMUVubndsZEdCR0pxUF9JLWJHOHl6MnlRQ2tnX1p5TnQ5U3Joa3hERm1LbXdLS1htVERmSndtdjFFZHpaVlZNUEllM1REaENGVV80a1FZUG9NRW5tSXVRWUZNck5KQUxaNVdTeHBSYlAzelEtV1RKMW9NelhXazBxVGg?oc=5",
+      "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "terms": [
+        "Jantar Mantar"
+      ],
+      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+    },
+    {
+      "kind": "NEW_ITEM",
+      "target": "news-frt",
+      "label": "News: facial recognition and the surveillance question",
+      "title": "Tech, Trade And History – How Facial Recognition Technology Made Its Way To India - BehanBox",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPODQxTkY1UmZyTTAxemFJSUoyOHljVzlyYjllQUZKQTVYQjRRSzFTaFRZN2wwX2JiazJQemVreUlxX2s1NktqQi1nV1R4NHZReWJEMGE4dlFGZDZNaUhxU0FXZEhSaEFGRnpyU3c1M1pHR1N0RHgySjIyaUtoYUQ2Y0IxaThSU3ZmeDREdDAtS1pBVzdfSDJqRzZ0dXlZNUhYNmlwVGRwWHJOTU9DYmFPSA?oc=5",
+      "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "terms": [
+        "facial recognition"
+      ],
+      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_18.12.2026.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_19.12.2026.pdf",
       "status": 200,
       "method": "pdf-text",
-      "outcome": "matched"
+      "outcome": "changed-no-match"
     },
     {
       "id": "delhi-hc-judgments",
@@ -89,7 +93,7 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 20,
+      "items": 15,
       "matched": 0
     },
     {
@@ -98,14 +102,14 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 2
+      "matched": 3
     },
     {
       "id": "news-cases",
       "url": "https://news.google.com/rss/search?q=%22Shailendra+Mani+Tripathi%22+OR+%22Shakeel+Abbas%22+OR+%22280%2F2026%22&hl=en-IN&gl=IN&ceid=IN:en",
       "status": 200,
       "outcome": "ok",
-      "items": 48,
+      "items": 49,
       "matched": 0
     },
     {
@@ -114,7 +118,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 0
+      "matched": 1
     },
     {
       "id": "news-bihar",

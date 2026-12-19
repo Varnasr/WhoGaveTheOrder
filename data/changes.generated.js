@@ -28068,36 +28068,5 @@ WGO.changes = [
       }
     ],
     "summary": "3 records added · 2 states changed"
-  },
-  {
-    "commit": "2f18ccb4eb",
-    "date": "2026-09-18T06:14:43Z",
-    "subject": "Verify the RTI Act against primary text, and stop SRC ids moving",
-    "added": [
-      {
-        "id": "SRC-0081",
-        "kind": "Source",
-        "title": "India Code",
-        "state": null,
-        "url": "https://indiacode.gov.in/handle/123456789/551217"
-      },
-      {
-        "id": "SRC-0082",
-        "kind": "Source",
-        "title": "India Code",
-        "state": null,
-        "url": "https://indiacode.gov.in/handle/123456789/568086"
-      },
-      {
-        "id": "SRC-0083",
-        "kind": "Source",
-        "title": "India Code",
-        "state": null,
-        "url": "https://indiacode.gov.in/handle/123456789/494691"
-      }
-    ],
-    "removed": [],
-    "changed": [],
-    "summary": "3 records added"
   }
 ];
