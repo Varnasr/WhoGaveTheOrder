@@ -5,6 +5,72 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "a219fe76a6",
+    "date": "2026-12-18T08:36:11Z",
+    "subject": "Sweep log and archived copies for 2026-12-18 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0375",
+        "kind": "Source",
+        "title": "ThePrint, 27 June 2024, auto-published PTI wire report",
+        "state": null,
+        "url": "https://theprint.in/india/neet-ug-row-nsui-members-storm-nta-hq-and-lock-its-office-protests-held-at-jantar-mantar/2150693/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261217084145/https://theprint.in/india/neet-ug-row-nsui-members-storm-nta-hq-and-lock-its-office-protests-held-at-jantar-mantar/2150693/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0382",
+        "kind": "Source",
+        "title": "Careers360, 29 December 2024",
+        "state": null,
+        "url": "https://news.careers360.com/bpsc-exam-stalemate-continues-students-reject-offer-for-talks-demand-audience-cm",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20251212092001/https://news.careers360.com/bpsc-exam-stalemate-continues-students-reject-offer-for-talks-demand-audience-cm"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0384",
+        "kind": "Source",
+        "title": "Patna Press",
+        "state": null,
+        "url": "https://patnapress.com/prashant-kishor-among-key-figures-named-in-fir-following-bpsc-aspirants-protest-in-patna/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20251019003424/https://patnapress.com/prashant-kishor-among-key-figures-named-in-fir-following-bpsc-aspirants-protest-in-patna/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0385",
+        "kind": "Source",
+        "title": "LiveLaw, 29 March 2025",
+        "state": null,
+        "url": "https://www.livelaw.in/amp/high-court/patna-high-court/patna-high-court-dismiss-pleas-bpsc-70th-prelims-no-systemic-irregularity-proven-commission-allowed-mains-examination-287927",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20250727122618/https://www.livelaw.in/amp/high-court/patna-high-court/patna-high-court-dismiss-pleas-bpsc-70th-prelims-no-systemic-irregularity-proven-commission-allowed-mains-examination-287927"
+          }
+        ]
+      }
+    ],
+    "summary": "4 records edited"
+  },
+  {
     "commit": "04a98ed1cd",
     "date": "2026-12-17T08:43:42Z",
     "subject": "Sweep log and archived copies for 2026-12-17 [skip ci]",

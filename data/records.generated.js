@@ -3849,8 +3849,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://comments.medicaldialogues.in/state-news/delhi/shut-down-nta-chant-nsui-members-as-they-storm-into-nta-office-over-neet-row-130809",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261218083450/https://comments.medicaldialogues.in/state-news/delhi/shut-down-nta-chant-nsui-members-as-they-storm-into-nta-office-over-neet-row-130809",
+    "archivedOn": "2026-12-19",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3970,8 +3970,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.nationalheraldindia.com/amp/story/national/fir-against-5000-tre-4-aspirants-after-patna-protest-over-teacher-recruitment-delay",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260511063509/https://www.nationalheraldindia.com/amp/story/national/fir-against-5000-tre-4-aspirants-after-patna-protest-over-teacher-recruitment-delay",
+    "archivedOn": "2026-12-19",
     "sha256": null,
     "originatesFrom": null
   },
@@ -3981,8 +3981,8 @@ WGO.importedSources = [
     "kind": "PRIMARY",
     "url": "https://www.verdictum.in/pdf_upload/death-of-2-students-calcutta-hc-judgmentwatermark-1500229.pdf",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20250126142155/https://www.verdictum.in/pdf_upload/death-of-2-students-calcutta-hc-judgmentwatermark-1500229.pdf",
+    "archivedOn": "2026-12-19",
     "sha256": "33f53e145c66b7b6be66647160404a8b525daed1c7135ab11c23a24fc2c7a973",
     "originatesFrom": null
   },
@@ -3992,8 +3992,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://indianexpress.com/article/cities/kolkata/west-bengal-students-clash-with-police-north-dinajpur-school-5367166/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260618085837/https://indianexpress.com/article/cities/kolkata/west-bengal-students-clash-with-police-north-dinajpur-school-5367166/",
+    "archivedOn": "2026-12-19",
     "sha256": null,
     "originatesFrom": null
   },
