@@ -1,33 +1,28 @@
-Sweep 2026-12-19: 9 targets, 117 watch terms.
-  changed-no-match   delhi-hc-causelist
+Sweep 2026-12-20: 9 targets, 117 watch terms.
+  nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
-  changed-no-match   nhrc-press
+  no-match           nhrc-press
   ok                 eparlib  20 item(s), 0 matched
-  ok                 barandbench  15 item(s), 0 matched
+  ok                 barandbench  4 item(s), 0 matched
   ok                 news-delhi  100 item(s), 3 matched
-  ok                 news-cases  49 item(s), 0 matched
-  ok                 news-frt  100 item(s), 1 matched
+  ok                 news-cases  48 item(s), 0 matched
+  ok                 news-frt  100 item(s), 0 matched
   ok                 news-bihar  100 item(s), 0 matched
 
-4 thing(s) to look at:
+3 thing(s) to look at:
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi’s many Jantar Mantars - People's Archive of Rural India
-  https://news.google.com/rss/articles/CBMickFVX3lxTFBPZUJsbWxlWTBjR3FyN3VjVWQzSWYtYl9HZVVLSTBHb1NtaGFRd3RWM2o2X1BVeDhXRFVZUDlod0hUOUN6NlY1OGhTRVRwWWpWeTEtbTJvU1h3a3pSdnktZnlocnl0NWtLaXlXYjdVekEtZw?oc=5
+  Want To Protest In Delhi? You Get Seven Hours And One Day At Ramlila Maidan - Outlook India
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxNTTZUYUpweHlUSktsdlFkUGc5SGpyb05sTWEzbmd2MFRmRDhsMV9MYVc0NkNpTXVYMDNNX2dIOHNwNkRFcThTaXhnRVRPU3UyZlBudjNrd3ZpaFV6ZkVhQzdBRWhqSm9BcUQwbmE3aXdhczlEcE9OZktMcEg4MThxbXBvaHFlaUJFX1dwZlpnejI2dU1BUDBtOWdfQ1prODB10gGuAUFVX3lxTFBzbS1xYlBiUEtTY1M1b0w5cDNtMmVrZUh0U2ViRjRDYWZidVoxZEEzWEcxWEozSXYwdkF5cHdMUk9URkR5a2EtcVBoRkVSallTZ1RXaFNWOGVKbThpZjNwUlhNaElYTHMxV0ZNUVRKY2tYd04zMldPVW05R1VrZVhueE5Mb2YyLWc4a2RtVUhGV3B1UzZUWjFqZHpmSGM2Q3VRRkxaZnZXaTlNS01RUQ?oc=5
+  matched: Ramlila Maidan
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi police removes Jantar Mantar as protest site, names three alternatives - The Business Standard
+  https://news.google.com/rss/articles/CBMivgFBVV95cUxQRndfZUFmUHFCWG5EUEt5N1o0WWxGenc5T014VXJIMmprMFRGTDFmNVRJMGJRbm9TZEI2SGRuR0RPS3pKb3RUaHdUc3NsQmQ0ZE1kNFFXblh1WjVXbDBiWURabkJINUZ5Z0lBcTZsY0VvYzIwMHh4MG1VTjV5ZjdqVkxhLTdTdDd0bnl3UWlGMlBrN1pJWE1jU1pVbjluQUhaM2J0TFotNEZNTC1LQmxHeU5FeXZobFBUY0ZHbU53?oc=5
   matched: Jantar Mantar
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi Police: Jantar Mantar unsuitable for protests, decision predates SC order - Awaz The Voice
-  https://news.google.com/rss/articles/CBMixgFBVV95cUxPTWhlVUZsdTJXLVZ5dDh1MVdFUnhlbjVJTWhRbjlza0N2VTZzNU9ya1ZqcXprdVdjS0JicXRNMDcyc0FKdTRfQy1vSUQwWEFIaEYyU21teHk0NHkzaVQ3R1JfYmxUdmtUSzRvdGdwU0ZBTUliOW1aVEs3b2hUUmlleFJkby1XN1JKNWt6cE9nTmREVGtFSVVGdVZVVTE0M3dsM2d2bFZLT1g3VG1mSGZLeThSc2NxTlZLVWdSUkNua0NZaUpyNkE?oc=5
+  Delhi Police compile ‘database’ of potential protesters, make calls and visit homes ahead of October 10 Jantar Mantar protest - The Hindu
+  https://news.google.com/rss/articles/CBMikwJBVV95cUxPOEpQSXJDSXd6cEt6LXV3Q2s4aW5qdTUxQ0h1ek9LckdsQ3R0ajR3XzUxalpyNUM3MVAtSnNaaXNKNFBBOHY3ODV6Sll3NVFpQmM2ZVozalB5bHp1Q2tVY1BxLWlzWWhWS0Z5Sjg1NzMtRk9sb1gxY3BFc25WS0tNZThjZUlpX0dFa1dFZmRRakxzU0JqMnQxWm1QT1V2RWg2N2hYcUtQRlo0Q2FVYkpVaUZldEx5a3lXUU5mX2VaRGpCaWxIZmZEb2g5WmhoT1ppdVZhcUllQThMclVyejA3NERYamRRaW1XeWlwaE16bE40SS00TTlXZDFUR2oxOUY2MTQ3ZXphOTZ6OG10R2gtZk05a9IBmgJBVV95cUxQVjF2dDkwSWgxSXlCMkE3UFhTZWw5VlMzeTZzTnA2azRxTVRVVWl3Mkg3aFN2b2hnTHNOT2g5MlU2aVowOXFBOWJtYi1nRTBpbkQtTV9RWTZhd1VURXFDdmFpcEI1ZFNSOXZTT014NHRZV1JGdmxCWmZtcGZ5SUZfY3Myd0Z2UW5mbnJtN19la1FsY3lkclk2b1FlcGZtTjBaZGtHNnpKVUxIa1N5N29XajNmMmFnT3J2aUFFMU1NMUhILTZaNFFwTDEwMUxJdDJ2M1phck1TQmlkNXU5Zjd4ZFlPQ0RUbWVFNk1Gb0JnVjRQRUVseWRCaW8tclVUbm5MbGhid2UyaDdZa09PQU4xdEgxeHBLNVFjdVE?oc=5
   matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Jantar Mantar Protest Restrictions: Who Decides Where India Can Protest? - Vajiram & Ravi
-  https://news.google.com/rss/articles/CBMihAFBVV95cUxQZEREMUVubndsZEdCR0pxUF9JLWJHOHl6MnlRQ2tnX1p5TnQ5U3Joa3hERm1LbXdLS1htVERmSndtdjFFZHpaVlZNUEllM1REaENGVV80a1FZUG9NRW5tSXVRWUZNck5KQUxaNVdTeHBSYlAzelEtV1RKMW9NelhXazBxVGg?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: facial recognition and the surveillance question
-  Tech, Trade And History – How Facial Recognition Technology Made Its Way To India - BehanBox
-  https://news.google.com/rss/articles/CBMisAFBVV95cUxPODQxTkY1UmZyTTAxemFJSUoyOHljVzlyYjllQUZKQTVYQjRRSzFTaFRZN2wwX2JiazJQemVreUlxX2s1NktqQi1nV1R4NHZReWJEMGE4dlFGZDZNaUhxU0FXZEhSaEFGRnpyU3c1M1pHR1N0RHgySjIyaUtoYUQ2Y0IxaThSU3ZmeDREdDAtS1pBVzdfSDJqRzZ0dXlZNUhYNmlwVGRwWHJOTU9DYmFPSA?oc=5
-  matched: facial recognition
 
