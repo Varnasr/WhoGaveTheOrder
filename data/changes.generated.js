@@ -5,6 +5,72 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "dd94913b0b",
+    "date": "2026-12-19T08:17:46Z",
+    "subject": "Sweep log and archived copies for 2026-12-19 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0376",
+        "kind": "Source",
+        "title": "Medical Dialogues, 28 June 2024",
+        "state": null,
+        "url": "https://comments.medicaldialogues.in/state-news/delhi/shut-down-nta-chant-nsui-members-as-they-storm-into-nta-office-over-neet-row-130809",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261218083450/https://comments.medicaldialogues.in/state-news/delhi/shut-down-nta-chant-nsui-members-as-they-storm-into-nta-office-over-neet-row-130809"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0387",
+        "kind": "Source",
+        "title": "National Herald, 10 May 2026",
+        "state": null,
+        "url": "https://www.nationalheraldindia.com/amp/story/national/fir-against-5000-tre-4-aspirants-after-patna-protest-over-teacher-recruitment-delay",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260511063509/https://www.nationalheraldindia.com/amp/story/national/fir-against-5000-tre-4-aspirants-after-patna-protest-over-teacher-recruitment-delay"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0388",
+        "kind": "Source",
+        "title": "Calcutta High Court judgment of 10 May 2023 (Justice Rajasekhar Mantha) in WPA 20733, 20734 and 20938 of 2018, Nilkamal Sarkar, Badal Barman and Subhash Sarkar v. State of West Bengal, copy hosted by Verdictum (not the court's own site)",
+        "state": null,
+        "url": "https://www.verdictum.in/pdf_upload/death-of-2-students-calcutta-hc-judgmentwatermark-1500229.pdf",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20250126142155/https://www.verdictum.in/pdf_upload/death-of-2-students-calcutta-hc-judgmentwatermark-1500229.pdf"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0389",
+        "kind": "Source",
+        "title": "The Indian Express (Express News Service), 20 September 2018",
+        "state": null,
+        "url": "https://indianexpress.com/article/cities/kolkata/west-bengal-students-clash-with-police-north-dinajpur-school-5367166/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260618085837/https://indianexpress.com/article/cities/kolkata/west-bengal-students-clash-with-police-north-dinajpur-school-5367166/"
+          }
+        ]
+      }
+    ],
+    "summary": "4 records edited"
+  },
+  {
     "commit": "a219fe76a6",
     "date": "2026-12-18T08:36:11Z",
     "subject": "Sweep log and archived copies for 2026-12-18 [skip ci]",
