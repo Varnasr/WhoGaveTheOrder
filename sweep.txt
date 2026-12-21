@@ -1,28 +1,28 @@
-Sweep 2026-12-20: 9 targets, 117 watch terms.
+Sweep 2026-12-21: 9 targets, 117 watch terms.
   nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
-  no-match           nhrc-press
+  changed-no-match   nhrc-press
   ok                 eparlib  20 item(s), 0 matched
-  ok                 barandbench  4 item(s), 0 matched
-  ok                 news-delhi  100 item(s), 3 matched
+  ok                 barandbench  19 item(s), 1 matched
+  ok                 news-delhi  100 item(s), 1 matched
   ok                 news-cases  48 item(s), 0 matched
-  ok                 news-frt  100 item(s), 0 matched
+  ok                 news-frt  100 item(s), 1 matched
   ok                 news-bihar  100 item(s), 0 matched
 
 3 thing(s) to look at:
 
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Want To Protest In Delhi? You Get Seven Hours And One Day At Ramlila Maidan - Outlook India
-  https://news.google.com/rss/articles/CBMioAFBVV95cUxNTTZUYUpweHlUSktsdlFkUGc5SGpyb05sTWEzbmd2MFRmRDhsMV9MYVc0NkNpTXVYMDNNX2dIOHNwNkRFcThTaXhnRVRPU3UyZlBudjNrd3ZpaFV6ZkVhQzdBRWhqSm9BcUQwbmE3aXdhczlEcE9OZktMcEg4MThxbXBvaHFlaUJFX1dwZlpnejI2dU1BUDBtOWdfQ1prODB10gGuAUFVX3lxTFBzbS1xYlBiUEtTY1M1b0w5cDNtMmVrZUh0U2ViRjRDYWZidVoxZEEzWEcxWEozSXYwdkF5cHdMUk9URkR5a2EtcVBoRkVSallTZ1RXaFNWOGVKbThpZjNwUlhNaElYTHMxV0ZNUVRKY2tYd04zMldPVW05R1VrZVhueE5Mb2YyLWc4a2RtVUhGV3B1UzZUWjFqZHpmSGM2Q3VRRkxaZnZXaTlNS01RUQ?oc=5
-  matched: Ramlila Maidan
+· [NEW_ITEM] Bar & Bench
+  Luthra advises HUDCO on sanctioning ₹5,000 crore to Adani Urban Developers for Dharavi Redevelopment Project
+  https://www.barandbench.com/law-firms/dealstreet/luthra-advises-hudco-on-sanctioning-5000-crore-to-adani-urban-developers-for-dharavi-redevelopment-project
+  matched: Dharavi
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi police removes Jantar Mantar as protest site, names three alternatives - The Business Standard
-  https://news.google.com/rss/articles/CBMivgFBVV95cUxQRndfZUFmUHFCWG5EUEt5N1o0WWxGenc5T014VXJIMmprMFRGTDFmNVRJMGJRbm9TZEI2SGRuR0RPS3pKb3RUaHdUc3NsQmQ0ZE1kNFFXblh1WjVXbDBiWURabkJINUZ5Z0lBcTZsY0VvYzIwMHh4MG1VTjV5ZjdqVkxhLTdTdDd0bnl3UWlGMlBrN1pJWE1jU1pVbjluQUhaM2J0TFotNEZNTC1LQmxHeU5FeXZobFBUY0ZHbU53?oc=5
+  Top news of the day: Jantar Mantar no longer protest site, Delhi Police name 3 alternatives; Rahul Gandhi moves Supreme Court seeking independent panel to probe SIR, decision-making - The Hindu
+  https://news.google.com/rss/articles/CBMiywJBVV95cUxNYm91bUxQUmxUdFQ3YlBIY3RZbGlNd05FdDhxNmhFdWNZNmxqRzZMNUl5TnRLWWNxWXJud3ZBcUdha0o1ckZTOTc4UVJVNmoxY0I5b0thWHJYU1ZxN2dEc2NVN25FS3dsUHV3dHhRdnNZMmpBQjZnRzFURjhBNXhRQXdWY1JoOUhFcXpGV0QyY3llZ2hTTjk3eXExZXFPdmJRRHRLMm9GTTlxMzFIQVZtTkk2WUZYYlBIV2RuVkJhdlZlb2t5SnZfbktBVFN0Z0ZOTmNja0RtbkZoMDMydU82OGxEQWxtSlJMTktfODF1S3ZNMjZ4MkgweFRJTWZCd21aU3BRdm5MNFdlWDBrcUZEbnlmR2UyWGVhZjIxQnpiRXJvVDQ1amVOMWJ5ZFlwUG56X2JIOFVrUlFLTk0taTBuYXg3NnB5T29CSTJZ0gHSAkFVX3lxTFA5LUpkbjZITDZreEN3aHU0QU80ejhWMEZ1X3loVnl1YWZxTXdCam9HaXBqanlLM21nTzBJVlowQ2NQemhJM0doQU9zdzRuVTEwdWxGTDhpc0IzSHMzVzY1a3NNdVZVaXVuYnZxRUZkbDNSWkpSZHczbWN4LXNGNS04YWp1cXFlNjBhNUJ0MGFPQzllMlJrMFpBQy1mXzlDdk1feGZkMm8wV3RWTFBXRDFjN1ktZFhNcUNaMlFScS1OdEEyLU12U1hpWXJfOGRlRmZmNF9YY3dKbkpod1pYdV94RjY3TWw0VmtwY0JEbjgtM0k1U2FleGt2NHJ6RExTSlk2TW1UYzlxeHE4Tm5RZWRaNGt5RDBzYm1RdUJRUkFEbTdTYjNIbktHajVEenRBd1owdnpCcDNLbUFUQ2JOZlFaWmVfZzFyR2I3bE50b0YtX2V3?oc=5
   matched: Jantar Mantar
 
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi Police compile ‘database’ of potential protesters, make calls and visit homes ahead of October 10 Jantar Mantar protest - The Hindu
-  https://news.google.com/rss/articles/CBMikwJBVV95cUxPOEpQSXJDSXd6cEt6LXV3Q2s4aW5qdTUxQ0h1ek9LckdsQ3R0ajR3XzUxalpyNUM3MVAtSnNaaXNKNFBBOHY3ODV6Sll3NVFpQmM2ZVozalB5bHp1Q2tVY1BxLWlzWWhWS0Z5Sjg1NzMtRk9sb1gxY3BFc25WS0tNZThjZUlpX0dFa1dFZmRRakxzU0JqMnQxWm1QT1V2RWg2N2hYcUtQRlo0Q2FVYkpVaUZldEx5a3lXUU5mX2VaRGpCaWxIZmZEb2g5WmhoT1ppdVZhcUllQThMclVyejA3NERYamRRaW1XeWlwaE16bE40SS00TTlXZDFUR2oxOUY2MTQ3ZXphOTZ6OG10R2gtZk05a9IBmgJBVV95cUxQVjF2dDkwSWgxSXlCMkE3UFhTZWw5VlMzeTZzTnA2azRxTVRVVWl3Mkg3aFN2b2hnTHNOT2g5MlU2aVowOXFBOWJtYi1nRTBpbkQtTV9RWTZhd1VURXFDdmFpcEI1ZFNSOXZTT014NHRZV1JGdmxCWmZtcGZ5SUZfY3Myd0Z2UW5mbnJtN19la1FsY3lkclk2b1FlcGZtTjBaZGtHNnpKVUxIa1N5N29XajNmMmFnT3J2aUFFMU1NMUhILTZaNFFwTDEwMUxJdDJ2M1phck1TQmlkNXU5Zjd4ZFlPQ0RUbWVFNk1Gb0JnVjRQRUVseWRCaW8tclVUbm5MbGhid2UyaDdZa09PQU4xdEgxeHBLNVFjdVE?oc=5
-  matched: Jantar Mantar
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  Delhi Police deploy AI-powered facial recognition units around Jantar Mantar - The Financial Express
+  https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcFlaYTFxNWZ5b0wtb0RTcThsVmhGUGV2ZGQ5bGtFd3g2QU9ORGFhMDFOYWlGS1VqU1FIeE54NS1rUHhKVGhrdzZvdjBjejNDWUMzOVhrWmlqaU96OWFrcy1xY0lXMEhIdGw1bWl1bUlSSEhVd2RMbXhjeFdPVTFKRThiWWVXcFVSa0tVaUtVdHhRTkV6MWtfWER6bGNNRmpOcUwwbXpERUp5MWVma3ZtUkpkV1ZZM1ZLOGQyMm1XNkFXY3R0SVJPbUJ5dXpVYkdhUVFr0gHaAUFVX3lxTFBaZ3QyXzk3c0p0cnBqOGVfOTJKRGlieGdIZm92TlhrNUhNVzc1Vm5MekpQa3JhX2xVbTJ5ZTQtZGtmNFRjWkZGSEt3MHBKNElpeWhlWTV1bklxaUFjRS12NVI1NWR2WlFCZGNwd3c0bExLaEZfd0RIVUhvRnQ3WWQ2NFByaDJqcEVNM0VtcFIzb25DV0lNektfeTMtUHV1NVU1VGpscWh2cUFfWmFRZjJsYjh4RVJUYmpmWDBYUXFGa2I2RjFiV1UxY2QxTXJGYXFsZlNjYm95R0VR?oc=5
+  matched: Jantar Mantar, facial recognition
 
