@@ -3926,8 +3926,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.drishtiias.com/state-pcs-current-affairs/complaint-against-police-action-on-bpsc-students",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261220083146/https://www.drishtiias.com/state-pcs-current-affairs/complaint-against-police-action-on-bpsc-students",
+    "archivedOn": "2026-12-21",
     "sha256": null,
     "originatesFrom": null
   },
@@ -4003,8 +4003,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.hindustantimes.com/india-news/kin-of-students-killed-in-bengal-s-islampur-school-agitation-refuse-to-cremate-bodies-demand-cbi-probe/story-dIzH2TApuWegU8mUiOW8HN.html",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20250610013653/https://www.hindustantimes.com/india-news/kin-of-students-killed-in-bengal-s-islampur-school-agitation-refuse-to-cremate-bodies-demand-cbi-probe/story-dIzH2TApuWegU8mUiOW8HN.html",
+    "archivedOn": "2026-12-21",
     "sha256": null,
     "originatesFrom": null
   },
@@ -4014,8 +4014,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.ndtv.com/india-news/islampur-in-west-bengal-is-turning-out-to-be-the-new-political-flashpoint-after-the-death-of-2-youth-1920871",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260111104327/https://www.ndtv.com/india-news/islampur-in-west-bengal-is-turning-out-to-be-the-new-political-flashpoint-after-the-death-of-2-youth-1920871",
+    "archivedOn": "2026-12-21",
     "sha256": null,
     "originatesFrom": null
   },

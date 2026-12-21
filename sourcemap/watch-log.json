@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "date": "2026-09-21",
-      "targets": 9,
-      "findings": 4,
-      "outcomes": {
-        "matched": 1,
-        "changed-no-match": 2,
-        "unreachable": 1,
-        "ok": 5
-      }
-    },
-    {
       "date": "2026-09-22",
       "targets": 9,
       "findings": 3,
@@ -1006,6 +995,16 @@
         "no-match": 1,
         "ok": 6
       }
+    },
+    {
+      "date": "2026-12-21",
+      "targets": 9,
+      "findings": 3,
+      "outcomes": {
+        "nothing-published": 1,
+        "changed-no-match": 2,
+        "ok": 6
+      }
     }
   ],
   "seen": {
@@ -1015,35 +1014,17 @@
       "method": "pdf-text"
     },
     "delhi-hc-judgments": {
-      "fingerprint": "eb2c1d5e6e8c3c06",
-      "lastChecked": "2026-12-20",
+      "fingerprint": "8b80269edc49358f",
+      "lastChecked": "2026-12-21",
       "method": "html"
     },
     "nhrc-press": {
-      "fingerprint": "679f13720dae7107",
-      "lastChecked": "2026-12-20",
+      "fingerprint": "9b21ebce108e3c11",
+      "lastChecked": "2026-12-21",
       "method": "html"
     },
     "barandbench": {
       "items": [
-        "58eb401cf84bd205",
-        "5fd869e154012d3b",
-        "74d9dc343f8ac952",
-        "03fd161dae9a08e3",
-        "dc7c0377e082c3c8",
-        "31c484454a8020de",
-        "d00ce39f6cdea62d",
-        "ff1271537e3dd52a",
-        "36a57b38304c511c",
-        "61b921e652cba3ac",
-        "66b30f1a2daf6bd9",
-        "0cd6f62ad7d2b3e2",
-        "5784d8dd86cc89c5",
-        "7bca97786dd205b8",
-        "82be21b52b62ac07",
-        "407bde2e64f1804c",
-        "a426e71f56867591",
-        "bc36b112b5e85931",
         "ced2ba32a11df40a",
         "c53307871f59938f",
         "093c34b4c39fbeb4",
@@ -1825,13 +1806,30 @@
         "c9cb5e04c1bd8cf1",
         "f20c5319113de00e",
         "0f8ac45bdbac4c85",
-        "39034be74630398c"
+        "39034be74630398c",
+        "69afb810899d9bcc",
+        "3f6b6df69745dfb2",
+        "23e5e66e897574b4",
+        "87126221bfbf8c9f",
+        "611c56d2219dfaf6",
+        "e364a07f442a8a9c",
+        "1367fdcb042997e7",
+        "133942467f685076",
+        "87fd37fefaee4ae6",
+        "e1ade51f070f44bb",
+        "b3a421642b4df349",
+        "bd341e79c5c7da19",
+        "61b11a73f7abc717",
+        "6b7f3dc50cdab2b4",
+        "608989a8f14f2713",
+        "c99034be3f1e500e",
+        "1eb51255f0b1281e",
+        "976693afbd6a644a"
       ],
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     },
     "news-delhi": {
       "items": [
-        "29efb0cb6551b8c6",
         "b3e2eb979debe7bf",
         "959bdee143c80acb",
         "2bf5e9f585a957d8",
@@ -2630,9 +2628,10 @@
         "802cba08bd454f5d",
         "8b6c527ed535d40f",
         "5abb7540334dfad4",
-        "12d813c63cd0650d"
+        "12d813c63cd0650d",
+        "d0149ec8d202ba83"
       ],
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     },
     "news-cases": {
       "items": [
@@ -2849,9 +2848,10 @@
         "619dd8c718ae014c",
         "aa149a4e7a8140d4",
         "dce2dde83d14fd3c",
-        "b59c050bc412ac15"
+        "b59c050bc412ac15",
+        "836835d82d14acea"
       ],
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     },
     "news-frt": {
       "items": [
@@ -3188,9 +3188,10 @@
         "df8e362719b369a6",
         "30392d7d9a53239f",
         "2ad3777a4b28ab98",
-        "0e01be6ae1e2e548"
+        "0e01be6ae1e2e548",
+        "f71f0b0771e834df"
       ],
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     },
     "news-bihar": {
       "items": [
@@ -3596,9 +3597,10 @@
         "84068e275a14912b",
         "8c2dd5ad67ee4ae5",
         "5657ae2ab447d7fd",
-        "88c3ebc568127f18"
+        "88c3ebc568127f18",
+        "22f15323b6fda3f3"
       ],
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     },
     "eparlib": {
       "items": [
@@ -3623,7 +3625,7 @@
         "43eff57a37581924",
         "82e1598d3186eb96"
       ],
-      "lastChecked": "2026-12-20"
+      "lastChecked": "2026-12-21"
     }
   }
 }
