@@ -5,6 +5,58 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "31553d4f16",
+    "date": "2026-12-21T09:21:43Z",
+    "subject": "Sweep log and archived copies for 2026-12-21 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0383",
+        "kind": "Source",
+        "title": "Drishti IAS current affairs, 2 January 2025",
+        "state": null,
+        "url": "https://www.drishtiias.com/state-pcs-current-affairs/complaint-against-police-action-on-bpsc-students",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261220083146/https://www.drishtiias.com/state-pcs-current-affairs/complaint-against-police-action-on-bpsc-students"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0390",
+        "kind": "Source",
+        "title": "Hindustan Times (Pramod Giri), 23 September 2018",
+        "state": null,
+        "url": "https://www.hindustantimes.com/india-news/kin-of-students-killed-in-bengal-s-islampur-school-agitation-refuse-to-cremate-bodies-demand-cbi-probe/story-dIzH2TApuWegU8mUiOW8HN.html",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20250610013653/https://www.hindustantimes.com/india-news/kin-of-students-killed-in-bengal-s-islampur-school-agitation-refuse-to-cremate-bodies-demand-cbi-probe/story-dIzH2TApuWegU8mUiOW8HN.html"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0391",
+        "kind": "Source",
+        "title": "NDTV, 23 September 2018",
+        "state": null,
+        "url": "https://www.ndtv.com/india-news/islampur-in-west-bengal-is-turning-out-to-be-the-new-political-flashpoint-after-the-death-of-2-youth-1920871",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260111104327/https://www.ndtv.com/india-news/islampur-in-west-bengal-is-turning-out-to-be-the-new-political-flashpoint-after-the-death-of-2-youth-1920871"
+          }
+        ]
+      }
+    ],
+    "summary": "3 records edited"
+  },
+  {
     "commit": "dd94913b0b",
     "date": "2026-12-19T08:17:46Z",
     "subject": "Sweep log and archived copies for 2026-12-19 [skip ci]",

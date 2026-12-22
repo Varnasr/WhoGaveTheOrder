@@ -4069,8 +4069,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://lawtrend.in/calcutta-high-court-directs-state-government-to-transfer-darivit-high-school-violence-case-to-nia",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260617165032/https://lawtrend.in/calcutta-high-court-directs-state-government-to-transfer-darivit-high-school-violence-case-to-nia/",
+    "archivedOn": "2026-12-22",
     "sha256": null,
     "originatesFrom": null
   },
