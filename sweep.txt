@@ -1,28 +1,43 @@
-Sweep 2026-12-21: 9 targets, 117 watch terms.
+Sweep 2026-12-22: 9 targets, 117 watch terms.
   nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
   changed-no-match   nhrc-press
   ok                 eparlib  20 item(s), 0 matched
-  ok                 barandbench  19 item(s), 1 matched
-  ok                 news-delhi  100 item(s), 1 matched
+  ok                 barandbench  18 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 2 matched
   ok                 news-cases  48 item(s), 0 matched
-  ok                 news-frt  100 item(s), 1 matched
+  ok                 news-frt  100 item(s), 4 matched
   ok                 news-bihar  100 item(s), 0 matched
 
-3 thing(s) to look at:
-
-· [NEW_ITEM] Bar & Bench
-  Luthra advises HUDCO on sanctioning ₹5,000 crore to Adani Urban Developers for Dharavi Redevelopment Project
-  https://www.barandbench.com/law-firms/dealstreet/luthra-advises-hudco-on-sanctioning-5000-crore-to-adani-urban-developers-for-dharavi-redevelopment-project
-  matched: Dharavi
+6 thing(s) to look at:
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Top news of the day: Jantar Mantar no longer protest site, Delhi Police name 3 alternatives; Rahul Gandhi moves Supreme Court seeking independent panel to probe SIR, decision-making - The Hindu
-  https://news.google.com/rss/articles/CBMiywJBVV95cUxNYm91bUxQUmxUdFQ3YlBIY3RZbGlNd05FdDhxNmhFdWNZNmxqRzZMNUl5TnRLWWNxWXJud3ZBcUdha0o1ckZTOTc4UVJVNmoxY0I5b0thWHJYU1ZxN2dEc2NVN25FS3dsUHV3dHhRdnNZMmpBQjZnRzFURjhBNXhRQXdWY1JoOUhFcXpGV0QyY3llZ2hTTjk3eXExZXFPdmJRRHRLMm9GTTlxMzFIQVZtTkk2WUZYYlBIV2RuVkJhdlZlb2t5SnZfbktBVFN0Z0ZOTmNja0RtbkZoMDMydU82OGxEQWxtSlJMTktfODF1S3ZNMjZ4MkgweFRJTWZCd21aU3BRdm5MNFdlWDBrcUZEbnlmR2UyWGVhZjIxQnpiRXJvVDQ1amVOMWJ5ZFlwUG56X2JIOFVrUlFLTk0taTBuYXg3NnB5T29CSTJZ0gHSAkFVX3lxTFA5LUpkbjZITDZreEN3aHU0QU80ejhWMEZ1X3loVnl1YWZxTXdCam9HaXBqanlLM21nTzBJVlowQ2NQemhJM0doQU9zdzRuVTEwdWxGTDhpc0IzSHMzVzY1a3NNdVZVaXVuYnZxRUZkbDNSWkpSZHczbWN4LXNGNS04YWp1cXFlNjBhNUJ0MGFPQzllMlJrMFpBQy1mXzlDdk1feGZkMm8wV3RWTFBXRDFjN1ktZFhNcUNaMlFScS1OdEEyLU12U1hpWXJfOGRlRmZmNF9YY3dKbkpod1pYdV94RjY3TWw0VmtwY0JEbjgtM0k1U2FleGt2NHJ6RExTSlk2TW1UYzlxeHE4Tm5RZWRaNGt5RDBzYm1RdUJRUkFEbTdTYjNIbktHajVEenRBd1owdnpCcDNLbUFUQ2JOZlFaWmVfZzFyR2I3bE50b0YtX2V3?oc=5
+  Rahul Gandhi says Lok Sabha blocks his questions on Jantar Mantar police action and online censorship - FOEJ Media
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRDNEaWZBMDd3czlEUnF6VVF4ZnZ3MTRBNXlFM3RpNGV1clR6VVY1X000TkNZTDhMUFlIYVNQR01wc3JsZTVXUWx1OHFqT0JLOFlBLXp0Tm9rZDFmY1RjN1FnNm5fU3M?oc=5
+  matched: Jantar Mantar
+
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Delhi High Court to hear plea against closing Jantar Mantar for protests on October 13 - The Hindu
+  https://news.google.com/rss/articles/CBMizwFBVV95cUxNSDM0QXkwNzBodnYwTF9ucm9BNW1MOFJydmhzMms4SVJ6eXYtRnV3RVhQU0VJclF5YUJaWUJtcUU0bkZFMm1JWnNua21EQ1BsS05PdzFrSVFZOFJ1dWh4bHRTNk1palE0MEJwbXdueGNQT0FaVm9tU0NJdTk3X1BWQVZLLVhuOGRteXdPTElFVGctRlZzWXY2MGJnYS11bk12aVNBQ01xZVloanZZeFhBRjRyanNwVDI5SUVVLWFFVVhQVUVQYmZJa2hPTVR3cGM?oc=5
   matched: Jantar Mantar
 
 · [NEW_ITEM] News: facial recognition and the surveillance question
-  Delhi Police deploy AI-powered facial recognition units around Jantar Mantar - The Financial Express
-  https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcFlaYTFxNWZ5b0wtb0RTcThsVmhGUGV2ZGQ5bGtFd3g2QU9ORGFhMDFOYWlGS1VqU1FIeE54NS1rUHhKVGhrdzZvdjBjejNDWUMzOVhrWmlqaU96OWFrcy1xY0lXMEhIdGw1bWl1bUlSSEhVd2RMbXhjeFdPVTFKRThiWWVXcFVSa0tVaUtVdHhRTkV6MWtfWER6bGNNRmpOcUwwbXpERUp5MWVma3ZtUkpkV1ZZM1ZLOGQyMm1XNkFXY3R0SVJPbUJ5dXpVYkdhUVFr0gHaAUFVX3lxTFBaZ3QyXzk3c0p0cnBqOGVfOTJKRGlieGdIZm92TlhrNUhNVzc1Vm5MekpQa3JhX2xVbTJ5ZTQtZGtmNFRjWkZGSEt3MHBKNElpeWhlWTV1bklxaUFjRS12NVI1NWR2WlFCZGNwd3c0bExLaEZfd0RIVUhvRnQ3WWQ2NFByaDJqcEVNM0VtcFIzb25DV0lNektfeTMtUHV1NVU1VGpscWh2cUFfWmFRZjJsYjh4RVJUYmpmWDBYUXFGa2I2RjFiV1UxY2QxTXJGYXFsZlNjYm95R0VR?oc=5
-  matched: Jantar Mantar, facial recognition
+  Albania Turns to Facial Recognition Tech Amid Anti-Government Protests - Balkan Insight
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXFtd2xlUThCQkdGYmNwdXpDekhFbGEyM01VT2NXcWhtem5mRnQ1Z1BZOGFEbm9iTURxOWxXS3EzeHJfTXIwNVNGR1ppcmxzRy14S0EyWTgzTzBQSExCejFCVGtUQjNPSjVJLVVEeHVOMXlUR0lSaWh2YzJ4eGNhMVZqWng4dW1XR2Q1X0xlYzN2X1dqRzRFMjMwZGNVVVRSV2ozdFl5c056elVySEF2cw?oc=5
+  matched: facial recognition
+
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  SC Tags CPI(M) MP A.A. Rahim's Plea Against Delhi Police Use Of Facial Recognition During Student Protests - The Bar Bulletin
+  https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXFQcW55UWpqZk53alBENTJhNFlpLUdtcVZodVRmRWFYbHFJXzZUQjdjbjVzcnZhRWdJdHQ5MFNBU2c0NUJfVWFKZVlzN1pzbjY2UzlzY3VIOVlGXzktc1FHbXZZdlJDaTdGSXQtcEpSdWRnXzB0RUtvOEhpZUtUSkx4a1NNSXFnX01sd2Zqbw?oc=5
+  matched: facial recognition
+
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  Facial Recognition at Protests: Security or State Surveillance? - varindia
+  https://news.google.com/rss/articles/CBMilwFBVV95cUxOVkNNUlNzYWZodWhpb2pIa2xPemxzUGtsUjJmejBWWGY1T1BSYUdUMUwzODZkTUlOdTV4MWVOVWllRlVLQndJd2puUWZ3bURzTVhPWDQ4OFViZFdCU1ZTWVhtMnZUZVFxWFNpX2E1U2xwdURTM3hIcnBfVWI1azJpT2hPY1BrVWpTZDdtUjM4a1dhWHNOWHZv?oc=5
+  matched: facial recognition
+
+· [NEW_ITEM] News: facial recognition and the surveillance question
+  Richa Chadha shares make-up ‘hack’ to evade facial recognition during anti-CEC protests - Telegraph India
+  https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdU9nd05UV2J3eVkxLV84a09Rdld0ZGlyWTNhbFlfOU5VVEhiMC1MaG1ILTdrLW1ER09GNFdkTW1UWEJySTV6b3ZOV2hSWGV6anA2ZnFxTkJkcGxESGsxYndqd0NPdDJIOU5ZOFVBOHRUeXVLZ0V4MlVDRUwyVlJnQ1pMZE0wU0Z1Z1RBLXJYWDRoTGtoeEJENGh4dlBocTJmSVZmbnhNazB5OWlBU1JIekZfaFlhMUhBNmItVG9PWEZGT1VZVnRPUHA2RUwxdUpISjk2OG1mVG9YZ9IB3wFBVV95cUxObEs2OGdJR3NKenQzSi1UY3FiWUhqZ1VKVkhIZy1vNnRSMzdCRWlKbzhFZTB1Wk9JT1lJMlJVaFZlblQ4dllJN21UeUM3QWlxYTZ5S29SMjJtS3FicDRHVC1BR0VEVG9RVU1uQm9VWHMydzBJWXVHUWNpd1VDTU9SR3JFS1otdWFSNmdsMHlOUnMxR3BUMjFQT2FaZkdsaEM2VUxyTDZPWmJMbmFVbkhDWC1SS2JpeUEzWTBCOXB6MjUyXzhIOERyajJnRWZzaFMtTVVLNkNSTnBYOEtCYjRF?oc=5
+  matched: facial recognition
 

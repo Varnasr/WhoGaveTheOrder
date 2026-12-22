@@ -3,10 +3,19 @@
   <title>WhoGaveTheOrder.in: changes to the record</title>
   <subtitle>Every record that has been added, moved between states, or edited.</subtitle>
   <id>tag:whogavetheorder.in,2026:feed</id>
-  <updated>2026-12-19T08:17:46Z</updated>
+  <updated>2026-12-21T09:21:43Z</updated>
   <link href="https://www.whogavetheorder.in/"/>
   <link rel="self" href="https://www.whogavetheorder.in/feed.xml"/>
   <rights>Reuse with attribution</rights>
+  <entry>
+    <title>3 records edited</title>
+    <id>tag:whogavetheorder.in,2026:change/31553d4f16</id>
+    <updated>2026-12-21T09:21:43Z</updated>
+    <link href="https://www.whogavetheorder.in/changes.html#31553d4f16"/>
+    <content type="html">
+      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0383: Drishti IAS current affairs, 2 January 2025&lt;/li&gt;&lt;li&gt;Edited Source SRC-0390: Hindustan Times (Pramod Giri), 23 September 2018&lt;/li&gt;&lt;li&gt;Edited Source SRC-0391: NDTV, 23 September 2018&lt;/li&gt;&lt;/ul&gt;
+    </content>
+  </entry>
   <entry>
     <title>4 records edited</title>
     <id>tag:whogavetheorder.in,2026:change/dd94913b0b</id>
@@ -446,15 +455,6 @@
     <link href="https://www.whogavetheorder.in/changes.html#4c90fb9f08"/>
     <content type="html">
       &lt;ul&gt;&lt;li&gt;Edited Source SRC-0191: The Leaflet&lt;/li&gt;&lt;li&gt;Edited Source SRC-0203: SCC Online Times&lt;/li&gt;&lt;li&gt;Edited Source SRC-0204: The Caravan&lt;/li&gt;&lt;li&gt;Edited Source SRC-0205: ETV Bharat&lt;/li&gt;&lt;li&gt;Edited Source SRC-0206: WION&lt;/li&gt;&lt;li&gt;Edited Source SRC-0207: Sabrang India&lt;/li&gt;&lt;li&gt;Edited Source SRC-0208: The Quint&lt;/li&gt;&lt;/ul&gt;
-    </content>
-  </entry>
-  <entry>
-    <title>6 records edited</title>
-    <id>tag:whogavetheorder.in,2026:change/1d2b6c01fc</id>
-    <updated>2026-10-29T08:49:08Z</updated>
-    <link href="https://www.whogavetheorder.in/changes.html#1d2b6c01fc"/>
-    <content type="html">
-      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0186: Delhi High Court judgment of 5 October 2026 in W.P.(C) 13468/2019 and connected matters, copy hosted by Verdictum (not the court&apos;s own site)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0197: Maktoob&lt;/li&gt;&lt;li&gt;Edited Source SRC-0199: The Leaflet&lt;/li&gt;&lt;li&gt;Edited Source SRC-0200: Scroll.in&lt;/li&gt;&lt;li&gt;Edited Source SRC-0201: The Wire&lt;/li&gt;&lt;li&gt;Edited Source SRC-0202: The Leaflet&lt;/li&gt;&lt;/ul&gt;
     </content>
   </entry>
 </feed>
