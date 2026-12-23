@@ -5,6 +5,30 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "06e5f6f3fc",
+    "date": "2026-12-22T09:21:24Z",
+    "subject": "Sweep log and archived copies for 2026-12-22 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0396",
+        "kind": "Source",
+        "title": "Law Trend, 3 April 2024",
+        "state": null,
+        "url": "https://lawtrend.in/calcutta-high-court-directs-state-government-to-transfer-darivit-high-school-violence-case-to-nia",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260617165032/https://lawtrend.in/calcutta-high-court-directs-state-government-to-transfer-darivit-high-school-violence-case-to-nia/"
+          }
+        ]
+      }
+    ],
+    "summary": "1 record edited"
+  },
+  {
     "commit": "31553d4f16",
     "date": "2026-12-21T09:21:43Z",
     "subject": "Sweep log and archived copies for 2026-12-21 [skip ci]",
@@ -28035,29 +28059,5 @@ WGO.changes = [
     "removed": [],
     "changed": [],
     "summary": "11 records added"
-  },
-  {
-    "commit": "68cb0fc2c3",
-    "date": "2026-09-21T08:06:55Z",
-    "subject": "Sweep log and archived copies for 2026-09-21 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0082",
-        "kind": "Source",
-        "title": "India Code",
-        "state": null,
-        "url": "https://indiacode.gov.in/handle/123456789/568086",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260920075113/https://indiacode.gov.in/handle/123456789/568086"
-          }
-        ]
-      }
-    ],
-    "summary": "1 record edited"
   }
 ];
