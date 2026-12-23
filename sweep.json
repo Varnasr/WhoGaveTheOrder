@@ -1,94 +1,37 @@
 {
   "run": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "targets": 9,
-    "findings": 6,
+    "findings": 1,
     "outcomes": {
-      "nothing-published": 1,
+      "matched": 1,
       "changed-no-match": 2,
       "ok": 6
     }
   },
   "findings": [
     {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Rahul Gandhi says Lok Sabha blocks his questions on Jantar Mantar police action and online censorship - FOEJ Media",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRDNEaWZBMDd3czlEUnF6VVF4ZnZ3MTRBNXlFM3RpNGV1clR6VVY1X000TkNZTDhMUFlIYVNQR01wc3JsZTVXUWx1OHFqT0JLOFlBLXp0Tm9rZDFmY1RjN1FnNm5fU3M?oc=5",
-      "date": "Tue, 22 Dec 2026 01:24:55 GMT",
+      "kind": "CHANGED_MATCH",
+      "target": "delhi-hc-causelist",
+      "label": "Delhi High Court cause list for today",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_23.12.2026.pdf",
       "terms": [
-        "Jantar Mantar"
+        "Jawaharlal Nehru University"
       ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi High Court to hear plea against closing Jantar Mantar for protests on October 13 - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSDM0QXkwNzBodnYwTF9ucm9BNW1MOFJydmhzMms4SVJ6eXYtRnV3RVhQU0VJclF5YUJaWUJtcUU0bkZFMm1JWnNua21EQ1BsS05PdzFrSVFZOFJ1dWh4bHRTNk1palE0MEJwbXdueGNQT0FaVm9tU0NJdTk3X1BWQVZLLVhuOGRteXdPTElFVGctRlZzWXY2MGJnYS11bk12aVNBQ01xZVloanZZeFhBRjRyanNwVDI5SUVVLWFFVVhQVUVQYmZJa2hPTVR3cGM?oc=5",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar"
+      "snippets": [
+        "removed])(RESPONDENT) 6 W.P.(C)-839/2019 CM APPL. 3798/2019 CM APPL. 21034/2019 MS. A AND ORS. V/s JAWAHARLAL NEHRU UNIVERSITY AND ORS. VRINDA GROVER, GINNY J RAUTRAY OTHER DETAILS OF ADVOCATES: VRINDA GROVER()([phone removed])(PETITIONER) VRINDA GROVER()(6)(PETITIONER) 7 W.P.(C)-4576/"
       ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-frt",
-      "label": "News: facial recognition and the surveillance question",
-      "title": "Albania Turns to Facial Recognition Tech Amid Anti-Government Protests - Balkan Insight",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXFtd2xlUThCQkdGYmNwdXpDekhFbGEyM01VT2NXcWhtem5mRnQ1Z1BZOGFEbm9iTURxOWxXS3EzeHJfTXIwNVNGR1ppcmxzRy14S0EyWTgzTzBQSExCejFCVGtUQjNPSjVJLVVEeHVOMXlUR0lSaWh2YzJ4eGNhMVZqWng4dW1XR2Q1X0xlYzN2X1dqRzRFMjMwZGNVVVRSV2ozdFl5c056elVySEF2cw?oc=5",
-      "date": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "terms": [
-        "facial recognition"
-      ],
-      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-frt",
-      "label": "News: facial recognition and the surveillance question",
-      "title": "SC Tags CPI(M) MP A.A. Rahim's Plea Against Delhi Police Use Of Facial Recognition During Student Protests - The Bar Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXFQcW55UWpqZk53alBENTJhNFlpLUdtcVZodVRmRWFYbHFJXzZUQjdjbjVzcnZhRWdJdHQ5MFNBU2c0NUJfVWFKZVlzN1pzbjY2UzlzY3VIOVlGXzktc1FHbXZZdlJDaTdGSXQtcEpSdWRnXzB0RUtvOEhpZUtUSkx4a1NNSXFnX01sd2Zqbw?oc=5",
-      "date": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "terms": [
-        "facial recognition"
-      ],
-      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-frt",
-      "label": "News: facial recognition and the surveillance question",
-      "title": "Facial Recognition at Protests: Security or State Surveillance? - varindia",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVkNNUlNzYWZodWhpb2pIa2xPemxzUGtsUjJmejBWWGY1T1BSYUdUMUwzODZkTUlOdTV4MWVOVWllRlVLQndJd2puUWZ3bURzTVhPWDQ4OFViZFdCU1ZTWVhtMnZUZVFxWFNpX2E1U2xwdURTM3hIcnBfVWI1azJpT2hPY1BrVWpTZDdtUjM4a1dhWHNOWHZv?oc=5",
-      "date": "Wed, 04 Nov 2026 08:00:00 GMT",
-      "terms": [
-        "facial recognition"
-      ],
-      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-frt",
-      "label": "News: facial recognition and the surveillance question",
-      "title": "Richa Chadha shares make-up ‘hack’ to evade facial recognition during anti-CEC protests - Telegraph India",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdU9nd05UV2J3eVkxLV84a09Rdld0ZGlyWTNhbFlfOU5VVEhiMC1MaG1ILTdrLW1ER09GNFdkTW1UWEJySTV6b3ZOV2hSWGV6anA2ZnFxTkJkcGxESGsxYndqd0NPdDJIOU5ZOFVBOHRUeXVLZ0V4MlVDRUwyVlJnQ1pMZE0wU0Z1Z1RBLXJYWDRoTGtoeEJENGh4dlBocTJmSVZmbnhNazB5OWlBU1JIekZfaFlhMUhBNmItVG9PWEZGT1VZVnRPUHA2RUwxdUpISjk2OG1mVG9YZ9IB3wFBVV95cUxObEs2OGdJR3NKenQzSi1UY3FiWUhqZ1VKVkhIZy1vNnRSMzdCRWlKbzhFZTB1Wk9JT1lJMlJVaFZlblQ4dllJN21UeUM3QWlxYTZ5S29SMjJtS3FicDRHVC1BR0VEVG9RVU1uQm9VWHMydzBJWXVHUWNpd1VDTU9SR3JFS1otdWFSNmdsMHlOUnMxR3BUMjFQT2FaZkdsaEM2VUxyTDZPWmJMbmFVbkhDWC1SS2JpeUEzWTBCOXB6MjUyXzhIOERyajJnRWZzaFMtTVVLNkNSTnBYOEtCYjRF?oc=5",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "facial recognition"
-      ],
-      "note": "OQ-034 asks what database was matched against and whether a private company processed the data. Both are live questions before the Supreme Court."
+      "method": "pdf-text",
+      "note": "The listing carries the cause title, the connected matters and the bench. This is how PROC-DEL-002 was established, and it is where the 11 September 2026 hearing will appear."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_22.12.2026.pdf",
-      "status": 404,
-      "outcome": "nothing-published"
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_23.12.2026.pdf",
+      "status": 200,
+      "method": "pdf-text",
+      "outcome": "matched"
     },
     {
       "id": "delhi-hc-judgments",
@@ -117,7 +60,7 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 18,
+      "items": 16,
       "matched": 0
     },
     {
@@ -126,7 +69,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 2
+      "matched": 0
     },
     {
       "id": "news-cases",
@@ -142,7 +85,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 4
+      "matched": 0
     },
     {
       "id": "news-bihar",
