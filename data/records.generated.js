@@ -3959,8 +3959,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.etvbharat.com/en/bharat/teacher-candidates-lathi-charged-in-patna-protest-against-delay-in-tre-4-advertisement-enn26050803994",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261222091830/https://www.etvbharat.com/en/bharat/teacher-candidates-lathi-charged-in-patna-protest-against-delay-in-tre-4-advertisement-enn26050803994",
+    "archivedOn": "2026-12-24",
     "sha256": null,
     "originatesFrom": null
   },
@@ -4025,8 +4025,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.livelaw.in/amp/high-court/calcutta-high-court/calcutta-high-court-darivit-firing-incident-nia-probe-228457",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261223085937/https://www.livelaw.in/amp/high-court/calcutta-high-court/calcutta-high-court-darivit-firing-incident-nia-probe-228457",
+    "archivedOn": "2026-12-24",
     "sha256": null,
     "originatesFrom": "Calcutta High Court judgment of 10 May 2023"
   },
@@ -4058,8 +4058,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://bengalinfo.com/newsdetail.php?newsid=454167",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20261222092029/https://bengalinfo.com/newsdetail.php?newsid=454167",
+    "archivedOn": "2026-12-24",
     "sha256": null,
     "originatesFrom": "Times of India, 7 January 2026"
   },

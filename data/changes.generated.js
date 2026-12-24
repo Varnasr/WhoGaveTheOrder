@@ -5,6 +5,44 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "2287eb806e",
+    "date": "2026-12-24T04:54:40Z",
+    "subject": "Record the Supreme Court hearing of 2 December 2026 on the Enquiry Committee (#132)",
+    "added": [
+      {
+        "id": "PROC-SC-026",
+        "kind": "Evidence",
+        "title": "On 2 December 2026 the amicus curiae told a Supreme Court bench of Justice Joymalya Bagchi and Justice V. Mohana that the High Powered Enquiry Committee had rec",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-026"
+      },
+      {
+        "id": "SRC-1132",
+        "kind": "Source",
+        "title": "The Telegraph (Our Bureau), 3 Dec 2026",
+        "state": null,
+        "url": "https://www.telegraphindia.com/india/jantar-mantar-protests-supreme-court-inquiry-panel-receives-only-two-complaints-prnt/cid/2192436"
+      },
+      {
+        "id": "SRC-1133",
+        "kind": "Source",
+        "title": "LawBeat (Aishwarya Iyer), 2 Dec 2026",
+        "state": null,
+        "url": "https://lawbeat.in/top-stories/neet-protests-hpec-informs-supreme-court-only-two-protestors-have-made-complaints-on-police-excesses-1657259"
+      },
+      {
+        "id": "OQ-068",
+        "kind": "Question",
+        "title": "What is the exact date of the Supreme Court's next hearing in Shailendra Mani Tripathi v. Union of India, and has the High Powered Enquiry Committee filed its first report by then?",
+        "state": "UNANSWERED",
+        "url": "incident/jantar-mantar.html#OQ-068"
+      }
+    ],
+    "removed": [],
+    "changed": [],
+    "summary": "4 records added"
+  },
+  {
     "commit": "06e5f6f3fc",
     "date": "2026-12-22T09:21:24Z",
     "subject": "Sweep log and archived copies for 2026-12-22 [skip ci]",
