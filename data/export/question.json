@@ -652,5 +652,15 @@
     "incidentId": "INC-0001",
     "level": null,
     "evidenceIds": []
+  },
+  {
+    "id": "OQ-068",
+    "kind": "Question",
+    "title": "What is the exact date of the Supreme Court's next hearing in Shailendra Mani Tripathi v. Union of India, and has the High Powered Enquiry Committee filed its first report by then?",
+    "state": "UNANSWERED",
+    "url": "https://www.whogavetheorder.in/incident/jantar-mantar.html#OQ-068",
+    "incidentId": "INC-0001",
+    "level": null,
+    "evidenceIds": []
   }
 ]

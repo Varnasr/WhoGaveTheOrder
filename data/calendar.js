@@ -42,6 +42,27 @@ WGO.CALENDAR_KINDS = {
 
 WGO.calendar = [
   {
+    id: 'CAL-0010',
+    date: '2026-12-02',
+    kind: 'court-hearing',
+    title: 'Supreme Court hears the Committee\'s progress: two complaints, no report yet',
+    place: 'Supreme Court of India',
+    what: 'A bench of Justice Joymalya Bagchi and Justice V. Mohana was told that the High Powered Enquiry Committee had received only two complaints from protesters, that one of the two complainants had recorded a statement, and that several police personnel had. The Committee had not filed its preliminary report because it was waiting for a server to hold the evidence. The bench adjourned the matter to the second week of January 2027.',
+    incidentIds: ['INC-0001'],
+    evidenceIds: ['PROC-SC-026'],
+    dateNote: 'The date is the hearing date as The Telegraph and LawBeat report it. The date of the next hearing is given only as the second week of January 2027 and is not listed here until it is fixed (OQ-068). The order of 2 December has not been read.',
+    quotes: [
+      {
+        outlet: 'The Telegraph',
+        text: 'only two complaints had been received till date despite advertisements being published in around 149 English and regional newspapers besides the electronic media.'
+      },
+      {
+        outlet: 'The Telegraph',
+        text: 'The bench adjourned the matter for further hearing to the second week of January.'
+      }
+    ]
+  },
+  {
     id: 'CAL-0009',
     date: '2026-10-29',
     time: 'Proceedings from 11 am. Walk-in hours for the public, 11.30 am to 3 pm.',

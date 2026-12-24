@@ -12072,6 +12072,28 @@ WGO.importedSources = [
     "originatesFrom": "PTI, citing officials"
   },
   {
+    "id": "SRC-1132",
+    "name": "The Telegraph (Our Bureau), 3 Dec 2026",
+    "kind": "SECONDARY",
+    "url": "https://www.telegraphindia.com/india/jantar-mantar-protests-supreme-court-inquiry-panel-receives-only-two-complaints-prnt/cid/2192436",
+    "retrievedOn": "2026-12-24",
+    "archiveUrl": null,
+    "archivedOn": null,
+    "sha256": null,
+    "originatesFrom": "The newspaper's own report of the hearing of 2 December 2026"
+  },
+  {
+    "id": "SRC-1133",
+    "name": "LawBeat (Aishwarya Iyer), 2 Dec 2026",
+    "kind": "SECONDARY",
+    "url": "https://lawbeat.in/top-stories/neet-protests-hpec-informs-supreme-court-only-two-protestors-have-made-complaints-on-police-excesses-1657259",
+    "retrievedOn": "2026-12-24",
+    "archiveUrl": null,
+    "archivedOn": null,
+    "sha256": null,
+    "originatesFrom": "The outlet's own report of the hearing of 2 December 2026"
+  },
+  {
     "id": "SRC-0056",
     "name": "India Code",
     "kind": "PRIMARY",
@@ -37803,6 +37825,25 @@ WGO.importedEvidence = [
     "relatedIds": [],
     "accessNote": "",
     "volatility": "high"
+  },
+  {
+    "id": "PROC-SC-026",
+    "title": "On 2 December 2026 the amicus curiae told a Supreme Court bench of Justice Joymalya Bagchi and Justice V. Mohana that the High Powered Enquiry Committee had rec",
+    "type": "COURT_DOCUMENT",
+    "verification": "CORROBORATED",
+    "incidentId": "INC-0001",
+    "dateOfItem": null,
+    "dateAdded": "2026-12-24",
+    "sourceIds": [
+      "SRC-1132",
+      "SRC-1133"
+    ],
+    "origin": "",
+    "establishes": "Two outlets, each reporting the hearing itself, agree on the number of complaints, the one statement, the 149 newspapers, the three days of sittings and the server. The order of 2 December has not been read, so this record states what the amicus is reported to have told the court and what the bench is reported to have done, not what the order says. The date of the adjournment is given only as the second week of January 2027 (OQ-068). The two outlets differ on one point: The Telegraph says the court on 5 November asked the Committee to report within a month, while LawBeat says that after the Action Taken Report of 31 October the court directed the first fact-finding report within one month and gives no date for the direction. This record therefore does not state the date of the one-month direction. By either account the month had passed before 2 December. The Telegraph also reports that on 5 November the bench accepted the resignation of L.R. Bishnoi, a Committee member whose credentials the petitioners had questioned over his alleged proximity to a senior central officer; that is one source for that point and is not recorded as a separate fact here. The report says nothing about who authorised any force.",
+    "doesNotEstablish": "",
+    "relatedIds": [],
+    "accessNote": "",
+    "volatility": "high"
   }
 ];
 
@@ -39615,6 +39656,23 @@ WGO.importedQuestions = [
     "evidenceIds": [],
     "blocks": [
       "PROC-SC-025"
+    ],
+    "category": "legal_proceeding"
+  },
+  {
+    "id": "OQ-068",
+    "incidentId": "INC-0001",
+    "text": "What is the exact date of the Supreme Court's next hearing in Shailendra Mani Tripathi v. Union of India, and has the High Powered Enquiry Committee filed its first report by then?",
+    "priority": "TIME_CRITICAL",
+    "whyItMatters": "PROC-SC-026 records the adjournment only as the second week of January 2027, and records that the first report was still awaited on 2 December 2026. The archive cannot list the hearing on its events page without a date, and cannot say whether the Committee has reported until the hearing happens. The Court's order of 2 December has not been read.",
+    "lawfulRoute": "Read the order of 2 December 2026 and the cause list on the Supreme Court's website (sci.gov.in), or ask the amicus curiae or counsel in the matter.",
+    "state": "UNANSWERED",
+    "wants": [
+      "Read the order of 2 December 2026 and the cause list on the Supreme Court's website (sci.gov.in), or ask the amicus curiae or counsel in the matter."
+    ],
+    "evidenceIds": [],
+    "blocks": [
+      "PROC-SC-026"
     ],
     "category": "legal_proceeding"
   }

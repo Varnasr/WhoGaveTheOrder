@@ -5,6 +5,68 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "00f3016618",
+    "date": "2026-12-24T04:47:44Z",
+    "subject": "File the open question under the Delhi incident",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "OQ-068",
+        "kind": "Question",
+        "title": "What is the exact date of the Supreme Court's next hearing in Shailendra Mani Tripathi v. Union of India, and has the High Powered Enquiry Committee filed its first report by then?",
+        "state": "UNANSWERED",
+        "url": "incident/jantar-mantar.html#OQ-068",
+        "fields": [
+          {
+            "field": "incidentId",
+            "from": null,
+            "to": "INC-0001"
+          }
+        ]
+      }
+    ],
+    "summary": "1 record edited"
+  },
+  {
+    "commit": "400d1496e6",
+    "date": "2026-12-24T04:43:46Z",
+    "subject": "Record the Supreme Court hearing of 2 December 2026 on the Enquiry Committee",
+    "added": [
+      {
+        "id": "PROC-SC-026",
+        "kind": "Evidence",
+        "title": "On 2 December 2026 the amicus curiae told a Supreme Court bench of Justice Joymalya Bagchi and Justice V. Mohana that the High Powered Enquiry Committee had rec",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-026"
+      },
+      {
+        "id": "SRC-1132",
+        "kind": "Source",
+        "title": "The Telegraph (Our Bureau), 3 Dec 2026",
+        "state": null,
+        "url": "https://www.telegraphindia.com/india/jantar-mantar-protests-supreme-court-inquiry-panel-receives-only-two-complaints-prnt/cid/2192436"
+      },
+      {
+        "id": "SRC-1133",
+        "kind": "Source",
+        "title": "LawBeat (Aishwarya Iyer), 2 Dec 2026",
+        "state": null,
+        "url": "https://lawbeat.in/top-stories/neet-protests-hpec-informs-supreme-court-only-two-protestors-have-made-complaints-on-police-excesses-1657259"
+      },
+      {
+        "id": "OQ-068",
+        "kind": "Question",
+        "title": "What is the exact date of the Supreme Court's next hearing in Shailendra Mani Tripathi v. Union of India, and has the High Powered Enquiry Committee filed its first report by then?",
+        "state": "UNANSWERED",
+        "url": "incident/.html#OQ-068"
+      }
+    ],
+    "removed": [],
+    "changed": [],
+    "summary": "4 records added"
+  },
+  {
     "commit": "06e5f6f3fc",
     "date": "2026-12-22T09:21:24Z",
     "subject": "Sweep log and archived copies for 2026-12-22 [skip ci]",
@@ -27972,92 +28034,5 @@ WGO.changes = [
       }
     ],
     "summary": "32 records added · 2 states changed · 3 records edited"
-  },
-  {
-    "commit": "bce7c7ee77",
-    "date": "2026-09-23T02:04:41Z",
-    "subject": "Record the one order in this story whose author has a name (#33)",
-    "added": [
-      {
-        "id": "INC-DEL-007",
-        "kind": "Evidence",
-        "title": "The Union Home Secretary ordered the suspension of mobile internet services, all technologies, within a 1.5 kilometre radius of Jantar Mantar, New Delhi, from 1",
-        "state": "CORROBORATED",
-        "url": "evidence.html?id=INC-DEL-007"
-      },
-      {
-        "id": "PROC-SC-011",
-        "kind": "Evidence",
-        "title": "By an order reported dated 10 September 2026, a three-judge bench headed by the Chief Justice of India, Surya Kant, declined to reconstitute the High Powered En",
-        "state": "REPORTED",
-        "url": "evidence.html?id=PROC-SC-011"
-      },
-      {
-        "id": "INC-BIH-006",
-        "kind": "Evidence",
-        "title": "Accounts of the PUCL Bihar public hearing of 22 August 2026 disagree on how many people deposed and on one panel member's name. INC-BIH-005 records 19 deponents",
-        "state": "DISPUTED",
-        "url": "evidence.html?id=INC-BIH-006"
-      },
-      {
-        "id": "SRC-0085",
-        "kind": "Source",
-        "title": "Communications Today",
-        "state": null,
-        "url": "https://www.communicationstoday.co.in/govt-orders-mobile-internet-services-suspension-near-jantar-mantar/"
-      },
-      {
-        "id": "SRC-0086",
-        "kind": "Source",
-        "title": "Deccan Herald",
-        "state": null,
-        "url": "https://www.deccanherald.com/india/delhi/in-the-interest-of-public-safety-mha-suspends-mobile-internet-services-within-15-km-radius-of-jantar-mantar-till-midnight-4084755"
-      },
-      {
-        "id": "SRC-0087",
-        "kind": "Source",
-        "title": "National Herald",
-        "state": null,
-        "url": "https://www.nationalheraldindia.com/national/neet-ug-protests-sc-retains-panel-probing-pellet-guns-violence-and-harassment-of-women"
-      },
-      {
-        "id": "SRC-0088",
-        "kind": "Source",
-        "title": "Free Press Journal",
-        "state": null,
-        "url": "https://www.freepressjournal.in/education/sc-rejects-plea-to-reconstitute-police-excesses-panel-directs-probe-into-pellet-guns-violence-against-protesters"
-      },
-      {
-        "id": "SRC-0089",
-        "kind": "Source",
-        "title": "LawChakra",
-        "state": null,
-        "url": "https://lawchakra.in/supreme-court/pellet-guns-police-surveillance-supreme-court-told-constitutional-questions-from-student-protests-are-outside-committees-remit/"
-      },
-      {
-        "id": "SRC-0090",
-        "kind": "Source",
-        "title": "BiharWatch",
-        "state": null,
-        "url": "https://www.biharwatch.in/2026/08/thirteen-types-of-state.html"
-      },
-      {
-        "id": "SRC-0091",
-        "kind": "Source",
-        "title": "Internet Freedom Foundation",
-        "state": null,
-        "url": "https://internetfreedom.in/iff-condemns-the-internet-shutdown-in-parts-of-central-delhi-no-suspension-order-has-been-made-public/"
-      },
-      {
-        "id": "OQ-054",
-        "kind": "Question",
-        "title": "Were any of the July 2026 telecommunications suspension orders for Central Delhi published, and if so where; and does the confidential witness portal directed by the Supreme Court on 10 September 2026 now exist, at what address?",
-        "state": "UNANSWERED",
-        "url": "incident/jantar-mantar.html#OQ-054"
-      }
-    ],
-    "removed": [],
-    "changed": [],
-    "summary": "11 records added"
   }
 ];
