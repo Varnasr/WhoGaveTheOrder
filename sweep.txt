@@ -1,17 +1,22 @@
-Sweep 2026-12-23: 9 targets, 117 watch terms.
-  matched            delhi-hc-causelist
+Sweep 2026-12-24: 9 targets, 117 watch terms.
+  nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
   changed-no-match   nhrc-press
   ok                 eparlib  20 item(s), 0 matched
-  ok                 barandbench  16 item(s), 0 matched
-  ok                 news-delhi  100 item(s), 0 matched
+  ok                 barandbench  12 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 1 matched
   ok                 news-cases  48 item(s), 0 matched
   ok                 news-frt  100 item(s), 0 matched
-  ok                 news-bihar  100 item(s), 0 matched
+  unreachable        news-bihar
 
-1 thing(s) to look at:
+2 thing(s) to look at:
 
-· [CHANGED_MATCH] Delhi High Court cause list for today
-  https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_23.12.2026.pdf
-  matched: Jawaharlal Nehru University
+· [NEW_ITEM] News: Jantar Mantar and the police action
+  Supreme Court Seeks Centre’s Reply on Jantar Mantar De-notification - The Bar Bulletin
+  https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlFGV3NDMEYxLVBfMFVNZm9yeHFmMm9nUTdtV0t2Y0NjNUdSUnNyV3g5YkpTQTV5RWd0UXFfTjI2ZXg0YnpEV1dXTzJEOWVCRllhSnpQT0JBU0JyVmNubUhkcm9EWHJfYVJIWDNJX1NQcjVUdmRhLW9Nc3R2ZWtkSXdQVHJ4Ry1faFBreA?oc=5
+  matched: Jantar Mantar
+
+· [UNREACHABLE] News: the Bihar incidents
+  https://news.google.com/rss/search?q=(Patna+OR+Katihar+OR+Munger)+(lathi+OR+police+action+OR+protest)+students&hl=en-IN&gl=IN&ceid=IN:en
+  HTTP 429
 
