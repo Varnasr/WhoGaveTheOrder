@@ -39661,7 +39661,7 @@ WGO.importedQuestions = [
   },
   {
     "id": "OQ-068",
-    "incidentId": null,
+    "incidentId": "INC-0001",
     "text": "What is the exact date of the Supreme Court's next hearing in Shailendra Mani Tripathi v. Union of India, and has the High Powered Enquiry Committee filed its first report by then?",
     "priority": "TIME_CRITICAL",
     "whyItMatters": "PROC-SC-026 records the adjournment only as the second week of January 2027, and records that the first report was still awaited on 2 December 2026. The archive cannot list the hearing on its events page without a date, and cannot say whether the Committee has reported until the hearing happens. The Court's order of 2 December has not been read.",
