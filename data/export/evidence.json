@@ -21337,5 +21337,21 @@
       "SRC-1128",
       "SRC-1129"
     ]
+  },
+  {
+    "id": "PROC-SC-026",
+    "kind": "Evidence",
+    "title": "On 2 December 2026 the amicus curiae told a Supreme Court bench of Justice Joymalya Bagchi and Justice V. Mohana that the High Powered Enquiry Committee had rec",
+    "state": "CORROBORATED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-SC-026",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0001",
+    "dateOfItem": null,
+    "establishes": "Two outlets, each reporting the hearing itself, agree on the number of complaints, the one statement, the 149 newspapers, the three days of sittings and the server. The order of 2 December has not been read, so this record states what the amicus is reported to have told the court and what the bench is reported to have done, not what the order says. The date of the adjournment is given only as the second week of January 2027 (OQ-068). The two outlets differ on one point: The Telegraph says the court on 5 November asked the Committee to report within a month, while LawBeat says that after the Action Taken Report of 31 October the court directed the first fact-finding report within one month and gives no date for the direction. This record therefore does not state the date of the one-month direction. By either account the month had passed before 2 December. The Telegraph also reports that on 5 November the bench accepted the resignation of L.R. Bishnoi, a Committee member whose credentials the petitioners had questioned over his alleged proximity to a senior central officer; that is one source for that point and is not recorded as a separate fact here. The report says nothing about who authorised any force.",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1132",
+      "SRC-1133"
+    ]
   }
 ]
