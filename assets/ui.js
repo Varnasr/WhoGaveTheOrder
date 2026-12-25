@@ -566,6 +566,7 @@
               '<li>' + fl('investigations.html', 'Investigations') + '</li>' +
               '<li>' + fl('evidence.html', 'Evidence library') + '</li>' +
               '<li>' + fl('events.html', 'Events') + '</li>' +
+              '<li>' + fl('year-2026.html', '2026 in the record') + '</li>' +
               '<li>' + fl('others.html', 'Others are investigating') + '</li>' +
             '</ul></div>' +
             '<div><h4>' + ui.esc(ui.t('footer.archive', 'The archive')) + '</h4><ul>' +

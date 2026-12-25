@@ -9,8 +9,8 @@
     "state": "UNDER_INVESTIGATION",
     "stateLabel": "under investigation",
     "order": "No order has been found",
-    "count": 31,
-    "hash": "2ef536b42adb855d"
+    "count": 34,
+    "hash": "0ebb289897cc52a8"
   },
   {
     "v": 2,
@@ -74,8 +74,8 @@
     "state": "REPORTED",
     "stateLabel": "reported",
     "order": "No order has been found",
-    "count": 18,
-    "hash": "926596517c815f8c"
+    "count": 19,
+    "hash": "dd7968da87336ec7"
   },
   {
     "v": 2,
@@ -1049,8 +1049,8 @@
     "state": "CORROBORATED",
     "stateLabel": "corroborated",
     "order": "No order has been found",
-    "count": 17,
-    "hash": "63ed31354af057c8"
+    "count": 21,
+    "hash": "2425e9c151aa904a"
   },
   {
     "v": 2,
@@ -1166,8 +1166,8 @@
     "state": "REPORTED",
     "stateLabel": "reported",
     "order": "No order has been found",
-    "count": 7,
-    "hash": "cb92e826fd6c10e2"
+    "count": 10,
+    "hash": "b8385ed295160ca6"
   },
   {
     "v": 2,
@@ -1389,6 +1389,19 @@
     "order": "",
     "count": 0,
     "hash": "e8eac8c73bae9a03"
+  },
+  {
+    "v": 2,
+    "kind": "page",
+    "name": "year-2026",
+    "file": "og/year-2026.png",
+    "title": "2026 in the record",
+    "line": "The 2026 incidents on file, month by month: police force, detentions and cases against protesters in India, with court dates and what officials were asked.",
+    "state": null,
+    "stateLabel": "",
+    "order": "",
+    "count": 0,
+    "hash": "83fc22896263c211"
   },
   {
     "v": 2,

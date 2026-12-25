@@ -1374,3 +1374,71 @@ blockquote.official { border-left: 4px solid var(--brand-blue); }
   .masthead__bar { padding: 0.5rem 0 0.55rem; gap: 0.35rem 0.75rem; }
 }
 @media (max-width: 359px) { .notice-bar__brief { white-space: normal; } }
+
+/* --- The year page -------------------------------------------------------- *
+   One square is one incident. The three kinds differ in fill (solid, tinted,
+   open with a dashed edge) as well as in colour, and none of them borrows an
+   evidence-state colour. The columns share the width of the page at every
+   size, so the twelve months fit a phone without scrolling sideways. */
+.year-key { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-bottom: 1.25rem; font-size: 0.875rem; }
+.year-key li { display: flex; align-items: center; gap: 0.5rem; }
+.year-key .year-mark, .year-head .year-mark { width: 1rem; height: 1rem; flex: none; }
+.year-mark {
+  display: flex; align-items: center; justify-content: center;
+  border: 2px solid var(--brand-blue-ink); border-radius: 0;
+  font-family: var(--mono); font-size: 0.75rem; font-weight: 700; line-height: 1;
+  text-decoration: none;
+}
+.year-mark--force { background: var(--brand-blue-ink); color: var(--paper); }
+.year-mark--detentions { background: var(--brand-blue-soft); color: var(--brand-blue-ink); }
+.year-mark--cases { background: transparent; border-style: dashed; color: var(--brand-blue-ink); }
+.year-mark--other { background: transparent; border-color: var(--ink-3); color: var(--ink-2); }
+a.year-mark:hover, a.year-mark:focus-visible { background: var(--ink); border-color: var(--ink); border-style: solid; color: var(--paper); }
+.year-months {
+  list-style: none; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 0 clamp(2px, 0.8vw, 0.75rem); align-items: end;
+  border-bottom: 1px solid var(--rule-strong);
+}
+.year-month { display: flex; flex-direction: column-reverse; min-width: 0; }
+.year-month ul { list-style: none; display: flex; flex-direction: column-reverse; gap: 3px; padding-bottom: 6px; }
+.year-month .year-mark { height: clamp(1.6rem, 4vw, 2.25rem); }
+.year-month__name {
+  border-top: 3px solid var(--brand-blue-ink); padding: 0.4rem 0; text-align: center;
+  font-family: var(--mono); font-size: 0.6875rem; color: var(--ink-2);
+}
+.year-month__name abbr { text-decoration: none; }
+@media (min-width: 700px) {
+  .year-month__name { font-size: 0.8125rem; }
+  .year-month .year-mark { font-size: 0.875rem; }
+}
+.year-head { display: flex; align-items: center; gap: 0.6rem; margin: 2.25rem 0 0; font-size: 1.25rem; }
+.year-head:first-child { margin-top: 0; }
+.year-head__n { font-family: var(--mono); font-size: 0.875rem; font-weight: 400; color: var(--ink-3); }
+.year-list { list-style: none; margin-top: 0.6rem; border-top: 1px solid var(--rule-strong); }
+.year-row {
+  display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); gap: 0.15rem 0.75rem;
+  padding: 0.8rem 0; border-bottom: 1px solid var(--rule);
+}
+.year-row__date { font-size: 0.875rem; color: var(--ink-2); }
+.year-row__date b {
+  font-family: var(--serif); font-size: 1.6rem; line-height: 1; letter-spacing: -0.02em;
+  color: var(--brand-blue-ink); font-variant-numeric: lining-nums tabular-nums;
+}
+.year-row__title { font-family: var(--serif); font-size: 1.0625rem; font-weight: 700; line-height: 1.3; }
+.year-row__title a { color: var(--ink); }
+.year-row__state { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.25rem; }
+@media (min-width: 860px) {
+  .year-row { grid-template-columns: 5.5rem minmax(0, 1fr) 15.5rem; align-items: baseline; }
+  .year-row__state { grid-column: 3; margin-top: 0; justify-content: space-between; }
+}
+.year-asked p + p { margin-top: 0.4rem; }
+.year-asked p:not(.kicker) { font-size: 0.9375rem; color: var(--ink-2); }
+.year-asked p.year-asked__reply {
+  font-family: var(--serif); font-size: 1.125rem; line-height: 1.35; color: var(--ink); margin-bottom: 0.8rem;
+}
+.year-open { list-style: none; border-top: 1px solid var(--rule-strong); }
+.year-open li { padding: 0.8rem 0; border-bottom: 1px solid var(--rule); break-inside: avoid; }
+@media (min-width: 860px) {
+  .year-open { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; }
+}
+.year-month__name .year-month__count { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

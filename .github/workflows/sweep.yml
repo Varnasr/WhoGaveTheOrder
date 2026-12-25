@@ -44,7 +44,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '24'
 
       # Cause lists are PDFs. Without a reader the sweep still detects that the
       # file changed, but cannot say which term matched, so it is worth the

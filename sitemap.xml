@@ -512,4 +512,8 @@
     <loc>https://www.whogavetheorder.in/submit.html</loc>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://www.whogavetheorder.in/year-2026.html</loc>
+    <priority>0.6</priority>
+  </url>
 </urlset>

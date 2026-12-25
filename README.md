@@ -15,9 +15,9 @@ apex redirecting to `www`.
 
 **Nothing renders as a fact without a source, including in its own seed data.**
 
-Dates and locations are established for all eight incidents (five from July 2026, three from October 2026). Beyond those, most factual fields
-still read `UNKNOWN`: **no order authorising the use of force has been found**, and that count is
-still zero.
+On 25 December 2026 the archive held 92 incidents from 2014 to 2026, 24 of them dated 2026. Many
+factual fields still read `UNKNOWN`: **no order authorising the use of force has been found**, and
+that count is still zero. `year-2026.html` lists the 2026 incidents by month and kind.
 
 What has changed since launch is where the archive expects to find an author. Delhi and Bihar hold
 police action, and police action leaves no order. Mumbai, Kochi, Kolkata and Assam hold something
@@ -72,6 +72,7 @@ map tiles and the Netlify Forms submission endpoints.
 | `incident/<slug>.html` | The five-section incident page: what happened, what evidence exists, has anyone said who authorised it, what remains unknown, what would close the gap |
 | `evidence.html` | Evidence library; `?id=WGO-0001` renders a single evidence record |
 | `events.html` | Events: court hearings, orders and committee sittings on police use of force, coming up and past, from `data/calendar.js`. Each entry takes its state from the evidence record behind it, and coming up or past is decided in the browser from the date in India |
+| `year-2026.html` | 2026 in the record: every incident dated 2026 by month and kind, the court and Committee dates, what was asked about authorisation and the reply on file, and the open questions that run against a clock. Counts and states are read from the records in the browser |
 | `letters.html` | The four Bihar preservation representations, composed and opened in a mail window |
 | `submit.html` | Submission form, the gap list, and the public demand |
 | `others.html` | Index of other people's investigations, credited to them |
@@ -190,10 +191,10 @@ delete an entry unless you mean to retire the id, and do not reuse a retired one
 
 ### The source map, and the editorial mapping
 
-`sourcemap/` holds the round-1 research: 136 evidence items, 30 open questions, 13 filing tasks,
-its own `CLAUDE.md` rules file, and `validate.py`. `import.py` routes it into the site.
+`sourcemap/` holds the research: evidence items, open questions and filing tasks,
+its own `CLAUDE.md` rules file, and `validate.py`, which prints the current counts. `import.py` routes it into the site.
 
-The import is **not** a flat dump. The 136 items are three different kinds of record and only one is
+The import is **not** a flat dump. The first round, in August 2026, brought 136 items in three different kinds of record, and only one is
 evidence about the incidents:
 
 | | | |
@@ -350,7 +351,15 @@ Recorded on 9 December 2026, after the runs of 23 November, 30 November and
 | onlinelawconnect summary of BNSS chapter 11 | LAW-BNSS-004 | HTTP 410 | No new home found. The archived copy of September 2026 is on record |
 | ScoopWhoop AMP story of 6 March 2017 on the Ramjas complaint | HIST-RAM-012, HIST-RAM-019 | HTTP 404 | No new home and no archived copy of this URL. A copy of the address without `/amp` exists and has not been read |
 
-The other URLs the runs listed answered 403 to both clients and are now reported as
+Recorded on 25 December 2026, after the run of 21 December failed on them:
+
+| Source | Cited by | Found | Resolution |
+|---|---|---|---|
+| Zee News report of 2014 on Jadavpur University | HIST-JU14-001 | dead on 21 December | No new home found. An archived copy is on record |
+| Zee News report of 2017 on Panjab University | HIST-C17B-001, 003, 004, 005, 006 | dead on 21 December | No new home found. An archived copy is on record |
+| Zee News Hindi report on Dhanbad, `.../959890` | HIST-DHN-001, 002, 003, 015, 016 | dead on 21 December | No new home and no archived copy found |
+
+The other URLs the runs of November and December listed answered 403 to both clients and are now reported as
 `BLOCKED`. A 403 does not show that a document has gone, so none of them carries a date.
 
 

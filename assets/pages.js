@@ -1180,7 +1180,11 @@
     };
     var html;
     if (split.next.length) {
-      html = '<p class="kicker">Coming up and under way</p>' + list(split.next.slice(0, 3));
+      /* Three entries in all, so one date coming up does not leave the rail
+         almost empty beside the list on a wide screen. */
+      var recent = split.past.slice(0, Math.max(0, 3 - split.next.length));
+      html = '<p class="kicker">Coming up and under way</p>' + list(split.next.slice(0, 3)) +
+        (recent.length ? '<p class="kicker">Most recent</p>' + list(recent) : '');
     } else if (split.past.length) {
       html = '<p class="rail__notice">No hearing, order date or sitting still to come has been found ' +
         'in a source this archive holds. The most recent are listed here.</p>' +
@@ -1253,6 +1257,137 @@
       past.length
         ? '<ul class="dated-list">' + past.map(function (c) { return calendarItem(c, today); }).join('') + '</ul>'
         : ui.empty('No past entries', 'Nothing dated in the past has been entered yet.'));
+  };
+
+  /* ======================================================================= *
+     THE YEAR
+     -----------------------------------------------------------------------
+     A list of what is on file for one year, never an account of it. Every
+     figure is counted here from the records, and every line carries the state
+     and the number of sources of the record it links to. Force, detentions and
+     cases are kept in separate lists. An incident with no `kind` goes in a
+     fourth list, so a new record cannot be counted as force by default.
+     ======================================================================= */
+
+  var YEAR_KINDS = [
+    { key: 'FORCE',      one: 'Police force',     head: 'Police force' },
+    { key: 'DETENTIONS', one: 'Detentions',       head: 'Detentions' },
+    { key: 'CASES',      one: 'Cases registered', head: 'Cases registered' },
+    { key: 'OTHER',      one: 'Other',            head: 'Not yet sorted' }
+  ];
+
+  function yearKind(inc) {
+    return YEAR_KINDS.some(function (k) { return k.key === inc.kind; }) ? inc.kind : 'OTHER';
+  }
+
+  function yearRow(o) {
+    var d = new Date(o.iso + 'T00:00:00Z');
+    return '<li class="year-row">' +
+      '<p class="year-row__date"><b>' + d.getUTCDate() + '</b>&nbsp;' + MONTHS[d.getUTCMonth()].slice(0, 3) +
+        (o.year ? ' ' + d.getUTCFullYear() : '') + '</p>' +
+      '<div class="year-row__what"><p class="year-row__title"><a href="' + ui.esc(o.href) + '">' + ui.esc(o.title) + '</a></p>' +
+        (o.sub ? '<p class="small">' + ui.esc(o.sub) + '</p>' : '') + '</div>' +
+      '<div class="year-row__state">' + ui.chip(o.state) + ' <span class="small">' +
+        o.sources + (o.sources === 1 ? ' source' : ' sources') + '</span></div>' +
+    '</li>';
+  }
+
+  pages.year = function () {
+    var YEAR = '2026';
+    var today = todayInIndia();
+    var incidents = model.incidents.filter(function (i) {
+      return String(i.isoDate || '').slice(0, 4) === YEAR;
+    }).sort(function (a, b) { return a.isoDate < b.isoDate ? -1 : a.isoDate > b.isoDate ? 1 : 0; });
+    var byKind = {};
+    incidents.forEach(function (i) { (byKind[yearKind(i)] = byKind[yearKind(i)] || []).push(i); });
+    var kinds = YEAR_KINDS.filter(function (k) { return byKind[k.key]; });
+    var orders = incidents.reduce(function (n, i) { return n + model.ordersFor(i.id).length; }, 0);
+    var split = calendarSplit(today);
+    var court = split.past.filter(function (c) { return c.date.slice(0, 4) === YEAR; }).reverse();
+    var next = split.next;
+
+    ui.mount('[data-region="year-stats"]',
+      '<div class="stat"><b>' + incidents.length + '</b><span>incidents on file</span></div>' +
+      '<div class="stat"><b>' + (byKind.FORCE || []).length + '</b><span>of them record police force</span></div>' +
+      '<div class="stat"><b>' + court.length + '</b><span>dates in court or before the Committee</span></div>' +
+      '<div class="stat' + (orders ? '' : ' stat--zero') + '"><b>' + orders + '</b><span>orders found that authorised any of it</span></div>');
+
+    /* One column a month, one square an incident. The squares are links that
+       name the incident, so the picture is also the list for a reader who
+       cannot see it; the shape of the fill, and not its colour alone, tells
+       the kinds apart. */
+    ui.mount('[data-region="year-months"]',
+      '<ul class="year-key">' + kinds.map(function (k) {
+        return '<li><span class="year-mark year-mark--' + k.key.toLowerCase() + '" aria-hidden="true"></span>' +
+          ui.esc(k.one) + ' <b>' + byKind[k.key].length + '</b></li>';
+      }).join('') + '</ul>' +
+      '<ol class="year-months">' + MONTHS.map(function (name, m) {
+        var here = incidents.filter(function (i) { return Number(i.isoDate.slice(5, 7)) === m + 1; });
+        return '<li class="year-month">' +
+          '<p class="year-month__name"><abbr title="' + name + '">' + name.slice(0, 3) + '</abbr>' +
+            '<span class="year-month__count">: ' + here.length + (here.length === 1 ? ' incident' : ' incidents') + '</span></p>' +
+          (here.length ? '<ul>' + here.map(function (i) {
+            var k = YEAR_KINDS.filter(function (x) { return x.key === yearKind(i); })[0];
+            var label = Number(i.isoDate.slice(8)) + ' ' + name + ', ' + k.one + ': ' + i.title;
+            return '<li><a class="year-mark year-mark--' + k.key.toLowerCase() + '" href="incident/' + ui.esc(i.slug) +
+              '.html" title="' + ui.esc(label) + '" aria-label="' + ui.esc(label) + '">' + Number(i.isoDate.slice(8)) + '</a></li>';
+          }).join('') + '</ul>' : '') +
+        '</li>';
+      }).join('') + '</ol>');
+
+    ui.mount('[data-region="year-incidents"]', kinds.map(function (k) {
+      return '<h3 class="year-head"><span class="year-mark year-mark--' + k.key.toLowerCase() + '" aria-hidden="true"></span>' +
+        ui.esc(k.head) + ' <span class="year-head__n">' + byKind[k.key].length + '</span></h3>' +
+        '<ul class="year-list">' + byKind[k.key].map(function (i) {
+          var seen = {};
+          model.evidenceFor(i.id).forEach(function (e) {
+            if (!e.demo) { (e.sourceIds || []).forEach(function (id) { seen[id] = true; }); }
+          });
+          var single = i.date === Number(i.isoDate.slice(8)) + ' ' + MONTHS[Number(i.isoDate.slice(5, 7)) - 1] + ' ' + YEAR;
+          return yearRow({
+            iso: i.isoDate, href: 'incident/' + i.slug + '.html', title: i.title,
+            sub: i.place + (single ? '' : '. ' + i.date + '.'),
+            state: i.incidentState, sources: Object.keys(seen).length
+          });
+        }).join('') + '</ul>';
+    }).join(''));
+
+    ui.mount('[data-region="year-asked"]', (WGO.asked || []).map(function (a) {
+      var e = model.evidenceItem(a.evidenceId);
+      return '<article class="card year-asked">' +
+        '<p class="kicker">' + ui.esc(a.where) + '</p>' +
+        '<p>' + ui.esc(a.asked) + '</p>' +
+        '<p class="year-asked__reply">' + ui.esc(a.reply) + '</p>' +
+        '<div class="row">' + ui.chip(e ? e.verification : 'UNKNOWN') +
+          ' <a class="small" href="evidence.html?id=' + ui.esc(a.evidenceId) + '">' + ui.esc(a.evidenceId) + '</a></div>' +
+        '<div class="row" style="margin-top:0.4rem">' + ui.sourceLine(e ? e.sourceIds : []) + '</div>' +
+      '</article>';
+    }).join(''));
+
+    function courtRow(c) {
+      var lead = calendarLead(c);
+      return yearRow({
+        iso: c.date, year: c.date.slice(0, 4) !== YEAR, href: 'events.html#' + c.id, title: c.title,
+        sub: c.place === 'Supreme Court of India' ? '' : c.place,
+        state: lead.state, sources: lead.sourceIds.length
+      });
+    }
+    ui.mount('[data-region="year-court"]',
+      '<ul class="year-list">' + court.map(courtRow).join('') + '</ul>' +
+      '<h3 class="year-head">Listed next</h3>' +
+      (next.length
+        ? '<ul class="year-list">' + next.map(courtRow).join('') + '</ul>'
+        : '<p class="small">No date still to come is on file.</p>'));
+
+    ui.mount('[data-region="year-open"]',
+      '<ul class="year-open">' + model.questions.filter(function (q) {
+        return q.priority === 'TIME_CRITICAL' && q.state !== 'ANSWERED';
+      }).map(function (q) {
+        var inc = model.incident(q.incidentId);
+        return '<li><p>' + ui.esc(q.text) + '</p><p class="small">' +
+          (inc ? '<a href="incident/' + ui.esc(inc.slug) + '.html#questions">' + ui.esc(q.id) + ', ' + ui.esc(inc.place) + '</a>' : ui.esc(q.id)) +
+        '</p></li>';
+      }).join('') + '</ul>');
   };
 
   /* ======================================================================= *
