@@ -201,6 +201,38 @@ WGO.offices = [
 /* --- Orders --------------------------------------------------------------- *
    Empty until an order is located. The investigation page prints
    ORDER NOT YET LOCATED rather than speculating about what an order said. */
+/* --- Asked ---------------------------------------------------------------- *
+   What was asked in 2026 about the authority for police action in Delhi, and
+   the reply on file. Read by year-2026.html. The sentence is written here; the
+   state and the sources are those of the evidence record it names, so an entry
+   cannot read stronger than its record. */
+WGO.asked = [
+  {
+    where: 'Right to Information',
+    asked: 'Two applications sought the papers behind the closing of Jantar Mantar as a protest site.',
+    reply: 'The Union Home Ministry refused both, citing national security under section 8(1)(a) of the RTI Act.',
+    evidenceId: 'OVR-DEL-004'
+  },
+  {
+    where: 'Lok Sabha',
+    asked: 'A question asked whether the government had authorised pellet guns, electric batons and nail-studded lathis on 20 July.',
+    reply: 'It was disallowed under Rule 41(2)(xviii), which concerns matters before a court.',
+    evidenceId: 'OVR-DEL-005'
+  },
+  {
+    where: 'Supreme Court, 5 November',
+    asked: 'Counsel for petitioners raised who authorised the firing of pellet guns.',
+    reply: 'Counsel said the Enquiry Committee\'s report shows that the Centre has not produced material on it. This archive has not read that report.',
+    evidenceId: 'PROC-SC-028'
+  },
+  {
+    where: 'Supreme Court, affidavit',
+    asked: 'A petition challenged the de-notification of Jantar Mantar.',
+    reply: 'The Delhi Police Commissioner said a Home Ministry committee formed on 26 August had found the site no longer suitable.',
+    evidenceId: 'PROC-DEL-011'
+  }
+];
+
 /* --- Updates: what the people running this archive have done ------------- *
    A dated notice board, and it has one rule that keeps it inside the site's
    grammar: AN UPDATE MAY ONLY REPORT WHAT THIS ARCHIVE DID, OR WHAT A CLOCK
@@ -233,6 +265,24 @@ WGO.offices = [
    flagged entry stays out of the Latest stream, and that the log it moves to
    actually exists. */
 WGO.updates = [
+  {
+    date: '2026-12-25',
+    title: 'The Home Ministry refused to say who proposed closing Jantar Mantar, and a question in the Lok Sabha was disallowed',
+    body: 'Newslaundry and The Wire each report a refusal by the Union Home Ministry, on separate applications, to release papers on the closing of Jantar Mantar as a protest site. Both refusals cite national security under section 8(1)(a) of the RTI Act. Hindustan Times and Scroll report that a Lok Sabha question asking whether pellet guns had been authorised on 20 July was disallowed because the matter is before a court. Both outlets read the same images posted by the Leader of the Opposition, so that record stays at REPORTED.',
+    recordId: 'OVR-DEL-004'
+  },
+  {
+    date: '2026-12-25',
+    title: 'Contempt and detention pleas over the October protests are reported to be listed for 11 January',
+    body: 'On 8 December the Supreme Court gave each group of petitions on the Delhi protests its own date, two legal outlets report. LawChakra reports that on 14 December the contempt petitions, the detention pleas and other matters were moved to 11 January 2027. One outlet gives that date, the orders have not been read, and whether the other January dates stand is an open question.',
+    recordId: 'PROC-SC-032'
+  },
+  {
+    date: '2026-12-25',
+    title: 'Counsel told the Supreme Court that the Centre has given no material on who authorised pellet guns',
+    body: 'LiveLaw reports that at the hearing of 5 November counsel said the Enquiry Committee\'s report showed the Centre had not produced materials on who authorised the firing of pellet guns. That is counsel\'s statement about a report this archive has not read, from one outlet. The report was filed in court on 31 October, and what it says on this point is now an open question.',
+    recordId: 'PROC-SC-028'
+  },
   {
     date: '2026-10-10',
     title: 'Opposition MPs were detained on 6 and 7 October, and the Delhi High Court will hear the Youth Congress plea on Monday',
@@ -1141,6 +1191,7 @@ WGO.incidents = [
     id: 'INC-0027',
     isoDate: '2026-05-07',   /* first day; used only to order the lists */
     slug: 'bpsc-tre4-2026',
+    kind: 'FORCE',
     title: "Lathicharge on teacher-recruitment aspirants in Patna",
     place: "Patna",
     state: "Bihar",

@@ -42,6 +42,40 @@ WGO.CALENDAR_KINDS = {
 
 WGO.calendar = [
   {
+    id: 'CAL-0014',
+    date: '2027-01-11',
+    kind: 'court-hearing',
+    title: 'Contempt petitions and detention pleas over the October protests in Delhi',
+    place: 'Supreme Court of India',
+    what: 'LawChakra reports that on 14 December 2026 the Supreme Court postponed the journalists\' contempt petitions, the pleas alleging illegal detention and other matters on the Delhi protests to this date.',
+    incidentIds: ['INC-0006', 'INC-0081'],
+    evidenceIds: ['PROC-SC-032', 'PROC-SC-031'],
+    dateNote: 'One outlet gives this date and the order has not been read. The order of 8 December had given these matters other dates. Check the Supreme Court\'s cause list (OQ-069).',
+    quotes: [
+      {
+        outlet: 'LawChakra',
+        text: 'the Supreme Court postponed the journalists\' contempt petitions, illegal detention pleas and other protest-related matters to January 11, 2027'
+      }
+    ]
+  },
+  {
+    id: 'CAL-0013',
+    date: '2026-12-08',
+    kind: 'court-order',
+    title: 'Supreme Court separates the petitions on the Delhi protests and gives each group a date',
+    place: 'Supreme Court of India',
+    what: 'Petitions on the right to protest, on restrictions and on violence during protests were listed for 11 December, and pleas alleging illegal detention for 14 December. The challenge to the de-notification of Jantar Mantar was given 7 January 2027, and petitions about police personnel, journalists and lawyers 12 and 13 January.',
+    incidentIds: ['INC-0006', 'INC-0081', 'INC-0090'],
+    evidenceIds: ['PROC-SC-031'],
+    dateNote: 'Some of these dates are reported to have changed on 14 December, and which ones still stand is not established (OQ-069).',
+    quotes: [
+      {
+        outlet: 'Legal Republic',
+        text: 'The Supreme Court on 8 December 2026 reorganised 33 protest-related writ and contempt petitions into nine issue-based tracks and fixed hearing dates from 11 December 2026 to 27 January 2027.'
+      }
+    ]
+  },
+  {
     id: 'CAL-0010',
     date: '2026-12-02',
     kind: 'court-hearing',
@@ -59,6 +93,38 @@ WGO.calendar = [
       {
         outlet: 'The Telegraph',
         text: 'The bench adjourned the matter for further hearing to the second week of January.'
+      }
+    ]
+  },
+  {
+    id: 'CAL-0012',
+    date: '2026-11-26',
+    kind: 'court-hearing',
+    title: 'Complaints of seven journalists are sent to the Enquiry Committee',
+    place: 'Supreme Court of India',
+    what: 'The bench disposed of the Kerala Union of Working Journalists\' petition without an opinion on its merits and referred allegations of police excesses against seven journalists to the inquiry committee for fact-finding.',
+    incidentIds: ['INC-0006', 'INC-0081'],
+    evidenceIds: ['PROC-SC-030'],
+    quotes: [
+      {
+        outlet: 'Supreme Court Observer',
+        text: 'The Bench disposed of the petition without expressing an opinion on its merits and directed the committee to conduct a fact-finding inquiry after the petitioners placed relevant material before it.'
+      }
+    ]
+  },
+  {
+    id: 'CAL-0011',
+    date: '2026-11-05',
+    kind: 'court-hearing',
+    title: 'Supreme Court lets petitioners place their material before the Enquiry Committee',
+    place: 'Supreme Court of India',
+    what: 'The bench took up the Committee\'s action taken report of 31 October, allowed the petitioners\' materials, videos and affidavits to go to the Committee, and asked for a fact-finding report without waiting indefinitely.',
+    incidentIds: ['INC-0001'],
+    evidenceIds: ['PROC-SC-027', 'PROC-SC-028'],
+    quotes: [
+      {
+        outlet: 'LiveLaw',
+        text: 'Whatever material has come, the committee need not wait indefinitely. Based on that, we would like the committee gives a fact-finding report'
       }
     ]
   },
