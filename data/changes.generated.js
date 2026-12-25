@@ -5,6 +5,286 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "f2d4f57762",
+    "date": "2026-12-25T02:25:02Z",
+    "subject": "Add the November and December 2026 court, RTI and Parliament records",
+    "added": [
+      {
+        "id": "PROC-SC-027",
+        "kind": "Evidence",
+        "title": "On 5 November 2026 a Supreme Court bench of Chief Justice Surya Kant and Justice Joymalya Bagchi took up the High Powered Enquiry Committee's action taken repor",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-027"
+      },
+      {
+        "id": "PROC-SC-028",
+        "kind": "Evidence",
+        "title": "LiveLaw reports that at the hearing of 5 November 2026 counsel Vrinda Grover told the Supreme Court that the High Powered Enquiry Committee's report showed that",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-SC-028"
+      },
+      {
+        "id": "PROC-SC-029",
+        "kind": "Evidence",
+        "title": "PTI reports that on 20 November 2026 the Supreme Court gave the petitioner one week to file a rejoinder in Swaty Singh's challenge to the de-notification of Jan",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-SC-029"
+      },
+      {
+        "id": "PROC-SC-030",
+        "kind": "Evidence",
+        "title": "Supreme Court Observer reports that on 26 November 2026 a bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana disposed of the Kerala Un",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-SC-030"
+      },
+      {
+        "id": "PROC-SC-031",
+        "kind": "Evidence",
+        "title": "By an order of 8 December 2026 in Kirana Committee Delhi and another v. Union of India and others, W.P.(C) No. 1395/2026, a bench of Chief Justice Surya Kant an",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-031"
+      },
+      {
+        "id": "PROC-SC-032",
+        "kind": "Evidence",
+        "title": "LawChakra reports that on 14 December 2026 the Supreme Court postponed the journalists' contempt petitions, the pleas alleging illegal detention and other matte",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-SC-032"
+      },
+      {
+        "id": "PROC-SC-033",
+        "kind": "Evidence",
+        "title": "A petition by SFLC.in on surveillance, W.P.(C) No. 1406/2026, is before the Supreme Court. SFLC.in says notice was issued on 3 November 2026. The order of 8 Dec",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-033"
+      },
+      {
+        "id": "PROC-DEL-011",
+        "kind": "Evidence",
+        "title": "In a counter-affidavit reported on 3 November 2026 in Swaty Singh's petition, the Delhi Police Commissioner told the Supreme Court that a committee constituted ",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-DEL-011"
+      },
+      {
+        "id": "PROC-DEL-012",
+        "kind": "Evidence",
+        "title": "Scroll, citing Bar and Bench, reports on 18 November 2026 that the Delhi Police told the Supreme Court on affidavit that three complaints by women journalists a",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-DEL-012"
+      },
+      {
+        "id": "OVR-DEL-004",
+        "kind": "Evidence",
+        "title": "The Union Home Ministry has refused two separate RTI applications about the closing of Jantar Mantar as a protest site, citing national security under section 8",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=OVR-DEL-004"
+      },
+      {
+        "id": "OVR-DEL-005",
+        "kind": "Evidence",
+        "title": "A Lok Sabha question asking whether the government had authorised pellet guns, electric batons and nail-studded lathis against protesters on 20 July 2026, and w",
+        "state": "REPORTED",
+        "url": "evidence.html?id=OVR-DEL-005"
+      },
+      {
+        "id": "SRC-1134",
+        "kind": "Source",
+        "title": "The Tribune (Satya Prakash), 5 Nov 2026",
+        "state": null,
+        "url": "https://www.tribuneindia.com/news/delhi/cjp-protests-probe-panel-hardly-received-any-complaints-on-jantar-mantar-stir-violence-says-sc"
+      },
+      {
+        "id": "SRC-1135",
+        "kind": "Source",
+        "title": "LiveLaw, 5 Nov 2026",
+        "state": null,
+        "url": "https://www.livelaw.in/top-stories/student-protest-violence-supreme-court-allows-enquiry-panel-to-examine-materials-submitted-by-petitioners-on-behalf-of-victims-557473"
+      },
+      {
+        "id": "SRC-1136",
+        "kind": "Source",
+        "title": "PTI, 20 Nov 2026",
+        "state": null,
+        "url": "https://www.ptinews.com/story/national/sc-grants-one-week-to-petitioner-to-file-rejoinder-in-jantar-mantar-protest-site-case/4277757"
+      },
+      {
+        "id": "SRC-1137",
+        "kind": "Source",
+        "title": "Supreme Court Observer (Namrata Banerjee), 26 Nov 2026",
+        "state": null,
+        "url": "https://www.scobserver.in/journal/delhi-cec-protests-who-qualifies-as-a-journalist-sc-to-examine-scope-of-press-protection"
+      },
+      {
+        "id": "SRC-1138",
+        "kind": "Source",
+        "title": "HRU Legal, 27 Nov 2026",
+        "state": null,
+        "url": "https://www.hrulegal.com/legal-updates/supreme-court-sends-delhi-protest-journalist-complaints-to-inquiry-committee-accredited-journalists-kerala-union-of-working-journalists-2026"
+      },
+      {
+        "id": "SRC-1139",
+        "kind": "Source",
+        "title": "Legal Republic (Umang Sultania), 10 Dec 2026",
+        "state": null,
+        "url": "https://www.legalrepublic.in/supreme-court/kirana-committee-delhi-v-union-of-india-supreme-court-protest-petitions-schedule/"
+      },
+      {
+        "id": "SRC-1140",
+        "kind": "Source",
+        "title": "LawChakra (Suresh Ajith), 9 Dec 2026",
+        "state": null,
+        "url": "https://lawchakra.in/supreme-court/protest-restrictions/"
+      },
+      {
+        "id": "SRC-1141",
+        "kind": "Source",
+        "title": "LawChakra (video), 15 Dec 2026",
+        "state": null,
+        "url": "https://www.youtube.com/watch?v=D0TZkws_T_A"
+      },
+      {
+        "id": "SRC-1142",
+        "kind": "Source",
+        "title": "SFLC.in, litigation page",
+        "state": null,
+        "url": "https://sflc.in/litigation/sflc-in-v-union-of-india-w-p-c-1406-of-2026"
+      },
+      {
+        "id": "SRC-1143",
+        "kind": "Source",
+        "title": "LiveLaw (Debby Jain), 3 Nov 2026",
+        "state": null,
+        "url": "https://www.livelaw.in/top-stories/supreme-court-denotification-of-jantar-mantar-delhi-police-response-3-alternate-protest-sites-identified-ramlila-maidan-law-and-order-new-parliament-557137"
+      },
+      {
+        "id": "SRC-1144",
+        "kind": "Source",
+        "title": "ANI, 3 Nov 2026",
+        "state": null,
+        "url": "https://www.aninews.in/news/national/general-news/jantar-mantar-denotification-delhi-police-says-mha-panel-found-site-unsuitable-decision-predates-sc-order20261103211210/"
+      },
+      {
+        "id": "SRC-1145",
+        "kind": "Source",
+        "title": "Scroll, 18 Nov 2026",
+        "state": null,
+        "url": "https://scroll.in/latest/1097151/cec-protests-delhi-police-says-sexual-assault-case-against-officers-by-women-journalists-closed"
+      },
+      {
+        "id": "SRC-1146",
+        "kind": "Source",
+        "title": "Newslaundry (Basant Kumar), 24 Nov 2026",
+        "state": null,
+        "url": "https://www.newslaundry.com/2026/11/24/who-suggested-de-notifying-jantar-mantar-as-a-protest-site-govt-gives-no-answer-cites-national-security"
+      },
+      {
+        "id": "SRC-1147",
+        "kind": "Source",
+        "title": "The Wire, 28 Nov 2026",
+        "state": null,
+        "url": "https://thewire.in/government/home-ministry-declines-information-on-closure-of-jantar-mantar-citing-national-security"
+      },
+      {
+        "id": "SRC-1148",
+        "kind": "Source",
+        "title": "Hindustan Times, 22 Dec 2026",
+        "state": null,
+        "url": "https://www.hindustantimes.com/india-news/asking-questions-is-a-crime-now-rahul-gandhi-says-queries-blocked-in-parliament-101797921256635.html"
+      },
+      {
+        "id": "SRC-1149",
+        "kind": "Source",
+        "title": "Scroll, 22 Dec 2026",
+        "state": null,
+        "url": "https://scroll.in/latest/1097911/parliament-asking-questions-is-a-crime-now-queries-blocked-alleges-rahul-gandhi"
+      },
+      {
+        "id": "OQ-069",
+        "kind": "Question",
+        "title": "What did the Supreme Court order on 11 and 14 December 2026 in the petitions on the Delhi protests, which matters were moved to 11 January 2027, and do the other January dates fixed on 8 December still stand?",
+        "state": "UNANSWERED",
+        "url": "incident/jantar-mantar.html#OQ-069"
+      },
+      {
+        "id": "OQ-070",
+        "kind": "Question",
+        "title": "What does the High Powered Enquiry Committee's action taken report of 31 October 2026 say about material received from the Union on who authorised the firing of pellet guns on 20 July 2026?",
+        "state": "UNANSWERED",
+        "url": "incident/jantar-mantar.html#OQ-070"
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "id": "PROC-SC-026",
+        "kind": "Evidence",
+        "title": "On 2 December 2026 the amicus curiae told a Supreme Court bench of Justice Joymalya Bagchi and Justice V. Mohana that the High Powered Enquiry Committee had rec",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-026",
+        "fields": [
+          {
+            "field": "establishes",
+            "from": "Two outlets, each reporting the hearing itself, agree on the number of complaints, the one statement, the 149 newspapers, the three days of sittings and the server. The order of 2 December has not been read, so this record states what th…",
+            "to": "Two outlets, each reporting the hearing itself, agree on the number of complaints, the one statement, the 149 newspapers, the three days of sittings and the server. The order of 2 December has not been read, so this record states what th…"
+          }
+        ]
+      }
+    ],
+    "summary": "29 records added · 1 record edited"
+  },
+  {
+    "commit": "91b4589c4e",
+    "date": "2026-12-24T09:05:50Z",
+    "subject": "Sweep log and archived copies for 2026-12-24 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0386",
+        "kind": "Source",
+        "title": "ETV Bharat, 8 May 2026",
+        "state": null,
+        "url": "https://www.etvbharat.com/en/bharat/teacher-candidates-lathi-charged-in-patna-protest-against-delay-in-tre-4-advertisement-enn26050803994",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261222091830/https://www.etvbharat.com/en/bharat/teacher-candidates-lathi-charged-in-patna-protest-against-delay-in-tre-4-advertisement-enn26050803994"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0392",
+        "kind": "Source",
+        "title": "LiveLaw (Udit Singh), 11 May 2023, partly paywalled",
+        "state": null,
+        "url": "https://www.livelaw.in/amp/high-court/calcutta-high-court/calcutta-high-court-darivit-firing-incident-nia-probe-228457",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261223085937/https://www.livelaw.in/amp/high-court/calcutta-high-court/calcutta-high-court-darivit-firing-incident-nia-probe-228457"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0395",
+        "kind": "Source",
+        "title": "Times of India report of 7 January 2026, as reproduced by BengalInfo.com",
+        "state": null,
+        "url": "https://bengalinfo.com/newsdetail.php?newsid=454167",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261222092029/https://bengalinfo.com/newsdetail.php?newsid=454167"
+          }
+        ]
+      }
+    ],
+    "summary": "3 records edited"
+  },
+  {
     "commit": "2287eb806e",
     "date": "2026-12-24T04:54:40Z",
     "subject": "Record the Supreme Court hearing of 2 December 2026 on the Enquiry Committee (#132)",
@@ -27660,355 +27940,5 @@ WGO.changes = [
       }
     ],
     "summary": "3 records edited"
-  },
-  {
-    "commit": "7a0f8f6e6e",
-    "date": "2026-09-23T03:15:27Z",
-    "subject": "Bring the record up to 23 September, and move corrections off the front page (#34)",
-    "added": [
-      {
-        "id": "INC-0005",
-        "kind": "Incident",
-        "title": "Cases registered over a solidarity gathering at Kochi",
-        "state": "REPORTED",
-        "url": "incident/kochi.html"
-      },
-      {
-        "id": "PROC-SC-012",
-        "kind": "Evidence",
-        "title": "By an interim order reported dated 28 July 2026, the Supreme Court directed that no coercive action be taken against the student protesters save those with crim",
-        "state": "REPORTED",
-        "url": "evidence.html?id=PROC-SC-012"
-      },
-      {
-        "id": "PROC-SC-013",
-        "kind": "Evidence",
-        "title": "By an order reported dated 3 August 2026, the Supreme Court clarified that 'criminal antecedents' in its order of 28 July 2026 refers only to persons accused of",
-        "state": "REPORTED",
-        "url": "evidence.html?id=PROC-SC-013"
-      },
-      {
-        "id": "PROC-SC-014",
-        "kind": "Evidence",
-        "title": "By an order reported dated 1 September 2026 in Yashovardhan Azad and Others v. Union of India and Others and connected matters, a bench of the Chief Justice of ",
-        "state": "REPORTED",
-        "url": "evidence.html?id=PROC-SC-014"
-      },
-      {
-        "id": "INC-DEL-008",
-        "kind": "Evidence",
-        "title": "Delhi Police stated in an affidavit dated 17 August 2026 before the Supreme Court that its Facial Recognition System identified 2,873 persons with criminal ante",
-        "state": "REPORTED",
-        "url": "evidence.html?id=INC-DEL-008"
-      },
-      {
-        "id": "INC-DEL-009",
-        "kind": "Evidence",
-        "title": "An Indian Express investigation published on 4 September 2026 took the 205 persons on the Delhi Police facial recognition list facing the gravest charges (repor",
-        "state": "REPORTED",
-        "url": "evidence.html?id=INC-DEL-009"
-      },
-      {
-        "id": "INC-DEL-010",
-        "kind": "Evidence",
-        "title": "A nineteen-year-old undergraduate student from Najafgarh, named in the reporting, is reported to have lost vision in his right eye after fragments struck the ey",
-        "state": "REPORTED",
-        "url": "evidence.html?id=INC-DEL-010"
-      },
-      {
-        "id": "INC-MAH-002",
-        "kind": "Evidence",
-        "title": "Mumbai Police registered 13 First Information Reports between 18 and 22 July 2026 against more than 400 people for taking part in protests over the NEET examina",
-        "state": "REPORTED",
-        "url": "evidence.html?id=INC-MAH-002"
-      },
-      {
-        "id": "INC-KER-001",
-        "kind": "Evidence",
-        "title": "Ernakulam Town South police registered a case on its own motion against 101 people, the musician Hirandas Murali, who performs as Vedan, his manager Vignesh G. ",
-        "state": "REPORTED",
-        "url": "evidence.html?id=INC-KER-001"
-      },
-      {
-        "id": "INC-WB-001",
-        "kind": "Evidence",
-        "title": "Seven cases were registered in Kolkata over the student protests, with about 70 persons identified, reported on 28 July 2026, on which date the West Bengal gove",
-        "state": "REPORTED",
-        "url": "evidence.html?id=INC-WB-001"
-      },
-      {
-        "id": "INC-ASM-001",
-        "kind": "Evidence",
-        "title": "Five cases were registered in Assam over the student protests and 13 people arrested, reported on 28 July 2026; the Assam government issued a notification stati",
-        "state": "REPORTED",
-        "url": "evidence.html?id=INC-ASM-001"
-      },
-      {
-        "id": "INC-BIH-007",
-        "kind": "Evidence",
-        "title": "694 people are reported to have been detained in Bihar over the student protests and 355 booked; the Bihar Home Department issued a notification, reported on 28",
-        "state": "REPORTED",
-        "url": "evidence.html?id=INC-BIH-007"
-      },
-      {
-        "id": "SRC-0092",
-        "kind": "Source",
-        "title": "The Week",
-        "state": null,
-        "url": "https://www.theweek.in/news/india/2026/07/23/mumbai-police-fir-neet-protest.html"
-      },
-      {
-        "id": "SRC-0093",
-        "kind": "Source",
-        "title": "Business Standard",
-        "state": null,
-        "url": "https://www.business-standard.com/india-news/mumbai-police-books-400-for-protests-without-permission-registers-13-firs-126072300083_1.html"
-      },
-      {
-        "id": "SRC-0094",
-        "kind": "Source",
-        "title": "Mumbai Live",
-        "state": null,
-        "url": "https://www.mumbailive.com/amp/en/civic/mumbai-police-book-around-400-over-neet-protest-majority-aged-25-or-below-93687"
-      },
-      {
-        "id": "SRC-0095",
-        "kind": "Source",
-        "title": "The Wire",
-        "state": null,
-        "url": "https://m.thewire.in/article/law/after-sc-interim-order-on-protest-firs-cjp-warns-of-return-to-streets-as-govt-deadline-nears"
-      },
-      {
-        "id": "SRC-0096",
-        "kind": "Source",
-        "title": "JURIST",
-        "state": null,
-        "url": "https://www.jurist.org/news/2026/08/india-dispatch-supreme-court-clarifies-student-protest-order-exposing-ad-hoc-policing-of-dissent/"
-      },
-      {
-        "id": "SRC-0097",
-        "kind": "Source",
-        "title": "ThePrint",
-        "state": null,
-        "url": "https://theprint.in/india/firs-against-student-protesters-supreme-court-says-states-free-to-close-or-withdraw-criminal-cases/3004043/"
-      },
-      {
-        "id": "SRC-0098",
-        "kind": "Source",
-        "title": "LiveLaw",
-        "state": null,
-        "url": "https://www.livelaw.in/top-stories/supreme-court-quashes-firs-across-country-over-student-protests-bars-future-firs-548094"
-      },
-      {
-        "id": "SRC-0099",
-        "kind": "Source",
-        "title": "The Federal",
-        "state": null,
-        "url": "https://thefederal.com/the-federal-special/one-protest-two-probes-why-the-2873-person-fir-raises-questions-255688"
-      },
-      {
-        "id": "SRC-0100",
-        "kind": "Source",
-        "title": "Internet Freedom Foundation",
-        "state": null,
-        "url": "https://internetfreedom.in/delhi-polices-facial-recognition-flagged-25-jailed-people-at-jantar-mantar-this-dragnet-must-end/"
-      },
-      {
-        "id": "SRC-0101",
-        "kind": "Source",
-        "title": "India TV",
-        "state": null,
-        "url": "https://www.indiatvnews.com/news/india/delhi-police-moves-supreme-court-to-quash-13-firs-linked-to-cjp-protests-seeks-probe-into-2873-individuals-latest-updates-2026-08-31-1052890"
-      },
-      {
-        "id": "SRC-0102",
-        "kind": "Source",
-        "title": "Scroll.in",
-        "state": null,
-        "url": "https://scroll.in/latest/1095503/25-accused-whom-police-say-were-in-jail-spotted-by-facial-recognition-at-jantar-mantar-report"
-      },
-      {
-        "id": "SRC-0103",
-        "kind": "Source",
-        "title": "MediaNama",
-        "state": null,
-        "url": "https://www.medianama.com/2026/09/223-delhi-polices-facial-recognition-jantar-mantar/"
-      },
-      {
-        "id": "SRC-0104",
-        "kind": "Source",
-        "title": "The Tribune",
-        "state": null,
-        "url": "https://www.tribuneindia.com/news/top-headlines/hit-by-pellet-gun-at-parliament-march-student-risks-partial-vision-loss/"
-      },
-      {
-        "id": "SRC-0105",
-        "kind": "Source",
-        "title": "The Tribune",
-        "state": null,
-        "url": "https://www.tribuneindia.com/news/delhi/month-on-pellet-hit-parl-march-victims-still-battling-injures/"
-      },
-      {
-        "id": "SRC-0106",
-        "kind": "Source",
-        "title": "Deccan Chronicle",
-        "state": null,
-        "url": "https://www.deccanchronicle.com/nation/teen-protester-receives-pellet-injuries-could-lose-sight-in-one-eye-1973292"
-      },
-      {
-        "id": "SRC-0107",
-        "kind": "Source",
-        "title": "Onmanorama",
-        "state": null,
-        "url": "https://www.onmanorama.com/news/kerala/2026/07/24/kochi-police-book-rapper-vedan-99-others-over-cjp-solidarity-protest.html"
-      },
-      {
-        "id": "SRC-0108",
-        "kind": "Source",
-        "title": "Deccan Chronicle",
-        "state": null,
-        "url": "https://www.deccanchronicle.com/southern-states/kerala/kerala-police-book-100-including-popular-rapper-vedan-for-holding-a-meet-in-support-of-cjp-1973635"
-      },
-      {
-        "id": "SRC-0109",
-        "kind": "Source",
-        "title": "The Federal",
-        "state": null,
-        "url": "https://thefederal.com/category/news/neet-protest-which-states-have-withdrawn-cases-protesters-251702"
-      },
-      {
-        "id": "SRC-0110",
-        "kind": "Source",
-        "title": "Business Standard",
-        "state": null,
-        "url": "https://www.business-standard.com/india-news/neet-protests-bihar-assam-to-withdraw-all-firs-release-protesters-126072800501_1.html"
-      },
-      {
-        "id": "SRC-0111",
-        "kind": "Source",
-        "title": "The Week",
-        "state": null,
-        "url": "https://www.theweek.in/news/india/2026/07/28/neet-ug-protest-case-withdrawal.html"
-      }
-    ],
-    "removed": [],
-    "changed": [
-      {
-        "id": "INC-0003",
-        "kind": "Incident",
-        "title": "Cases registered against protesters in Mumbai",
-        "state": "REPORTED",
-        "url": "incident/maharashtra.html",
-        "fields": [
-          {
-            "field": "state",
-            "from": "UNDER_INVESTIGATION",
-            "to": "REPORTED"
-          },
-          {
-            "field": "title",
-            "from": "Police action against students in Maharashtra",
-            "to": "Cases registered against protesters in Mumbai"
-          },
-          {
-            "field": "place",
-            "from": "Maharashtra — held open, no incident located",
-            "to": "Shivaji Park, Chaityabhoomi, Chembur and Shiv Sena Bhavan, Mumbai"
-          },
-          {
-            "field": "date",
-            "from": null,
-            "to": "18 to 22 July 2026"
-          },
-          {
-            "field": "dateState",
-            "from": "UNKNOWN",
-            "to": "REPORTED"
-          }
-        ]
-      },
-      {
-        "id": "INC-MAH-001",
-        "kind": "Evidence",
-        "title": "The Maharashtra matter is Mumbai, 18 to 22 July 2026: 13 First Information Reports against more than 400 people for protesting without police permission at Shiv",
-        "state": "REPORTED",
-        "url": "evidence.html?id=INC-MAH-001",
-        "fields": [
-          {
-            "field": "state",
-            "from": "UNKNOWN",
-            "to": "REPORTED"
-          },
-          {
-            "field": "title",
-            "from": "Identity, date and location of the Maharashtra incident.",
-            "to": "The Maharashtra matter is Mumbai, 18 to 22 July 2026: 13 First Information Reports against more than 400 people for protesting without police permission at Shiv"
-          },
-          {
-            "field": "establishes",
-            "from": "Held UNKNOWN at archive operator's instruction. A Supreme Court petition records that disturbances spread to Maharashtra without specifying city, date or police action.",
-            "to": "Answered 23 September 2026 by INC-MAH-002, having been held UNKNOWN at the archive operator's instruction since 15 August. The instruction was right: the pointer the archive had was a Supreme Court petition saying disturbances spread to …"
-          },
-          {
-            "field": "sourceIds",
-            "from": null,
-            "to": "SRC-0092, SRC-0093, SRC-0094"
-          }
-        ]
-      },
-      {
-        "id": "PROC-SC-003",
-        "kind": "Evidence",
-        "title": "Whether the facial recognition deployment at Jantar Mantar was confined to persons with existing criminal records, as Delhi Police asserts, or operated on the c",
-        "state": "DISPUTED",
-        "url": "evidence.html?id=PROC-SC-003",
-        "fields": [
-          {
-            "field": "establishes",
-            "from": "As stated by delhi police, on affidavit: the software 'only captured the images of criminals or history sheeters'; it 'does not automatically capture profile of every individual present at the protest site'; 'no action is taken solely on…",
-            "to": "As stated by delhi police, on affidavit: the software 'only captured the images of criminals or history sheeters'; it 'does not automatically capture profile of every individual present at the protest site'; 'no action is taken solely on…"
-          }
-        ]
-      },
-      {
-        "id": "PROC-SC-011",
-        "kind": "Evidence",
-        "title": "By an order reported dated 10 September 2026, a three-judge bench of the Chief Justice of India Surya Kant, Justice Joymalya Bagchi and Justice V. Mohana declin",
-        "state": "REPORTED",
-        "url": "evidence.html?id=PROC-SC-011",
-        "fields": [
-          {
-            "field": "title",
-            "from": "By an order reported dated 10 September 2026, a three-judge bench headed by the Chief Justice of India, Surya Kant, declined to reconstitute the High Powered En",
-            "to": "By an order reported dated 10 September 2026, a three-judge bench of the Chief Justice of India Surya Kant, Justice Joymalya Bagchi and Justice V. Mohana declin"
-          },
-          {
-            "field": "establishes",
-            "from": "This closes a thread the archive left open twice. PROC-SC-006 recorded that the Court listed the matter for 10 September 2026; PROC-SC-010 recorded that a plea challenging the committee's composition was before the Court. This is what ha…",
-            "to": "This closes a thread the archive left open twice. PROC-SC-006 recorded that the Court listed the matter for 10 September 2026; PROC-SC-010 recorded that a plea challenging the committee's composition was before the Court. This is what ha…"
-          }
-        ]
-      },
-      {
-        "id": "PUB-MAH-001",
-        "kind": "External work",
-        "title": "Published item documenting the Maharashtra matter: Mumbai Police's account of 13 FIRs against more than 400 people between 18 and 22 July 2026. Reported 23 July",
-        "state": null,
-        "url": "others.html#PUB-MAH-001",
-        "fields": [
-          {
-            "field": "title",
-            "from": "Any public documentation of a Maharashtra incident.",
-            "to": "Published item documenting the Maharashtra matter: Mumbai Police's account of 13 FIRs against more than 400 people between 18 and 22 July 2026. Reported 23 July"
-          },
-          {
-            "field": "creator",
-            "from": "Creator not recorded",
-            "to": "The Week"
-          }
-        ]
-      }
-    ],
-    "summary": "32 records added · 2 states changed · 3 records edited"
   }
 ];

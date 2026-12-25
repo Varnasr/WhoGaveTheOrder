@@ -21347,11 +21347,183 @@
     "type": "COURT_DOCUMENT",
     "incidentId": "INC-0001",
     "dateOfItem": null,
-    "establishes": "Two outlets, each reporting the hearing itself, agree on the number of complaints, the one statement, the 149 newspapers, the three days of sittings and the server. The order of 2 December has not been read, so this record states what the amicus is reported to have told the court and what the bench is reported to have done, not what the order says. The date of the adjournment is given only as the second week of January 2027 (OQ-068). The two outlets differ on one point: The Telegraph says the court on 5 November asked the Committee to report within a month, while LawBeat says that after the Action Taken Report of 31 October the court directed the first fact-finding report within one month and gives no date for the direction. This record therefore does not state the date of the one-month direction. By either account the month had passed before 2 December. The Telegraph also reports that on 5 November the bench accepted the resignation of L.R. Bishnoi, a Committee member whose credentials the petitioners had questioned over his alleged proximity to a senior central officer; that is one source for that point and is not recorded as a separate fact here. The report says nothing about who authorised any force.",
+    "establishes": "Two outlets, each reporting the hearing itself, agree on the number of complaints, the one statement, the 149 newspapers, the three days of sittings and the server. The order of 2 December has not been read, so this record states what the amicus is reported to have told the court and what the bench is reported to have done, not what the order says. The date of the adjournment is given only as the second week of January 2027 (OQ-068). The two outlets differ on one point: The Telegraph says the court on 5 November asked the Committee to report within a month, while LawBeat says that after the Action Taken Report of 31 October the court directed the first fact-finding report within one month and gives no date for the direction. This record therefore does not state the date of the one-month direction. ADDED 25 December 2026: The Tribune's report of the hearing of 5 November also gives one month, so the direction dates from that hearing (PROC-SC-027). By either account the month had passed before 2 December. The Telegraph also reports that on 5 November the bench accepted the resignation of L.R. Bishnoi, a Committee member whose credentials the petitioners had questioned over his alleged proximity to a senior central officer; that is one source for that point and is not recorded as a separate fact here. The report says nothing about who authorised any force.",
     "doesNotEstablish": null,
     "sourceIds": [
       "SRC-1132",
       "SRC-1133"
+    ]
+  },
+  {
+    "id": "PROC-SC-027",
+    "kind": "Evidence",
+    "title": "On 5 November 2026 a Supreme Court bench of Chief Justice Surya Kant and Justice Joymalya Bagchi took up the High Powered Enquiry Committee's action taken repor",
+    "state": "CORROBORATED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-SC-027",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0001",
+    "dateOfItem": null,
+    "establishes": "Two outlets report the hearing itself. The order has not been read. The one-month direction is in The Tribune and, for the same date, in The Telegraph's report of 3 December (PROC-SC-026). Both outlets also report counsel's statements that no FIR had been registered over alleged police excesses and that no departmental action had been taken. Those are statements by counsel for petitioners and are not adopted here.",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1134",
+      "SRC-1135"
+    ]
+  },
+  {
+    "id": "PROC-SC-028",
+    "kind": "Evidence",
+    "title": "LiveLaw reports that at the hearing of 5 November 2026 counsel Vrinda Grover told the Supreme Court that the High Powered Enquiry Committee's report showed that",
+    "state": "REPORTED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-SC-028",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0001",
+    "dateOfItem": null,
+    "establishes": "This is one outlet's account of what counsel said about a document the archive has not read. It does not establish what the Committee's report says, what the Centre has or has not produced, or who authorised anything. The upgrade is the Committee's action taken report of 31 October 2026 or the order of 5 November.",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1135"
+    ]
+  },
+  {
+    "id": "PROC-SC-029",
+    "kind": "Evidence",
+    "title": "PTI reports that on 20 November 2026 the Supreme Court gave the petitioner one week to file a rejoinder in Swaty Singh's challenge to the de-notification of Jan",
+    "state": "REPORTED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-SC-029",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0090",
+    "dateOfItem": null,
+    "establishes": "One agency. The petition is PROC-SC-023 and the police answer to it is PROC-DEL-011. The next listing reported for it is 7 January 2027 (PROC-SC-031, and see OQ-069).",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1136"
+    ]
+  },
+  {
+    "id": "PROC-SC-030",
+    "kind": "Evidence",
+    "title": "Supreme Court Observer reports that on 26 November 2026 a bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana disposed of the Kerala Un",
+    "state": "REPORTED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-SC-030",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0081",
+    "dateOfItem": null,
+    "establishes": "The second page says it rests on published accounts and not on the order, so the two count as one source. The order has not been read. Whether removal from a site amounts to detention is reported as left open.",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1137",
+      "SRC-1138"
+    ]
+  },
+  {
+    "id": "PROC-SC-031",
+    "kind": "Evidence",
+    "title": "By an order of 8 December 2026 in Kirana Committee Delhi and another v. Union of India and others, W.P.(C) No. 1395/2026, a bench of Chief Justice Surya Kant an",
+    "state": "CORROBORATED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-SC-031",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0081",
+    "dateOfItem": null,
+    "establishes": "Two legal outlets describe the same order and cite it. The order is listed on the Supreme Court's website under Diary No. 65456/2026 as a six-page file, but its text could not be read here, so this is not VERIFIED. The dates may no longer stand: PROC-SC-032 reports that some of these matters were moved to 11 January 2027 (OQ-069). The order fixes when matters are heard. It decides nothing about any force.",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1139",
+      "SRC-1140"
+    ]
+  },
+  {
+    "id": "PROC-SC-032",
+    "kind": "Evidence",
+    "title": "LawChakra reports that on 14 December 2026 the Supreme Court postponed the journalists' contempt petitions, the pleas alleging illegal detention and other matte",
+    "state": "REPORTED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-SC-032",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0081",
+    "dateOfItem": null,
+    "establishes": "One outlet, read in its written description only. No second report and no order of 14 December was found on 25 December 2026. Which matters moved, and whether the other January dates in PROC-SC-031 stand, is OQ-069.",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1141"
+    ]
+  },
+  {
+    "id": "PROC-SC-033",
+    "kind": "Evidence",
+    "title": "A petition by SFLC.in on surveillance, W.P.(C) No. 1406/2026, is before the Supreme Court. SFLC.in says notice was issued on 3 November 2026. The order of 8 Dec",
+    "state": "CORROBORATED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-SC-033",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0081",
+    "dateOfItem": null,
+    "establishes": "The two sources agree that the petition exists and on its number. The date of notice rests on the petitioner alone, and the tagging on the reports of the order. W.P.(Crl.) No. 280/2026 is the batch in which the Enquiry Committee was constituted (PROC-SC-018).",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1142",
+      "SRC-1139"
+    ]
+  },
+  {
+    "id": "PROC-DEL-011",
+    "kind": "Evidence",
+    "title": "In a counter-affidavit reported on 3 November 2026 in Swaty Singh's petition, the Delhi Police Commissioner told the Supreme Court that a committee constituted ",
+    "state": "CORROBORATED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-DEL-011",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0090",
+    "dateOfItem": null,
+    "establishes": "Both outlets report from the affidavit, which has not been read. The Office Memorandum of 26 August and the committee's report are written documents with dates and authors. Requests for them have been refused (OVR-DEL-004).",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1143",
+      "SRC-1144"
+    ]
+  },
+  {
+    "id": "PROC-DEL-012",
+    "kind": "Evidence",
+    "title": "Scroll, citing Bar and Bench, reports on 18 November 2026 that the Delhi Police told the Supreme Court on affidavit that three complaints by women journalists a",
+    "state": "REPORTED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=PROC-DEL-012",
+    "type": "COURT_DOCUMENT",
+    "incidentId": "INC-0006",
+    "dateOfItem": null,
+    "establishes": "The complaints are INC-DEL-022. This records what the police are reported to have told the Court about complaints against their own officers. It is not a finding by a court or by the Enquiry Committee. No complainant and no officer is named here. The affidavit has not been read, and no reply by the complainants to it was read.",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1145"
+    ]
+  },
+  {
+    "id": "OVR-DEL-004",
+    "kind": "Evidence",
+    "title": "The Union Home Ministry has refused two separate RTI applications about the closing of Jantar Mantar as a protest site, citing national security under section 8",
+    "state": "CORROBORATED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=OVR-DEL-004",
+    "type": "OTHER_DOCUMENT",
+    "incidentId": "INC-0090",
+    "dateOfItem": null,
+    "establishes": "Two applications by different people, each reported from its own reply. The Wire reports that the exemption was applied to the whole application, with nothing separated out under section 10. It also reports that Delhi Police headquarters said on 9 November that information on Standing Order No. L&O/48/2026 was not available with it and passed the request to the districts, and that North-West district supplied a copy of the order. The applicant in that case is not named here. These are other people's applications. This archive has filed none.",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1146",
+      "SRC-1147"
+    ]
+  },
+  {
+    "id": "OVR-DEL-005",
+    "kind": "Evidence",
+    "title": "A Lok Sabha question asking whether the government had authorised pellet guns, electric batons and nail-studded lathis against protesters on 20 July 2026, and w",
+    "state": "REPORTED",
+    "url": "https://www.whogavetheorder.in/evidence.html?id=OVR-DEL-005",
+    "type": "OTHER_DOCUMENT",
+    "incidentId": "INC-0001",
+    "dateOfItem": null,
+    "establishes": "Both outlets read the same posted images, so this is one origin and stays REPORTED. The question put to the Home Ministry is the question this archive asks. The refusal gives a procedural reason and says nothing about whether anything was authorised. The upgrade is the Lok Sabha Secretariat's own communication. It bears on LEG-010.",
+    "doesNotEstablish": null,
+    "sourceIds": [
+      "SRC-1148",
+      "SRC-1149"
     ]
   }
 ]
