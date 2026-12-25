@@ -45,7 +45,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '24'
 
       # Exits 1 when a source returns 4xx from two different HTTP clients.
       # Server errors, client disagreements and hosts whose status codes carry

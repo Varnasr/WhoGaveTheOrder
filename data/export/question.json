@@ -662,5 +662,25 @@
     "incidentId": "INC-0001",
     "level": null,
     "evidenceIds": []
+  },
+  {
+    "id": "OQ-069",
+    "kind": "Question",
+    "title": "What did the Supreme Court order on 11 and 14 December 2026 in the petitions on the Delhi protests, which matters were moved to 11 January 2027, and do the other January dates fixed on 8 December still stand?",
+    "state": "UNANSWERED",
+    "url": "https://www.whogavetheorder.in/incident/jantar-mantar.html#OQ-069",
+    "incidentId": "INC-0001",
+    "level": null,
+    "evidenceIds": []
+  },
+  {
+    "id": "OQ-070",
+    "kind": "Question",
+    "title": "What does the High Powered Enquiry Committee's action taken report of 31 October 2026 say about material received from the Union on who authorised the firing of pellet guns on 20 July 2026?",
+    "state": "UNANSWERED",
+    "url": "https://www.whogavetheorder.in/incident/jantar-mantar.html#OQ-070",
+    "incidentId": "INC-0001",
+    "level": null,
+    "evidenceIds": []
   }
 ]

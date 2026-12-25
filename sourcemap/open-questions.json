@@ -839,5 +839,30 @@
     "blocks": [
       "PROC-SC-026"
     ]
+  },
+  {
+    "id": "OQ-069",
+    "priority": "time_critical",
+    "category": "legal_proceeding",
+    "jurisdiction": "delhi",
+    "question": "What did the Supreme Court order on 11 and 14 December 2026 in the petitions on the Delhi protests, which matters were moved to 11 January 2027, and do the other January dates fixed on 8 December still stand?",
+    "why_it_matters": "The order of 8 December gave each group of petitions its own date (PROC-SC-031). LawChakra reports that on 14 December the contempt petitions, the detention pleas and other matters went to 11 January (PROC-SC-032). No report of the hearing listed for 11 December was found on 25 December 2026. Until the orders are read, a reader planning to follow these cases cannot rely on any January date.",
+    "lawful_route": "Read the orders of 11 and 14 December 2026 and the cause lists on the Supreme Court's website (sci.gov.in), starting from Diary No. 65456/2026.",
+    "blocks": [
+      "PROC-SC-031",
+      "PROC-SC-032"
+    ]
+  },
+  {
+    "id": "OQ-070",
+    "priority": "high",
+    "category": "legal_proceeding",
+    "jurisdiction": "delhi",
+    "question": "What does the High Powered Enquiry Committee's action taken report of 31 October 2026 say about material received from the Union on who authorised the firing of pellet guns on 20 July 2026?",
+    "why_it_matters": "Counsel is reported to have told the Supreme Court on 5 November that the report shows the Centre has produced no such material (PROC-SC-028). The report is a document filed in court. It would show what the Committee asked for and what it was given, on the question this archive exists to ask.",
+    "lawful_route": "Ask the Committee's Member Secretary whether the report will be published, check the Supreme Court Orders page on hpec.nic.in, or apply for a certified copy under the Supreme Court Rules.",
+    "blocks": [
+      "PROC-SC-028"
+    ]
   }
 ]
