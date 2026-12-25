@@ -5,6 +5,234 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "b1f614cacc",
+    "date": "2026-12-25T02:57:45Z",
+    "subject": "Add the 2026 page, the late-year court records and maintenance (#133)",
+    "added": [
+      {
+        "id": "PROC-SC-027",
+        "kind": "Evidence",
+        "title": "On 5 November 2026 a Supreme Court bench of Chief Justice Surya Kant and Justice Joymalya Bagchi took up the High Powered Enquiry Committee's action taken repor",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-027"
+      },
+      {
+        "id": "PROC-SC-028",
+        "kind": "Evidence",
+        "title": "LiveLaw reports that at the hearing of 5 November 2026 counsel Vrinda Grover told the Supreme Court that the High Powered Enquiry Committee's report showed that",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-SC-028"
+      },
+      {
+        "id": "PROC-SC-029",
+        "kind": "Evidence",
+        "title": "PTI reports that on 20 November 2026 the Supreme Court gave the petitioner one week to file a rejoinder in Swaty Singh's challenge to the de-notification of Jan",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-SC-029"
+      },
+      {
+        "id": "PROC-SC-030",
+        "kind": "Evidence",
+        "title": "Supreme Court Observer reports that on 26 November 2026 a bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana disposed of the Kerala Un",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-SC-030"
+      },
+      {
+        "id": "PROC-SC-031",
+        "kind": "Evidence",
+        "title": "By an order of 8 December 2026 in Kirana Committee Delhi and another v. Union of India and others, W.P.(C) No. 1395/2026, a bench of Chief Justice Surya Kant an",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-031"
+      },
+      {
+        "id": "PROC-SC-032",
+        "kind": "Evidence",
+        "title": "LawChakra reports that on 14 December 2026 the Supreme Court postponed the journalists' contempt petitions, the pleas alleging illegal detention and other matte",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-SC-032"
+      },
+      {
+        "id": "PROC-SC-033",
+        "kind": "Evidence",
+        "title": "A petition by SFLC.in on surveillance, W.P.(C) No. 1406/2026, is before the Supreme Court. SFLC.in says notice was issued on 3 November 2026. The order of 8 Dec",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-033"
+      },
+      {
+        "id": "PROC-DEL-011",
+        "kind": "Evidence",
+        "title": "In a counter-affidavit reported on 3 November 2026 in Swaty Singh's petition, the Delhi Police Commissioner told the Supreme Court that a committee constituted ",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-DEL-011"
+      },
+      {
+        "id": "PROC-DEL-012",
+        "kind": "Evidence",
+        "title": "Scroll, citing Bar and Bench, reports on 18 November 2026 that the Delhi Police told the Supreme Court on affidavit that three complaints by women journalists a",
+        "state": "REPORTED",
+        "url": "evidence.html?id=PROC-DEL-012"
+      },
+      {
+        "id": "OVR-DEL-004",
+        "kind": "Evidence",
+        "title": "The Union Home Ministry has refused two separate RTI applications about the closing of Jantar Mantar as a protest site, citing national security under section 8",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=OVR-DEL-004"
+      },
+      {
+        "id": "OVR-DEL-005",
+        "kind": "Evidence",
+        "title": "A Lok Sabha question asking whether the government had authorised pellet guns, electric batons and nail-studded lathis against protesters on 20 July 2026, and w",
+        "state": "REPORTED",
+        "url": "evidence.html?id=OVR-DEL-005"
+      },
+      {
+        "id": "SRC-1134",
+        "kind": "Source",
+        "title": "The Tribune (Satya Prakash), 5 Nov 2026",
+        "state": null,
+        "url": "https://www.tribuneindia.com/news/delhi/cjp-protests-probe-panel-hardly-received-any-complaints-on-jantar-mantar-stir-violence-says-sc"
+      },
+      {
+        "id": "SRC-1135",
+        "kind": "Source",
+        "title": "LiveLaw, 5 Nov 2026",
+        "state": null,
+        "url": "https://www.livelaw.in/top-stories/student-protest-violence-supreme-court-allows-enquiry-panel-to-examine-materials-submitted-by-petitioners-on-behalf-of-victims-557473"
+      },
+      {
+        "id": "SRC-1136",
+        "kind": "Source",
+        "title": "PTI, 20 Nov 2026",
+        "state": null,
+        "url": "https://www.ptinews.com/story/national/sc-grants-one-week-to-petitioner-to-file-rejoinder-in-jantar-mantar-protest-site-case/4277757"
+      },
+      {
+        "id": "SRC-1137",
+        "kind": "Source",
+        "title": "Supreme Court Observer (Namrata Banerjee), 26 Nov 2026",
+        "state": null,
+        "url": "https://www.scobserver.in/journal/delhi-cec-protests-who-qualifies-as-a-journalist-sc-to-examine-scope-of-press-protection"
+      },
+      {
+        "id": "SRC-1138",
+        "kind": "Source",
+        "title": "HRU Legal, 27 Nov 2026",
+        "state": null,
+        "url": "https://www.hrulegal.com/legal-updates/supreme-court-sends-delhi-protest-journalist-complaints-to-inquiry-committee-accredited-journalists-kerala-union-of-working-journalists-2026"
+      },
+      {
+        "id": "SRC-1139",
+        "kind": "Source",
+        "title": "Legal Republic (Umang Sultania), 10 Dec 2026",
+        "state": null,
+        "url": "https://www.legalrepublic.in/supreme-court/kirana-committee-delhi-v-union-of-india-supreme-court-protest-petitions-schedule/"
+      },
+      {
+        "id": "SRC-1140",
+        "kind": "Source",
+        "title": "LawChakra (Suresh Ajith), 9 Dec 2026",
+        "state": null,
+        "url": "https://lawchakra.in/supreme-court/protest-restrictions/"
+      },
+      {
+        "id": "SRC-1141",
+        "kind": "Source",
+        "title": "LawChakra (video), 15 Dec 2026",
+        "state": null,
+        "url": "https://www.youtube.com/watch?v=D0TZkws_T_A"
+      },
+      {
+        "id": "SRC-1142",
+        "kind": "Source",
+        "title": "SFLC.in, litigation page",
+        "state": null,
+        "url": "https://sflc.in/litigation/sflc-in-v-union-of-india-w-p-c-1406-of-2026"
+      },
+      {
+        "id": "SRC-1143",
+        "kind": "Source",
+        "title": "LiveLaw (Debby Jain), 3 Nov 2026",
+        "state": null,
+        "url": "https://www.livelaw.in/top-stories/supreme-court-denotification-of-jantar-mantar-delhi-police-response-3-alternate-protest-sites-identified-ramlila-maidan-law-and-order-new-parliament-557137"
+      },
+      {
+        "id": "SRC-1144",
+        "kind": "Source",
+        "title": "ANI, 3 Nov 2026",
+        "state": null,
+        "url": "https://www.aninews.in/news/national/general-news/jantar-mantar-denotification-delhi-police-says-mha-panel-found-site-unsuitable-decision-predates-sc-order20261103211210/"
+      },
+      {
+        "id": "SRC-1145",
+        "kind": "Source",
+        "title": "Scroll, 18 Nov 2026",
+        "state": null,
+        "url": "https://scroll.in/latest/1097151/cec-protests-delhi-police-says-sexual-assault-case-against-officers-by-women-journalists-closed"
+      },
+      {
+        "id": "SRC-1146",
+        "kind": "Source",
+        "title": "Newslaundry (Basant Kumar), 24 Nov 2026",
+        "state": null,
+        "url": "https://www.newslaundry.com/2026/11/24/who-suggested-de-notifying-jantar-mantar-as-a-protest-site-govt-gives-no-answer-cites-national-security"
+      },
+      {
+        "id": "SRC-1147",
+        "kind": "Source",
+        "title": "The Wire, 28 Nov 2026",
+        "state": null,
+        "url": "https://thewire.in/government/home-ministry-declines-information-on-closure-of-jantar-mantar-citing-national-security"
+      },
+      {
+        "id": "SRC-1148",
+        "kind": "Source",
+        "title": "Hindustan Times, 22 Dec 2026",
+        "state": null,
+        "url": "https://www.hindustantimes.com/india-news/asking-questions-is-a-crime-now-rahul-gandhi-says-queries-blocked-in-parliament-101797921256635.html"
+      },
+      {
+        "id": "SRC-1149",
+        "kind": "Source",
+        "title": "Scroll, 22 Dec 2026",
+        "state": null,
+        "url": "https://scroll.in/latest/1097911/parliament-asking-questions-is-a-crime-now-queries-blocked-alleges-rahul-gandhi"
+      },
+      {
+        "id": "OQ-069",
+        "kind": "Question",
+        "title": "What did the Supreme Court order on 11 and 14 December 2026 in the petitions on the Delhi protests, which matters were moved to 11 January 2027, and do the other January dates fixed on 8 December still stand?",
+        "state": "UNANSWERED",
+        "url": "incident/jantar-mantar.html#OQ-069"
+      },
+      {
+        "id": "OQ-070",
+        "kind": "Question",
+        "title": "What does the High Powered Enquiry Committee's action taken report of 31 October 2026 say about material received from the Union on who authorised the firing of pellet guns on 20 July 2026?",
+        "state": "UNANSWERED",
+        "url": "incident/jantar-mantar.html#OQ-070"
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "id": "PROC-SC-026",
+        "kind": "Evidence",
+        "title": "On 2 December 2026 the amicus curiae told a Supreme Court bench of Justice Joymalya Bagchi and Justice V. Mohana that the High Powered Enquiry Committee had rec",
+        "state": "CORROBORATED",
+        "url": "evidence.html?id=PROC-SC-026",
+        "fields": [
+          {
+            "field": "establishes",
+            "from": "Two outlets, each reporting the hearing itself, agree on the number of complaints, the one statement, the 149 newspapers, the three days of sittings and the server. The order of 2 December has not been read, so this record states what th…",
+            "to": "Two outlets, each reporting the hearing itself, agree on the number of complaints, the one statement, the 149 newspapers, the three days of sittings and the server. The order of 2 December has not been read, so this record states what th…"
+          }
+        ]
+      }
+    ],
+    "summary": "29 records added · 1 record edited"
+  },
+  {
     "commit": "91b4589c4e",
     "date": "2026-12-24T09:05:50Z",
     "subject": "Sweep log and archived copies for 2026-12-24 [skip ci]",
@@ -27660,57 +27888,5 @@ WGO.changes = [
       }
     ],
     "summary": "4 records edited"
-  },
-  {
-    "commit": "9861e91ecf",
-    "date": "2026-09-23T07:55:55Z",
-    "subject": "Sweep log and archived copies for 2026-09-23 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0093",
-        "kind": "Source",
-        "title": "Business Standard",
-        "state": null,
-        "url": "https://www.business-standard.com/india-news/mumbai-police-books-400-for-protests-without-permission-registers-13-firs-126072300083_1.html",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260824230350/https://www.business-standard.com/india-news/mumbai-police-books-400-for-protests-without-permission-registers-13-firs-126072300083_1.html"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0086",
-        "kind": "Source",
-        "title": "Deccan Herald",
-        "state": null,
-        "url": "https://www.deccanherald.com/india/delhi/in-the-interest-of-public-safety-mha-suspends-mobile-internet-services-within-15-km-radius-of-jantar-mantar-till-midnight-4084755",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260724045157/https://www.deccanherald.com/india/delhi/in-the-interest-of-public-safety-mha-suspends-mobile-internet-services-within-15-km-radius-of-jantar-mantar-till-midnight-4084755"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0091",
-        "kind": "Source",
-        "title": "Internet Freedom Foundation",
-        "state": null,
-        "url": "https://internetfreedom.in/iff-condemns-the-internet-shutdown-in-parts-of-central-delhi-no-suspension-order-has-been-made-public/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260923020120/https://internetfreedom.in/iff-condemns-the-internet-shutdown-in-parts-of-central-delhi-no-suspension-order-has-been-made-public/"
-          }
-        ]
-      }
-    ],
-    "summary": "3 records edited"
   }
 ];

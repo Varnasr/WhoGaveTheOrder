@@ -114,14 +114,16 @@ function main() {
     const canonical = file === 'index.html' ? `${siteUrl}/` : `${siteUrl}/${file}`;
     const image = `${siteUrl}/og/${name}.png`;
     const shortTitle = unesc(title).replace(/\s*\|\s*WhoGaveTheOrder\.in$/, '');
-    const alt = `${shortTitle}. ${SITE_NAME}`;
+    // The home page's title is already "site name | tagline", so the site name is not added again.
+    const isHome = file === 'index.html';
+    const alt = isHome ? shortTitle.replace(' | ', ': ') : `${shortTitle}. ${SITE_NAME}`;
 
     cards.push(card('page', name, { title: file === 'index.html' ? 'Who gave the order?' : shortTitle, line: description, state: null, stateLabel: '', order: '', count: 0 }));
 
     const jsonld = [{
       '@context': 'https://schema.org',
       '@type': file === 'index.html' ? 'WebSite' : 'WebPage',
-      name: shortTitle,
+      name: isHome ? SITE_NAME : shortTitle,
       description,
       url: canonical,
       inLanguage: isHindi ? 'hi-IN' : 'en-IN',
