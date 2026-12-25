@@ -4080,8 +4080,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.tribuneindia.com/news/archive/nation/amu-jinnah-row-turns-violent-583533",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20210506124037/https://www.tribuneindia.com/news/archive/nation/amu-jinnah-row-turns-violent-583533",
+    "archivedOn": "2026-12-25",
     "sha256": null,
     "originatesFrom": null
   },
@@ -4091,8 +4091,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.theweek.in/news/india/2018/05/03/violence-hits-amu-campus-over-jinnah-portrait.html",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20191023010438/https://www.theweek.in/news/india/2018/05/03/violence-hits-amu-campus-over-jinnah-portrait.html",
+    "archivedOn": "2026-12-25",
     "sha256": null,
     "originatesFrom": "PTI"
   },
@@ -4102,8 +4102,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://vice.com/en/article/hindutva-and-police-violence-have-amu-students-bleeding-for-an-80-year-old-portrait",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20250811212132/https://www.vice.com/en/article/hindutva-and-police-violence-have-amu-students-bleeding-for-an-80-year-old-portrait/",
+    "archivedOn": "2026-12-25",
     "sha256": null,
     "originatesFrom": "ANI for the injury figure"
   },
