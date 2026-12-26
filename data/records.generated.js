@@ -4124,8 +4124,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://sabrangindia.in/article/struggle-not-jinnah-against-hindutva-goons-who-created-nuisance-amu-students",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20220127154041/https://sabrangindia.in/article/struggle-not-jinnah-against-hindutva-goons-who-created-nuisance-amu-students",
+    "archivedOn": "2026-12-26",
     "sha256": null,
     "originatesFrom": "Compiles other outlets including The Wire"
   },
@@ -4135,8 +4135,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.newsclick.in/jinnah-portrait-magisterial-probe-suggests-police-intelligence-lapses-behind-amu-violence",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20231004094750/https://www.newsclick.in/jinnah-portrait-magisterial-probe-suggests-police-intelligence-lapses-behind-amu-violence",
+    "archivedOn": "2026-12-26",
     "sha256": null,
     "originatesFrom": "Interview with the Additional District Magistrate (Finance) who conducted the probe; the report itself was not seen by the author as far as the article shows"
   },
@@ -4146,8 +4146,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.deccanchronicle.com/nation/current-affairs/020518/protests-clashes-aligarh-muslim-university-muhammad-ali-jinnah-photo.html",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20250823203001/https://www.deccanchronicle.com/nation/current-affairs/020518/protests-clashes-aligarh-muslim-university-muhammad-ali-jinnah-photo.html",
+    "archivedOn": "2026-12-26",
     "sha256": null,
     "originatesFrom": null
   },
