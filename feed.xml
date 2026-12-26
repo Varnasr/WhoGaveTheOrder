@@ -3,10 +3,19 @@
   <title>WhoGaveTheOrder.in: changes to the record</title>
   <subtitle>Every record that has been added, moved between states, or edited.</subtitle>
   <id>tag:whogavetheorder.in,2026:feed</id>
-  <updated>2026-12-25T02:57:45Z</updated>
+  <updated>2026-12-25T09:19:35Z</updated>
   <link href="https://www.whogavetheorder.in/"/>
   <link rel="self" href="https://www.whogavetheorder.in/feed.xml"/>
   <rights>Reuse with attribution</rights>
+  <entry>
+    <title>3 records edited</title>
+    <id>tag:whogavetheorder.in,2026:change/11cc5aeb42</id>
+    <updated>2026-12-25T09:19:35Z</updated>
+    <link href="https://www.whogavetheorder.in/changes.html#11cc5aeb42"/>
+    <content type="html">
+      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0397: Tribune News Service, Shahira Naim, 2 May 2018 (updated 3 May 2018)&lt;/li&gt;&lt;li&gt;Edited Source SRC-0398: The Week, PTI copy, 3 May 2018&lt;/li&gt;&lt;li&gt;Edited Source SRC-0399: VICE, Zeyad Masroor Khan, 3 May 2018&lt;/li&gt;&lt;/ul&gt;
+    </content>
+  </entry>
   <entry>
     <title>29 records added · 1 record edited</title>
     <id>tag:whogavetheorder.in,2026:change/b1f614cacc</id>
@@ -446,15 +455,6 @@
     <link href="https://www.whogavetheorder.in/changes.html#cd19563fb8"/>
     <content type="html">
       &lt;ul&gt;&lt;li&gt;Edited Source SRC-0198: National Human Rights Commission press release, 20 December 2019&lt;/li&gt;&lt;li&gt;Edited Source SRC-0217: The Tribune&lt;/li&gt;&lt;li&gt;Edited Source SRC-0223: SabrangIndia&lt;/li&gt;&lt;li&gt;Edited Source SRC-0224: The Logical Indian&lt;/li&gt;&lt;/ul&gt;
-    </content>
-  </entry>
-  <entry>
-    <title>4 records edited</title>
-    <id>tag:whogavetheorder.in,2026:change/b85b96f5f2</id>
-    <updated>2026-11-01T09:31:43Z</updated>
-    <link href="https://www.whogavetheorder.in/changes.html#b85b96f5f2"/>
-    <content type="html">
-      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0196: Bar &amp;amp; Bench&lt;/li&gt;&lt;li&gt;Edited Source SRC-0216: Al Jazeera&lt;/li&gt;&lt;li&gt;Edited Source SRC-0220: SabrangIndia&lt;/li&gt;&lt;li&gt;Edited Source SRC-0222: Times of India&lt;/li&gt;&lt;/ul&gt;
     </content>
   </entry>
 </feed>

@@ -1,11 +1,12 @@
 {
   "run": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "targets": 9,
-    "findings": 3,
+    "findings": 1,
     "outcomes": {
       "nothing-published": 1,
-      "changed-no-match": 2,
+      "changed-no-match": 1,
+      "no-match": 1,
       "ok": 6
     }
   },
@@ -14,32 +15,8 @@
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVZUV2ZJczg0UjlDTC1XOUt6WWVnTHlmbUdOM2NXZmVWZUdkOHp1cU9IeGxYUi1sUUs0YWNBN1JuSkFsYUJIeFIxazRFMFBSX0FZQVpRalNyOTFfdV8xeHNwaW4wejVKZWpGQS1mUkc0My1sNmRQOGw5N3FVU0M1bEQycElmbEo5YkprUmNLanZBLTZ6dGJVUTI3Y2trUVlBa182SFhMSjhUbGh1aElfUEhsUFVmNWJ3MkRJZWZUVWZtZERSV1pINnpoUnrSAdMBQVVfeXFMTUxySzQ0RWNoeWhjOHZhVVhWMTF2LTVzMXV0RU9QbC1wSC1kSkVIU0hkUEVlQUdmek9mMU1qOGp5aWYxa3JQaUdoRFVMZnJER0VJMGt6MzR5eWdxME1mUG1oMHZLaTNKVXNGaXVoYmtkRHRpd2toVjhZRXE4aW9nQ1JodjJHSGRKWWk5ZmFRaENJQlFWWUU2SGhzNDBpMHN3SlBEXzluLXJMVUVpdksxRW1TTVpjbjUwOThrZXdKSzRRS01mZW44NW5PalhCSWE1MkRnMA?oc=5",
-      "date": "Fri, 25 Dec 2026 06:34:45 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Supreme Court Issues Notice On Jantar Mantar De-Notification, Asks If Authorities Applied Mind To Site - LawChakra",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VYXFlZ3M0WjhVYW44cTNZMmE3WDFQTG45VmZDdy1hSWpITnRhdTVTUWpzeDBKaDZUaEV5eUhiZlREU0lDcVZxb09FY21sdFF2TnZONHJVM1U2S0U4d2JLV25qcXQzNmM?oc=5",
-      "date": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Delhi Police arrested thousands far away from Jantar Mantar. Was this legal? - Scroll.in",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2lCQ1p6U21BSGRuUUtrN0xaR19sT01OUW9Dbk9Xd180dmh5WXdxRzBNcWlaWEM4QnVIaGNDdEpBQ0s3ZzRtZUdad0NNeEdqWkNSQW1SeUtmMWszVVZnMHNWMjRXaEZLUkJ1NGpFbXNkdUt0ZmxRSnUzb3B6akRlSzVjRjVqbzB3Z2JoSjJmTzhKRW81RFNaRXBFOHVCMnh2ejQ4ZVlHTFJidkVTeVHSAbMBQVVfeXFMUGI0UExlajVUUFB3eEMzVDh1b3FsdVBLVGhnX2FqVjREcG1uTjBoVkhOVE9nZnpRRUhMZ1RnQVpERXh4R01lVXlXQ3NmbmdUTXdmSmhvVEFxVk9EOFh6MDVXSUY2YVN6a3RPaFhMUklvempuai1ETDdfMzFSTklHcklHWnF6bUxZeGJlZmZINEtYVnQxdzVWLXhBYmNsV0VHWkxGbE1Sc0l4V3REOFFTT3dtQms?oc=5",
+      "title": "Jantar Mantar de-notified as designated protest site; Delhi Police names three alternatives - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEZjNzNiZmloNnhMMmdIa2tNc2VKOTVOUGVuQzc2cWE4LWpOdURpUE4wcmR3d3BiX2hwQTZDVGV4Q3JveFItdHR6d0U5aGk3QndncGMyb0pHd1k4OTlmeG5nNlh3bW1WQ0ZKYS1NUmtld3otS2ZWMnA3a3dVcFhrVHZBWC1MLUNOdUVtV3JYeF9TcG95Vm9PcnlMZDVuX1JUWUdtd1ZZQ1VGVnR0UkY0N2w4OW9aVkU?oc=5",
       "date": "Mon, 12 Oct 2026 07:00:00 GMT",
       "terms": [
         "Jantar Mantar"
@@ -50,7 +27,7 @@
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_25.12.2026.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_26.12.2026.pdf",
       "status": 404,
       "outcome": "nothing-published"
     },
@@ -66,7 +43,7 @@
       "url": "https://nhrc.nic.in/media/press-release",
       "status": 200,
       "method": "html",
-      "outcome": "changed-no-match"
+      "outcome": "no-match"
     },
     {
       "id": "eparlib",
@@ -81,7 +58,7 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 6,
+      "items": 8,
       "matched": 0
     },
     {
@@ -90,7 +67,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 3
+      "matched": 1
     },
     {
       "id": "news-cases",

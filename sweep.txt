@@ -1,28 +1,18 @@
-Sweep 2026-12-25: 9 targets, 117 watch terms.
+Sweep 2026-12-26: 9 targets, 117 watch terms.
   nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
-  changed-no-match   nhrc-press
+  no-match           nhrc-press
   ok                 eparlib  20 item(s), 0 matched
-  ok                 barandbench  6 item(s), 0 matched
-  ok                 news-delhi  100 item(s), 3 matched
+  ok                 barandbench  8 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 1 matched
   ok                 news-cases  48 item(s), 0 matched
   ok                 news-frt  100 item(s), 0 matched
   ok                 news-bihar  100 item(s), 0 matched
 
-3 thing(s) to look at:
+1 thing(s) to look at:
 
 · [NEW_ITEM] News: Jantar Mantar and the police action
-  Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines - The Indian Express
-  https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVZUV2ZJczg0UjlDTC1XOUt6WWVnTHlmbUdOM2NXZmVWZUdkOHp1cU9IeGxYUi1sUUs0YWNBN1JuSkFsYUJIeFIxazRFMFBSX0FZQVpRalNyOTFfdV8xeHNwaW4wejVKZWpGQS1mUkc0My1sNmRQOGw5N3FVU0M1bEQycElmbEo5YkprUmNLanZBLTZ6dGJVUTI3Y2trUVlBa182SFhMSjhUbGh1aElfUEhsUFVmNWJ3MkRJZWZUVWZtZERSV1pINnpoUnrSAdMBQVVfeXFMTUxySzQ0RWNoeWhjOHZhVVhWMTF2LTVzMXV0RU9QbC1wSC1kSkVIU0hkUEVlQUdmek9mMU1qOGp5aWYxa3JQaUdoRFVMZnJER0VJMGt6MzR5eWdxME1mUG1oMHZLaTNKVXNGaXVoYmtkRHRpd2toVjhZRXE4aW9nQ1JodjJHSGRKWWk5ZmFRaENJQlFWWUU2SGhzNDBpMHN3SlBEXzluLXJMVUVpdksxRW1TTVpjbjUwOThrZXdKSzRRS01mZW44NW5PalhCSWE1MkRnMA?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Supreme Court Issues Notice On Jantar Mantar De-Notification, Asks If Authorities Applied Mind To Site - LawChakra
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VYXFlZ3M0WjhVYW44cTNZMmE3WDFQTG45VmZDdy1hSWpITnRhdTVTUWpzeDBKaDZUaEV5eUhiZlREU0lDcVZxb09FY21sdFF2TnZONHJVM1U2S0U4d2JLV25qcXQzNmM?oc=5
-  matched: Jantar Mantar
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  Delhi Police arrested thousands far away from Jantar Mantar. Was this legal? - Scroll.in
-  https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2lCQ1p6U21BSGRuUUtrN0xaR19sT01OUW9Dbk9Xd180dmh5WXdxRzBNcWlaWEM4QnVIaGNDdEpBQ0s3ZzRtZUdad0NNeEdqWkNSQW1SeUtmMWszVVZnMHNWMjRXaEZLUkJ1NGpFbXNkdUt0ZmxRSnUzb3B6akRlSzVjRjVqbzB3Z2JoSjJmTzhKRW81RFNaRXBFOHVCMnh2ejQ4ZVlHTFJidkVTeVHSAbMBQVVfeXFMUGI0UExlajVUUFB3eEMzVDh1b3FsdVBLVGhnX2FqVjREcG1uTjBoVkhOVE9nZnpRRUhMZ1RnQVpERXh4R01lVXlXQ3NmbmdUTXdmSmhvVEFxVk9EOFh6MDVXSUY2YVN6a3RPaFhMUklvempuai1ETDdfMzFSTklHcklHWnF6bUxZeGJlZmZINEtYVnQxdzVWLXhBYmNsV0VHWkxGbE1Sc0l4V3REOFFTT3dtQms?oc=5
+  Jantar Mantar de-notified as designated protest site; Delhi Police names three alternatives - News On AIR
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxQVEZjNzNiZmloNnhMMmdIa2tNc2VKOTVOUGVuQzc2cWE4LWpOdURpUE4wcmR3d3BiX2hwQTZDVGV4Q3JveFItdHR6d0U5aGk3QndncGMyb0pHd1k4OTlmeG5nNlh3bW1WQ0ZKYS1NUmtld3otS2ZWMnA3a3dVcFhrVHZBWC1MLUNOdUVtV3JYeF9TcG95Vm9PcnlMZDVuX1JUWUdtd1ZZQ1VGVnR0UkY0N2w4OW9aVkU?oc=5
   matched: Jantar Mantar
 
