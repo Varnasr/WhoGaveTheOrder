@@ -5,6 +5,58 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "dde5734d26",
+    "date": "2026-12-26T08:56:21Z",
+    "subject": "Sweep log and archived copies for 2026-12-26 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0401",
+        "kind": "Source",
+        "title": "SabrangIndia, Sushmita, 7 May 2018",
+        "state": null,
+        "url": "https://sabrangindia.in/article/struggle-not-jinnah-against-hindutva-goons-who-created-nuisance-amu-students",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20220127154041/https://sabrangindia.in/article/struggle-not-jinnah-against-hindutva-goons-who-created-nuisance-amu-students"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0402",
+        "kind": "Source",
+        "title": "Newsclick, Abdul Alim Jafri, 8 January 2019",
+        "state": null,
+        "url": "https://www.newsclick.in/jinnah-portrait-magisterial-probe-suggests-police-intelligence-lapses-behind-amu-violence",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20231004094750/https://www.newsclick.in/jinnah-portrait-magisterial-probe-suggests-police-intelligence-lapses-behind-amu-violence"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0403",
+        "kind": "Source",
+        "title": "Deccan Chronicle, DC Correspondent, 2 May 2018",
+        "state": null,
+        "url": "https://www.deccanchronicle.com/nation/current-affairs/020518/protests-clashes-aligarh-muslim-university-muhammad-ali-jinnah-photo.html",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20250823203001/https://www.deccanchronicle.com/nation/current-affairs/020518/protests-clashes-aligarh-muslim-university-muhammad-ali-jinnah-photo.html"
+          }
+        ]
+      }
+    ],
+    "summary": "3 records edited"
+  },
+  {
     "commit": "11cc5aeb42",
     "date": "2026-12-25T09:19:35Z",
     "subject": "Sweep log and archived copies for 2026-12-25 [skip ci]",
@@ -27578,85 +27630,5 @@ WGO.changes = [
       }
     ],
     "summary": "24 records added · 7 records edited"
-  },
-  {
-    "commit": "c77c4b988b",
-    "date": "2026-09-27T08:26:32Z",
-    "subject": "Sweep log and archived copies for 2026-09-27 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0103",
-        "kind": "Source",
-        "title": "MediaNama",
-        "state": null,
-        "url": "https://www.medianama.com/2026/09/223-delhi-polices-facial-recognition-jantar-mantar/",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260926075615/https://www.medianama.com/2026/09/223-delhi-polices-facial-recognition-jantar-mantar/"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0107",
-        "kind": "Source",
-        "title": "Onmanorama",
-        "state": null,
-        "url": "https://www.onmanorama.com/news/kerala/2026/07/24/kochi-police-book-rapper-vedan-99-others-over-cjp-solidarity-protest.html",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260729173925/https://www.onmanorama.com/news/kerala/2026/07/24/kochi-police-book-rapper-vedan-99-others-over-cjp-solidarity-protest.html"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0108",
-        "kind": "Source",
-        "title": "Deccan Chronicle",
-        "state": null,
-        "url": "https://www.deccanchronicle.com/southern-states/kerala/kerala-police-book-100-including-popular-rapper-vedan-for-holding-a-meet-in-support-of-cjp-1973635",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260729225330/https://www.deccanchronicle.com/southern-states/kerala/kerala-police-book-100-including-popular-rapper-vedan-for-holding-a-meet-in-support-of-cjp-1973635"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0109",
-        "kind": "Source",
-        "title": "The Federal",
-        "state": null,
-        "url": "https://thefederal.com/category/news/neet-protest-which-states-have-withdrawn-cases-protesters-251702",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20260927082602/https://thefederal.com/category/news/neet-protest-which-states-have-withdrawn-cases-protesters-251702"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0111",
-        "kind": "Source",
-        "title": "The Week",
-        "state": null,
-        "url": "https://www.theweek.in/news/india/2026/07/28/neet-ug-protest-case-withdrawal.html",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20260728095702/https://www.theweek.in/news/india/2026/07/28/neet-ug-protest-case-withdrawal.html"
-          }
-        ]
-      }
-    ],
-    "summary": "5 records edited"
   }
 ];

@@ -1,18 +1,6 @@
 {
   "runs": [
     {
-      "date": "2026-09-27",
-      "targets": 9,
-      "findings": 15,
-      "outcomes": {
-        "nothing-published": 1,
-        "changed-no-match": 1,
-        "no-match": 1,
-        "unreachable": 1,
-        "ok": 5
-      }
-    },
-    {
       "date": "2026-09-28",
       "targets": 9,
       "findings": 7,
@@ -1001,6 +989,17 @@
         "no-match": 1,
         "ok": 6
       }
+    },
+    {
+      "date": "2026-12-27",
+      "targets": 9,
+      "findings": 4,
+      "outcomes": {
+        "nothing-published": 1,
+        "changed-no-match": 2,
+        "ok": 2,
+        "unreachable": 4
+      }
     }
   ],
   "seen": {
@@ -1010,18 +1009,17 @@
       "method": "pdf-text"
     },
     "delhi-hc-judgments": {
-      "fingerprint": "8a6a6b6ca64ad925",
-      "lastChecked": "2026-12-26",
+      "fingerprint": "dfdd17852d208a8f",
+      "lastChecked": "2026-12-27",
       "method": "html"
     },
     "nhrc-press": {
-      "fingerprint": "e3c909b68135241b",
-      "lastChecked": "2026-12-26",
+      "fingerprint": "6268fea86f23ef16",
+      "lastChecked": "2026-12-27",
       "method": "html"
     },
     "barandbench": {
       "items": [
-        "ff02a8d0c29ec521",
         "c0ee6224f7c48a92",
         "ed516d798563dcb1",
         "65e70ae11806b669",
@@ -1820,9 +1818,10 @@
         "188f9621be401bc3",
         "b487bd8d9201ccb1",
         "5c540da49d5a15e8",
-        "817f18ad6b517682"
+        "817f18ad6b517682",
+        "3aecd5c1f6307c32"
       ],
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2026-12-27"
     },
     "news-delhi": {
       "items": [
@@ -3631,7 +3630,7 @@
         "43eff57a37581924",
         "82e1598d3186eb96"
       ],
-      "lastChecked": "2026-12-26"
+      "lastChecked": "2026-12-27"
     }
   }
 }
