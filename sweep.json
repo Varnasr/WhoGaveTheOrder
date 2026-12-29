@@ -1,54 +1,44 @@
 {
   "run": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "targets": 9,
-    "findings": 3,
+    "findings": 2,
     "outcomes": {
       "nothing-published": 1,
-      "no-match": 1,
-      "changed-no-match": 1,
-      "ok": 5,
-      "unreachable": 1
+      "changed-no-match": 2,
+      "ok": 6
     }
   },
   "findings": [
     {
       "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Permission denied, says Delhi Police for CJP Jantar Mantar protest tomorrow - The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ2NEUmlMT2VwclNFalFRS0picGZuVzZvaW9XckdQT1JYNWRIZy1xQmQxcHMxNnpuRldzSFlUTHExS1JCSU9SUjQ3RkFYTnRaYS15OTc5UjRxemlfOWxzRWdLUnJSOXE2QkFZVWc0Sk04aC1lSHhrR2Ztd3pjMlZMbjBWYm1XUWxlcDh1NXhNLXpuSC1TaFMwS0gycm9CUjdzYlhuZ3VQSEg1THl1WUdPQlp1aU5ZcTVSLXBHZEF6aw?oc=5",
-      "date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "target": "eparlib",
+      "label": "Parliamentary library (eLibrary Sansad)",
+      "title": "Centrally Protected Monuments under ASI",
+      "url": "https://elibrary.sansad.in/handle/123456789/1544149",
+      "date": "Mon, 21 Dec 2026 00:00:00 GMT",
       "terms": [
-        "Jantar Mantar"
+        "\"Jantar Mantar\" OR \"Cockroach Janta Party\" (library search)"
       ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
+      "note": "Answered questions and debates are published here as PDFs. A Home Ministry answer would be the Union speaking on its own record about the force it controls. Until 9 December 2026 this target was https://eparlib.sansad.in/, which the sweep never reached: sourcemap/watch-log.json holds no entry for it among the pages it has fetched, and on 9 December 2026 the host reset the TLS handshake and the proxy reported an upstream connection timeout. The same library is now served by eLibrary Sansad (DSpace 7.4), whose community list includes 'Digital Business Document (eParlib)'. This is its OpenSearch feed for the two phrases, newest accession first: the full text is searched, so an item's title need not carry the phrase."
     },
     {
       "kind": "NEW_ITEM",
       "target": "news-delhi",
       "label": "News: Jantar Mantar and the police action",
-      "title": "No more protests at Jantar Mantar: Delhi Police names three new alternative venues | Ground Report - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWi1xQUdoaFJLdENIY0tFZEtzYmxud2o0OWltN1M1QXlJVHQyTEpRWFJaZzQwRmxaRlBuWFh1aUg0MnJuc3FxcWJXVE04amkxSld3SnpqbGFrYnQ4dk5kX09jaWxtWDdKb0V1cUdwWHExZTNncnBma3BLeHdQd3lNczJEUEZCVXRXY0xlZnBQUEpHNjMxc0xzUDBYbGV4Ti1KUTllYjRnTFV5eDJEbWdQYkZBNGZSVkY0RHhtM0VDd0xyMVl2Y1E5NDJNbktvLThYczF6U3VQVUNKXzZyckhqWdIB5wFBVV95cUxQSTFyLUhIcWZtc0ZaWExRSEl5QnZ3eUJqeDQ5a0d2SFdZaHl1U0h0a3VQR1ZhOWJxbkZNUGJkbFh2QVRFN0l1RHdsZ01yYVhva0tHTlJQbm5SSVY5dHRnMHBERGtYQTlwcHdJbDlIVi15azR1Z3lNcG1SWmtmMGlSeFhxaTJadGZlX2RPZDJpYk1aanZTdDhEall3N2hLNmJTdUZOdXdCWWVicEp0aVl1X1NRWFBTSXRUVGowTmo2Yk9JLWllWmpDdkZDaGxVR3o3ZDhIUzFwR1AxdmQzNUZ4NW01VFVlNmM?oc=5",
-      "date": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "title": "2026: From Sonam Wangchuk to Jantar Mantar, a year of protest litigation in Delhi High Court - Bar and Bench",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTVJiWXhCV0xocEtCRFUzV0c2eGJFNDMyU0lreGthR2JLVTdyZTc5b1ViZU94ZVVEVzlHWVJGZDJ1c1dIQXdDUnEzSHBHdlU4aHhGZUhmNi1FUGtYMHQtel82c3ctb0R1MVdsaEJra1A2MTNaVF9vMEwyMlplZGJTRFA1OU5JUFNDYV9wWndhakdOYVg4X05vcC1wQWJmckdkS0ZyS09DRGRDX1RmTzVDb2hmV0dTX2t6TjRhTHNtd0_SAc4BQVVfeXFMTi1Mc3NrSGFuc3VKd2pJSFdjeUZkeTVBbWJCT0x0dXR4YUw3MEJQRG1MRWZpd0plc0tMOUQtSnlqZDhKbzZ5VkRpczdGcU1uT3BJbnU1dFRaWU1VcDBvbWNGS1NCVlB0eEVUV1RkUEl0Z2tjbkVIYnktRUl6eEM1Z2EzZlV5VlF4YU15V2VRT0NvbHh0R2Z5eTd6VzVydEJoR1Y4UktIQU9YSXRUUm83M0d2Vlp1RkpIbFJveWhIbzUxZjhFWmptc3k0S2RwaUE?oc=5",
+      "date": "Tue, 29 Dec 2026 03:50:44 GMT",
       "terms": [
         "Jantar Mantar"
       ],
       "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    },
-    {
-      "kind": "UNREACHABLE",
-      "target": "news-bihar",
-      "label": "News: the Bihar incidents",
-      "url": "https://news.google.com/rss/search?q=(Patna+OR+Katihar+OR+Munger)+(lathi+OR+police+action+OR+protest)+students&hl=en-IN&gl=IN&ceid=IN:en",
-      "detail": "HTTP 429",
-      "note": "Recorded rather than retried silently. If this persists the route needs replacing."
     }
   ],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_28.12.2026.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_29.12.2026.pdf",
       "status": 404,
       "outcome": "nothing-published"
     },
@@ -57,7 +47,7 @@
       "url": "https://delhihighcourt.nic.in/web/judgement/fetch-data",
       "status": 200,
       "method": "html",
-      "outcome": "no-match"
+      "outcome": "changed-no-match"
     },
     {
       "id": "nhrc-press",
@@ -72,14 +62,14 @@
       "status": 200,
       "outcome": "ok",
       "items": 20,
-      "matched": 0
+      "matched": 1
     },
     {
       "id": "barandbench",
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 9,
+      "items": 8,
       "matched": 0
     },
     {
@@ -88,7 +78,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 2
+      "matched": 1
     },
     {
       "id": "news-cases",
@@ -109,8 +99,10 @@
     {
       "id": "news-bihar",
       "url": "https://news.google.com/rss/search?q=(Patna+OR+Katihar+OR+Munger)+(lathi+OR+police+action+OR+protest)+students&hl=en-IN&gl=IN&ceid=IN:en",
-      "status": 429,
-      "outcome": "unreachable"
+      "status": 200,
+      "outcome": "ok",
+      "items": 100,
+      "matched": 0
     }
   ]
 }
