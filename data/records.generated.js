@@ -4168,8 +4168,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://livewire.thewire.in/livewire/why-are-aligarh-muslim-universitys-students-protesting/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260722103435/https://livewire.thewire.in/livewire/why-are-aligarh-muslim-universitys-students-protesting/",
+    "archivedOn": "2026-12-29",
     "sha256": null,
     "originatesFrom": null
   },
@@ -4179,8 +4179,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.india.com/news/agencies/strong-action-against-those-involved-in-amu-campus-violence-dm-3043533/",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260616191342/https://www.india.com/news/agencies/strong-action-against-those-involved-in-amu-campus-violence-dm-3043533/",
+    "archivedOn": "2026-12-29",
     "sha256": null,
     "originatesFrom": "PTI"
   },
