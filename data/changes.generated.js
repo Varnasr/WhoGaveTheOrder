@@ -5,6 +5,44 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "5e09a5b580",
+    "date": "2026-12-29T09:52:28Z",
+    "subject": "Sweep log and archived copies for 2026-12-29 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0405",
+        "kind": "Source",
+        "title": "The Wire LiveWire, Mohd Umair Khan, 8 May 2018",
+        "state": null,
+        "url": "https://livewire.thewire.in/livewire/why-are-aligarh-muslim-universitys-students-protesting/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260722103435/https://livewire.thewire.in/livewire/why-are-aligarh-muslim-universitys-students-protesting/"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0406",
+        "kind": "Source",
+        "title": "india.com, PTI copy, 9 May 2018",
+        "state": null,
+        "url": "https://www.india.com/news/agencies/strong-action-against-those-involved-in-amu-campus-violence-dm-3043533/",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260616191342/https://www.india.com/news/agencies/strong-action-against-those-involved-in-amu-campus-violence-dm-3043533/"
+          }
+        ]
+      }
+    ],
+    "summary": "2 records edited"
+  },
+  {
     "commit": "dde5734d26",
     "date": "2026-12-26T08:56:21Z",
     "subject": "Sweep log and archived copies for 2026-12-26 [skip ci]",
