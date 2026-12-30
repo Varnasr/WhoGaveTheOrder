@@ -3,10 +3,19 @@
   <title>WhoGaveTheOrder.in: changes to the record</title>
   <subtitle>Every record that has been added, moved between states, or edited.</subtitle>
   <id>tag:whogavetheorder.in,2026:feed</id>
-  <updated>2026-12-26T08:56:21Z</updated>
+  <updated>2026-12-29T09:52:28Z</updated>
   <link href="https://www.whogavetheorder.in/"/>
   <link rel="self" href="https://www.whogavetheorder.in/feed.xml"/>
   <rights>Reuse with attribution</rights>
+  <entry>
+    <title>2 records edited</title>
+    <id>tag:whogavetheorder.in,2026:change/5e09a5b580</id>
+    <updated>2026-12-29T09:52:28Z</updated>
+    <link href="https://www.whogavetheorder.in/changes.html#5e09a5b580"/>
+    <content type="html">
+      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0405: The Wire LiveWire, Mohd Umair Khan, 8 May 2018&lt;/li&gt;&lt;li&gt;Edited Source SRC-0406: india.com, PTI copy, 9 May 2018&lt;/li&gt;&lt;/ul&gt;
+    </content>
+  </entry>
   <entry>
     <title>3 records edited</title>
     <id>tag:whogavetheorder.in,2026:change/dde5734d26</id>
@@ -446,15 +455,6 @@
     <link href="https://www.whogavetheorder.in/changes.html#eff0d4a857"/>
     <content type="html">
       &lt;ul&gt;&lt;li&gt;Edited Source SRC-0219: National Herald&lt;/li&gt;&lt;li&gt;Edited Source SRC-0226: National Herald&lt;/li&gt;&lt;li&gt;Edited Source SRC-0231: The Quint&lt;/li&gt;&lt;li&gt;Edited Source SRC-0232: Wikipedia&lt;/li&gt;&lt;li&gt;Edited Source SRC-0233: LiveLaw&lt;/li&gt;&lt;li&gt;Edited Source SRC-0234: The Hindu&lt;/li&gt;&lt;/ul&gt;
-    </content>
-  </entry>
-  <entry>
-    <title>4 records edited</title>
-    <id>tag:whogavetheorder.in,2026:change/e22547c026</id>
-    <updated>2026-11-04T09:37:38Z</updated>
-    <link href="https://www.whogavetheorder.in/changes.html#e22547c026"/>
-    <content type="html">
-      &lt;ul&gt;&lt;li&gt;Edited Source SRC-0218: ETV Bharat&lt;/li&gt;&lt;li&gt;Edited Source SRC-0227: SabrangIndia&lt;/li&gt;&lt;li&gt;Edited Source SRC-0229: LiveLaw&lt;/li&gt;&lt;li&gt;Edited Source SRC-0230: National Herald&lt;/li&gt;&lt;/ul&gt;
     </content>
   </entry>
 </feed>

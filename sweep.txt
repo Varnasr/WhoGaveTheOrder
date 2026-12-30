@@ -1,23 +1,12 @@
-Sweep 2026-12-29: 9 targets, 117 watch terms.
-  nothing-published  delhi-hc-causelist
+Sweep 2026-12-30: 9 targets, 117 watch terms.
+  changed-no-match   delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
   changed-no-match   nhrc-press
-  ok                 eparlib  20 item(s), 1 matched
-  ok                 barandbench  8 item(s), 0 matched
-  ok                 news-delhi  100 item(s), 1 matched
+  ok                 eparlib  20 item(s), 0 matched
+  ok                 barandbench  10 item(s), 0 matched
+  ok                 news-delhi  100 item(s), 0 matched
   ok                 news-cases  48 item(s), 0 matched
   ok                 news-frt  100 item(s), 0 matched
   ok                 news-bihar  100 item(s), 0 matched
 
-2 thing(s) to look at:
-
-· [NEW_ITEM] Parliamentary library (eLibrary Sansad)
-  Centrally Protected Monuments under ASI
-  https://elibrary.sansad.in/handle/123456789/1544149
-  matched: "Jantar Mantar" OR "Cockroach Janta Party" (library search)
-
-· [NEW_ITEM] News: Jantar Mantar and the police action
-  2026: From Sonam Wangchuk to Jantar Mantar, a year of protest litigation in Delhi High Court - Bar and Bench
-  https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTVJiWXhCV0xocEtCRFUzV0c2eGJFNDMyU0lreGthR2JLVTdyZTc5b1ViZU94ZVVEVzlHWVJGZDJ1c1dIQXdDUnEzSHBHdlU4aHhGZUhmNi1FUGtYMHQtel82c3ctb0R1MVdsaEJra1A2MTNaVF9vMEwyMlplZGJTRFA1OU5JUFNDYV9wWndhakdOYVg4X05vcC1wQWJmckdkS0ZyS09DRGRDX1RmTzVDb2hmV0dTX2t6TjRhTHNtd0_SAc4BQVVfeXFMTi1Mc3NrSGFuc3VKd2pJSFdjeUZkeTVBbWJCT0x0dXR4YUw3MEJQRG1MRWZpd0plc0tMOUQtSnlqZDhKbzZ5VkRpczdGcU1uT3BJbnU1dFRaWU1VcDBvbWNGS1NCVlB0eEVUV1RkUEl0Z2tjbkVIYnktRUl6eEM1Z2EzZlV5VlF4YU15V2VRT0NvbHh0R2Z5eTd6VzVydEJoR1Y4UktIQU9YSXRUUm83M0d2Vlp1RkpIbFJveWhIbzUxZjhFWmptc3k0S2RwaUE?oc=5
-  matched: Jantar Mantar
-
+Nothing new. The date is logged: a search that found nothing is a finding.
