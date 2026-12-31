@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "date": "2026-10-01",
-      "targets": 9,
-      "findings": 4,
-      "outcomes": {
-        "nothing-published": 1,
-        "changed-no-match": 2,
-        "unreachable": 1,
-        "ok": 5
-      }
-    },
-    {
       "date": "2026-10-02",
       "targets": 9,
       "findings": 82,
@@ -998,6 +987,16 @@
         "changed-no-match": 3,
         "ok": 6
       }
+    },
+    {
+      "date": "2026-12-31",
+      "targets": 9,
+      "findings": 1,
+      "outcomes": {
+        "nothing-published": 1,
+        "no-match": 2,
+        "ok": 6
+      }
     }
   ],
   "seen": {
@@ -1008,20 +1007,16 @@
     },
     "delhi-hc-judgments": {
       "fingerprint": "d1db8671b6a0bdd2",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "method": "html"
     },
     "nhrc-press": {
       "fingerprint": "8e805edad6288abf",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2026-12-31",
       "method": "html"
     },
     "barandbench": {
       "items": [
-        "6553878c672357fc",
-        "ca3a301fe5e99fb5",
-        "1980c839814b21b1",
-        "34a629b40666eec9",
         "9d6baabc5b7166e8",
         "4f51e6583e6f7ae7",
         "ff15e65dabc1ed1f",
@@ -1817,13 +1812,16 @@
         "3550f7aa282f212d",
         "26fbfb487875ed37",
         "0ba3d64c6b470512",
-        "8516532e72c40352"
+        "8516532e72c40352",
+        "11008ba3b68dcfd6",
+        "1ed80a1905beb6fa",
+        "fd650e1d7460dd1c",
+        "2d076bb44f6ea7e2"
       ],
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2026-12-31"
     },
     "news-delhi": {
       "items": [
-        "550d01631e6c2cbe",
         "f7568eb96a771f37",
         "113f191914625978",
         "ad73370ca8cd302d",
@@ -2622,9 +2620,10 @@
         "a08e8b60d6727fd4",
         "e0d5d97ad33bc99f",
         "391202143e948335",
-        "35ef4fdd960dc3f8"
+        "35ef4fdd960dc3f8",
+        "0e92c8601e95f1cb"
       ],
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2026-12-31"
     },
     "news-cases": {
       "items": [
@@ -2847,7 +2846,7 @@
         "310a3b6512fabf9d",
         "4275ea7322875681"
       ],
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2026-12-31"
     },
     "news-frt": {
       "items": [
@@ -3192,7 +3191,7 @@
         "0ef8c52e0546d07a",
         "5a2646bb0a16c37e"
       ],
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2026-12-31"
     },
     "news-bihar": {
       "items": [
@@ -3603,7 +3602,7 @@
         "19275d7117537f15",
         "bf0206a8415caa8f"
       ],
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2026-12-31"
     },
     "eparlib": {
       "items": [
@@ -3629,7 +3628,7 @@
         "82e1598d3186eb96",
         "eac28a24e9af4155"
       ],
-      "lastChecked": "2026-12-30"
+      "lastChecked": "2026-12-31"
     }
   }
 }

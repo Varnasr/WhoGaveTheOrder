@@ -4157,8 +4157,8 @@ WGO.importedSources = [
     "kind": "SECONDARY",
     "url": "https://www.thequint.com/news/india/amu-jinnah-portrait-violence",
     "retrievedOn": "2026-10-10",
-    "archiveUrl": null,
-    "archivedOn": null,
+    "archiveUrl": "http://web.archive.org/web/20260424134115/https://www.thequint.com/news/india/amu-jinnah-portrait-violence",
+    "archivedOn": "2026-12-31",
     "sha256": null,
     "originatesFrom": "ANI and News18, as cited by The Quint"
   },
