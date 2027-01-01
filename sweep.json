@@ -1,32 +1,19 @@
 {
   "run": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "targets": 9,
-    "findings": 1,
+    "findings": 0,
     "outcomes": {
       "nothing-published": 1,
-      "no-match": 2,
+      "changed-no-match": 2,
       "ok": 6
     }
   },
-  "findings": [
-    {
-      "kind": "NEW_ITEM",
-      "target": "news-delhi",
-      "label": "News: Jantar Mantar and the police action",
-      "title": "Supreme Court may list a plea that de-notifying Jantar Mantar pushes dissent ‘out of sight, out of mind’ - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRjB1UlF6SFB5bTJVLUFFSlBuTEdRZE13WnJUZkdENUxFaXh3NUZNYVZUdWhHWC1HcnFaTU1nTlgybWhsUFl5MGJjTzAwWXAxZU8xb2FQRnM1LWNxQ0kzNDk0RmRpZGQ5QTQtVElQTUhHZUFfRG1wc01CMlZxaDlmN1BLQmJVNGdScnpJaEpfN0RORFJhUDRZbV9tczNfYmE3UHlTcFVoMnF6Z0JMMXRSWXJNN2pjZlZCUnNqU0twVnlCeFRrbkxnRTRYTlhFTS1QRFEzUVZIZEpOMGgwSnlfMVNmVEZkOUlpVV9fN25LaGQ?oc=5",
-      "date": "Wed, 14 Oct 2026 07:00:00 GMT",
-      "terms": [
-        "Jantar Mantar"
-      ],
-      "note": "Leads, not evidence. Something reported here is a pointer to a document worth going after."
-    }
-  ],
+  "findings": [],
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-12/cause-list/combined_cause_list_31.12.2026.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-01/cause-list/combined_cause_list_01.01.2027.pdf",
       "status": 404,
       "outcome": "nothing-published"
     },
@@ -35,14 +22,14 @@
       "url": "https://delhihighcourt.nic.in/web/judgement/fetch-data",
       "status": 200,
       "method": "html",
-      "outcome": "no-match"
+      "outcome": "changed-no-match"
     },
     {
       "id": "nhrc-press",
       "url": "https://nhrc.nic.in/media/press-release",
       "status": 200,
       "method": "html",
-      "outcome": "no-match"
+      "outcome": "changed-no-match"
     },
     {
       "id": "eparlib",
@@ -66,7 +53,7 @@
       "status": 200,
       "outcome": "ok",
       "items": 100,
-      "matched": 1
+      "matched": 0
     },
     {
       "id": "news-cases",
