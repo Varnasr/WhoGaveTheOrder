@@ -5,6 +5,30 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "33b382d76d",
+    "date": "2026-12-31T09:45:58Z",
+    "subject": "Sweep log and archived copies for 2026-12-31 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0404",
+        "kind": "Source",
+        "title": "The Quint, 3 May 2018",
+        "state": null,
+        "url": "https://www.thequint.com/news/india/amu-jinnah-portrait-violence",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20260424134115/https://www.thequint.com/news/india/amu-jinnah-portrait-violence"
+          }
+        ]
+      }
+    ],
+    "summary": "1 record edited"
+  },
+  {
     "commit": "5e09a5b580",
     "date": "2026-12-29T09:52:28Z",
     "subject": "Sweep log and archived copies for 2026-12-29 [skip ci]",
