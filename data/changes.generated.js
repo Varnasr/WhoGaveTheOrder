@@ -27051,29 +27051,5 @@ WGO.changes = [
       }
     ],
     "summary": "1 record edited"
-  },
-  {
-    "commit": "af27248192",
-    "date": "2026-10-08T09:15:39Z",
-    "subject": "Sweep log and archived copies for 2026-10-08 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0129",
-        "kind": "Source",
-        "title": "LiveLaw",
-        "state": null,
-        "url": "https://www.livelaw.in/amp/top-stories/supreme-court-agrees-to-list-plea-seeking-permission-for-peaceful-protests-in-delhi-amid-agitation-against-cec-gyanesh-kumar-553087",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20261005114124/https://www.livelaw.in/amp/top-stories/supreme-court-agrees-to-list-plea-seeking-permission-for-peaceful-protests-in-delhi-amid-agitation-against-cec-gyanesh-kumar-553087"
-          }
-        ]
-      }
-    ],
-    "summary": "1 record edited"
   }
 ];

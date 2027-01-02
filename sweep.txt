@@ -1,9 +1,9 @@
-Sweep 2027-01-01: 9 targets, 117 watch terms.
+Sweep 2027-01-02: 9 targets, 117 watch terms.
   nothing-published  delhi-hc-causelist
   changed-no-match   delhi-hc-judgments
-  changed-no-match   nhrc-press
+  no-match           nhrc-press
   ok                 eparlib  20 item(s), 0 matched
-  ok                 barandbench  5 item(s), 0 matched
+  ok                 barandbench  15 item(s), 0 matched
   ok                 news-delhi  100 item(s), 0 matched
   ok                 news-cases  48 item(s), 0 matched
   ok                 news-frt  100 item(s), 0 matched

@@ -1,11 +1,12 @@
 {
   "run": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "targets": 9,
     "findings": 0,
     "outcomes": {
       "nothing-published": 1,
-      "changed-no-match": 2,
+      "changed-no-match": 1,
+      "no-match": 1,
       "ok": 6
     }
   },
@@ -13,7 +14,7 @@
   "checked": [
     {
       "id": "delhi-hc-causelist",
-      "url": "https://delhihighcourt.nic.in/files/2026-01/cause-list/combined_cause_list_01.01.2027.pdf",
+      "url": "https://delhihighcourt.nic.in/files/2026-01/cause-list/combined_cause_list_02.01.2027.pdf",
       "status": 404,
       "outcome": "nothing-published"
     },
@@ -29,7 +30,7 @@
       "url": "https://nhrc.nic.in/media/press-release",
       "status": 200,
       "method": "html",
-      "outcome": "changed-no-match"
+      "outcome": "no-match"
     },
     {
       "id": "eparlib",
@@ -44,7 +45,7 @@
       "url": "https://www.barandbench.com/feed",
       "status": 200,
       "outcome": "ok",
-      "items": 5,
+      "items": 15,
       "matched": 0
     },
     {
