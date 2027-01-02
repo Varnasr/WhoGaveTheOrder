@@ -5,6 +5,44 @@ window.WGO = window.WGO || {};
 
 WGO.changes = [
   {
+    "commit": "64ff85ad90",
+    "date": "2027-01-01T10:02:22Z",
+    "subject": "Sweep log and archived copies for 2027-01-01 [skip ci]",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "id": "SRC-0407",
+        "kind": "Source",
+        "title": "The Quint, Mohd Asim Khan (IANS), 12 May 2018",
+        "state": null,
+        "url": "https://www.thequint.com/amp/story/hotwire-text/it-s-about-anything-but-jinnah-says-amu-community-over-controversy",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20261231094508/https://www.thequint.com/amp/story/hotwire-text/it-s-about-anything-but-jinnah-says-amu-community-over-controversy"
+          }
+        ]
+      },
+      {
+        "id": "SRC-0409",
+        "kind": "Source",
+        "title": "The Week, Ajay Uprety, 4 May 2018",
+        "state": null,
+        "url": "https://www.theweek.in/news/india/2018/05/04/BJP-jinnah-row-amu-students-SC.html",
+        "fields": [
+          {
+            "field": "archiveUrl",
+            "from": null,
+            "to": "http://web.archive.org/web/20250122083118/https://www.theweek.in/news/india/2018/05/04/BJP-jinnah-row-amu-students-SC.html"
+          }
+        ]
+      }
+    ],
+    "summary": "2 records edited"
+  },
+  {
     "commit": "33b382d76d",
     "date": "2026-12-31T09:45:58Z",
     "subject": "Sweep log and archived copies for 2026-12-31 [skip ci]",
@@ -27037,43 +27075,5 @@ WGO.changes = [
       }
     ],
     "summary": "1 record edited"
-  },
-  {
-    "commit": "194ec079ce",
-    "date": "2026-10-07T09:01:40Z",
-    "subject": "Sweep log and archived copies for 2026-10-07 [skip ci]",
-    "added": [],
-    "removed": [],
-    "changed": [
-      {
-        "id": "SRC-0126",
-        "kind": "Source",
-        "title": "IBTimes India",
-        "state": null,
-        "url": "https://www.ibtimes.co.in/delhi-police-skip-name-tags-jantar-mantar-cjps-saurav-das-alleges-govt-plans-arrests-ahead-oct-906989",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "https://web.archive.org/web/20261007085901/https://www.ibtimes.co.in/delhi-police-skip-name-tags-jantar-mantar-cjps-saurav-das-alleges-govt-plans-arrests-ahead-oct-906989"
-          }
-        ]
-      },
-      {
-        "id": "SRC-0078",
-        "kind": "Source",
-        "title": "Sage",
-        "state": null,
-        "url": "https://journals.sagepub.com/doi/abs/10.1177/00699659231208696",
-        "fields": [
-          {
-            "field": "archiveUrl",
-            "from": null,
-            "to": "http://web.archive.org/web/20261006091112/https://journals.sagepub.com/doi/abs/10.1177/00699659231208696"
-          }
-        ]
-      }
-    ],
-    "summary": "2 records edited"
   }
 ];
